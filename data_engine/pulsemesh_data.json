@@ -1,6 +1,41 @@
 {
   "Politics": [
     {
+      "title": "Sunday Shows preview: Huang\u2019s return rocks Capitol Hill; Congress has unfinished business before gaveling out",
+      "link": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+      "source": "The Hill",
+      "timestamp": "2026-11-28T22:35:04+00:00",
+      "score": 12,
+      "summary": "Nvidia CEO Jensen Huang returned this week to his top role at the AI company following an affair scandal that involved an alleged Chinese spy, drawing bipartisan scrutiny over national security concerns associated with this incident and questions about President Trump\u2019s possib...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Shows",
+        "Huangs",
+        "Capitol",
+        "Hill",
+        "Congress"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
       "link": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
       "source": "PBS",
@@ -6542,41 +6577,51 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Giant dredger, Fairway anchors at Kona port to deepen harbour for cargo ships",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/giant-dredger-fairway-anchors-at-kona-port-to-deepen-harbour-for-cargo-ships/article71751770.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-11-27T23:04:15+05:30",
-      "score": 14,
-      "summary": "Strategic intelligence signal ingested from The Hindu.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
+      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+      "source": "Wired",
+      "timestamp": "2026-11-28T22:33:42+00:00",
+      "score": 17,
+      "summary": "For die-hard Amazon shoppers, the retailer\u2019s \u201cBlack Friday Week\u201d sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Fairway",
-        "Kona"
+        "Very",
+        "Best",
+        "Amazon",
+        "Black",
+        "Friday",
+        "Deals",
+        "Off"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
+      "trending": true,
+      "trend_score": 11.5,
+      "source_count": 18,
       "sources_reporting": [
-        "The Hindu"
+        "Ars",
+        "BBC",
+        "PBS",
+        "Reuters",
+        "Verge",
+        "Wired"
       ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+89%",
+      "heat_level": "CRITICAL"
+    },
     {
       "title": "Iran reportedly used Starlink in military operations against U.S.",
       "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
@@ -7093,8 +7138,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 11.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 14,
       "sources_reporting": [
         "Bloomberg",
@@ -13380,25 +13425,24 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Amazon\u2019s Decart acquisition is a bet on using software to narrow the gap with Nvidia in the AI chip race",
-      "link": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-      "source": "TechCrunch",
-      "timestamp": "2026-11-24T15:51:07+00:00",
-      "score": 14,
-      "summary": "Amazon\u2019s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Tasmanians dealing with too much rain, or not enough",
+      "link": "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
+      "source": "ABC Australia",
+      "timestamp": "2026-11-28T22:41:44+00:00",
+      "score": 12,
+      "summary": "You could be subject to a flood watch or bushfire advice, depending on where you are in Tasmania.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Decart",
-        "Nvidia"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -13406,15 +13450,42 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 2,
       "sources_reporting": [
-        "TechCrunch"
+        "ABC Australia"
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Sydney council digs up the kerb in push to cool its streets",
+      "link": "https://www.abc.net.au/news/2026-11-29/city-of-sydney-council-digs-up-car-parking-for-street-trees/107430594",
+      "source": "ABC Australia",
+      "timestamp": "2026-11-28T22:33:15+00:00",
+      "score": 10,
+      "summary": "Kerbside parking spaces are set to be ripped up across Sydney\u2019s inner city and replaced with trees in a bid to shade and cool its streets and improve public health.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Taiwan's local elections could have big impact on geopolitics across the region",
       "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
@@ -19905,17 +19976,19 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Israel\u2019s Eisenkot accuses Netanyahu\u2019s party of stalling coalition talks",
-      "link": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-11-27T16:33:21+00:00",
+      "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+      "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+      "source": "CNBC",
+      "timestamp": "2026-11-28T22:40:57+00:00",
       "score": 12,
-      "summary": "Yashar party chief says Likud wants to drag Israel into another election under the outgoing government.",
-      "country": "Israel",
-      "region": "Middle East",
-      "source_type": "Newswire",
+      "summary": "\"He can't be a friend,\" Zelenskyy told the British broadcaster in Kyiv, likening Trump's statement to someone calling Adolf Hitler a friend during World War II.",
+      "country": "Russia",
+      "region": "Europe",
+      "source_type": "Broadcaster",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
@@ -19923,8 +19996,9 @@
         "Geopolitics"
       ],
       "entities": [
-        "Eisenkot",
-        "Netanyahus"
+        "Putin",
+        "Trump",
+        "Russian"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19933,47 +20007,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "Al Jazeera"
+        "CNBC"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+44%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Nigeria: Political violence and attacks on candidates raise fears ahead of January elections",
-      "link": "https://www.france24.com/en/video/20261127-nigeria-political-violence-and-attacks-on-candidates-raise-fears-ahead-of-january-elections",
-      "source": "France24",
-      "timestamp": "2026-11-27T16:25:05+00:00",
-      "score": 14,
-      "summary": "Political violence is escalating in Nigeria ahead of the general elections scheduled for January. Candidates and their supporters have increasingly come under attack, with armed groups disrupting campaign rallies and some assaults resulting in deaths. Despite the growing numbe...",
-      "country": "Nigeria",
-      "region": "Africa",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Political",
-        "January"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "France24"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Business": [
     {
       "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
       "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
@@ -26651,37 +26691,6 @@
         "Google News"
       ],
       "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Nvidia\u2019s stock has given back a big chunk of Monday\u2019s rally as dip buyers cash in",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-giving-back-more-than-half-of-mondays-rally-as-dip-buyers-cash-in-ee4fa52c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "timestamp": "2026-11-25T22:11:00+00:00",
-      "score": 14,
-      "summary": "Based on where retail investors bought Nvidia shares on the dip last week, their gains are now nearly all gone, according to Vanda Research.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Financial Publication",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Mondays"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "MarketWatch"
-      ],
-      "trend_accel": "+54%",
       "heat_level": "LOW"
     }
   ],
@@ -47771,6 +47780,45 @@
   ],
   "Lifestyle": [
     {
+      "title": "The 40+ Best Black Friday Clothing Deals 2026",
+      "link": "https://www.gq.com/story/best-black-friday-clothing-deals-11-28-2026",
+      "source": "GQ",
+      "timestamp": "2026-11-28T22:38:15+00:00",
+      "score": 17,
+      "summary": "With discounts up to 50% (sometimes more), these menswear sales are distracting us from work.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Lifestyle",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Best",
+        "Black",
+        "Friday",
+        "Clothing",
+        "Deals"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 8.7,
+      "source_count": 17,
+      "sources_reporting": [
+        "GQ",
+        "NPR",
+        "PBS",
+        "Reuters",
+        "Vogue"
+      ],
+      "trend_accel": "+76%",
+      "heat_level": "SURGING"
+    },
+    {
       "title": "Jennifer Lopez Just Doesn\u2019t Do Casual Holiday Dressing",
       "link": "https://www.vogue.com/article/jennifer-lopez-doesnt-do-casual-holiday-dressing-2026-11-28",
       "source": "Vogue",
@@ -49753,8 +49801,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.3,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 18,
       "sources_reporting": [
         "GQ",
@@ -51983,6 +52031,102 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 3.9 - 8 km WSW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581864",
+      "source": "USGS",
+      "timestamp": "2026-11-28T22:43:44.975000+00:00",
+      "score": 15,
+      "summary": "ShakeMap - IVTime2026-11-28 22:27:56 UTC2026-11-28 22:27:56 UTC at epicenterLocation33.865\u00b0N 118.494\u00b0WDepth11.39 km (7.08 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WSW",
+        "Manhattan",
+        "Beach"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.9 - 7 km NW of Pinnacles, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471071",
+      "source": "USGS",
+      "timestamp": "2026-11-28T22:43:09.678000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-28 22:41:32 UTC2026-11-28 22:41:32 UTC at epicenterLocation36.574\u00b0N 121.197\u00b0WDepth4.70 km (2.92 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Pinnacles"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.4 - 6 km W of West Bishop, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471066",
+      "source": "USGS",
+      "timestamp": "2026-11-28T22:42:28.864000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-28 22:39:46 UTC2026-11-28 22:39:46 UTC at epicenterLocation37.362\u00b0N 118.527\u00b0WDepth6.55 km (4.07 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "West",
+        "Bishop"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 3.8 - 8 km WSW of Manhattan Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581864",
@@ -58441,102 +58585,6 @@
         "GDACS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Green forest fire notification in Niger, Burkina Faso",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034116",
-      "source": "GDACS",
-      "timestamp": "2026-11-27T20:01:15+00:00",
-      "score": 12,
-      "summary": "On 26/11/2026, a forest fire started in Niger, Burkina Faso, until 27/11/2026.",
-      "country": "EU",
-      "region": "Europe",
-      "source_type": "International Monitoring",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Niger",
-        "Burkina",
-        "Faso"
-      ],
-      "severity_score": 4,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "GDACS"
-      ],
-      "trend_accel": "+61%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.6 - 17 km W of Searles Valley, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41580848",
-      "source": "USGS",
-      "timestamp": "2026-11-27T19:49:51.352000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-27 19:46:19 UTC2026-11-27 19:46:19 UTC at epicenterLocation35.781\u00b0N 117.588\u00b0WDepth2.48 km (1.54 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Searles",
-        "Valley"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.8 - 19 km NE of Thermal, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41580840",
-      "source": "USGS",
-      "timestamp": "2026-11-27T19:43:17.104000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-27 19:39:52 UTC2026-11-27 19:39:52 UTC at epicenterLocation33.753\u00b0N 115.990\u00b0WDepth1.52 km (0.94 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Thermal"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
       "heat_level": "LOW"
     }
   ]
