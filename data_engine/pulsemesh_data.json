@@ -4616,7 +4616,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.8,
+      "trend_score": 7.7,
       "source_count": 14,
       "sources_reporting": [
         "NHK",
@@ -4624,8 +4624,8 @@
         "NYT",
         "PBS"
       ],
-      "trend_accel": "+66%",
-      "heat_level": "SURGING"
+      "trend_accel": "+65%",
+      "heat_level": "HOT"
     },
     {
       "title": "Gutkha worth \u20b966.78 lakh seized from container in Thane\u2019s Kalwa; driver arrested, seven others wanted",
@@ -8870,7 +8870,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.2,
+      "trend_score": 11.1,
       "source_count": 13,
       "sources_reporting": [
         "Ars",
@@ -8881,7 +8881,7 @@
         "Verge",
         "Wired"
       ],
-      "trend_accel": "+89%",
+      "trend_accel": "+88%",
       "heat_level": "CRITICAL"
     },
     {
@@ -19975,6 +19975,40 @@
   ],
   "Business": [
     {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "source": "CNBC",
+      "timestamp": "2026-11-28T21:25:53+00:00",
+      "score": 15,
+      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "World",
+        "Liberty",
+        "Financial",
+        "Binance"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
       "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
       "source": "NYT",
@@ -25246,7 +25280,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.4,
+      "trend_score": 8.3,
       "source_count": 16,
       "sources_reporting": [
         "AP",
@@ -25255,7 +25289,7 @@
         "CNBC",
         "PBS"
       ],
-      "trend_accel": "+75%",
+      "trend_accel": "+74%",
       "heat_level": "SURGING"
     },
     {
@@ -26651,42 +26685,41 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
-      "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "source": "CNBC",
-      "timestamp": "2026-11-25T21:56:43+00:00",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-11-28T21:24:22+00:00",
       "score": 12,
-      "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
-      "country": "US",
-      "region": "Americas",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "country": "UK",
+      "region": "Europe",
       "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "trust_score": 9,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Why",
-        "Greenspan",
-        "Warsh"
+        "Iowa",
+        "EPA"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": false,
+      "breaking": true,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "CNBC"
+        "BBC"
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
       "link": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
@@ -32799,37 +32832,6 @@
         "Phys.org"
       ],
       "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Ultrathin 'rainbow' sails could power spacecraft and shade the Earth",
-      "link": "https://phys.org/news/2026-11-ultrathin-rainbow-power-spacecraft-earth.html",
-      "source": "Phys.org",
-      "timestamp": "2026-11-24T21:00:04-05:00",
-      "score": 14,
-      "summary": "For years, whimsically minded space enthusiasts have been dreaming of sailing across the vastness of the void on beams of sunlight. Photons, the massless particles that make up those beams of sunlight, still carry momentum and can therefore impart a gentle push when they bounc...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Earth"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -39610,6 +39612,44 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Kelly Osbourne Details Drug Relapse After Ozzy Osbourne's Death",
+      "link": "https://www.eonline.com/news/1438467/kelly-osbourne-details-drug-alcohol-relapse-after-ozzy-osbournes-death?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-11-28T21:22:30+00:00",
+      "score": 14,
+      "summary": "Kelly Osbourne is sharing insight into a dark time. The former reality star detailed how the grief she felt from her dad Ozzy Osbourne\u2019s death resulted in a relapse in her sobriety journey,...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Osbourne",
+        "Details",
+        "Drug",
+        "Relapse",
+        "After",
+        "Ozzy",
+        "Osbournes",
+        "Death"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Ms. Rachel Is Not Sorry For Saying \u201cF*ck\u201d: \u201cStop Killing Kids\u201d",
       "link": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/",
@@ -47710,44 +47750,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "G\u00e9rard Depardieu to Stand Trial for Rape Charges After Failed Appeal",
-      "link": "https://variety.com/2026/film/global/gerard-depardieu-trial-rape-charges-failed-appeal-1236958940/",
-      "source": "Variety",
-      "timestamp": "2026-11-26T14:23:34+00:00",
-      "score": 14,
-      "summary": "French actor G\u00e9rard Depardieu will face a criminal rape trial after an appeal from his lawyers failed. According to Reuters, on Thursday the Paris Court of Appeal ruled that a trial would go ahead in relation to rape charges related to accusations from actress Charlotte Arnoul...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Depardieu",
-        "Stand",
-        "Trial",
-        "Rape",
-        "Charges",
-        "After",
-        "Failed",
-        "Appeal"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+55%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -48273,7 +48275,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.1,
+      "trend_score": 9.0,
       "source_count": 16,
       "sources_reporting": [
         "GQ",
@@ -51964,6 +51966,102 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.7 - 8 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581744",
+      "source": "USGS",
+      "timestamp": "2026-11-28T21:22:55.404000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-28 21:19:23 UTC2026-11-28 21:19:23 UTC at epicenterLocation33.841\u00b0N 118.487\u00b0WDepth13.46 km (8.36 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WSW",
+        "Hermosa",
+        "Beach"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 5.2 - 171 km NW of Tobelo, Indonesia",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72",
+      "source": "USGS",
+      "timestamp": "2026-11-28T21:21:36.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-28 21:03:26 UTC2026-11-28 21:03:26 UTC at epicenterLocation2.865\u00b0N 126.963\u00b0EDepth33.53 km (20.83 mi)",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Tobelo",
+        "Indonesia"
+      ],
+      "severity_score": 7,
+      "alert_level": "high",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Green forest fire notification in Nigeria",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034137",
+      "source": "GDACS",
+      "timestamp": "2026-11-28T21:19:37+00:00",
+      "score": 12,
+      "summary": "On 15/11/2026, a forest fire started in Nigeria, until 28/11/2026.",
+      "country": "Nigeria",
+      "region": "Africa",
+      "source_type": "International Monitoring",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Nigeria"
+      ],
+      "severity_score": 4,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "GDACS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.0 - 8 km WSW of Manhattan Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581720",
@@ -58426,103 +58524,6 @@
         "USGS"
       ],
       "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 3.0 - 33 km WSW of Nanwalek, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xmwxqt",
-      "source": "USGS",
-      "timestamp": "2026-11-27T17:55:34.028000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-27 17:50:13 UTC2026-11-27 17:50:13 UTC at epicenterLocation59.285\u00b0N 152.491\u00b0WDepth64.50 km (40.08 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WSW",
-        "Nanwalek",
-        "Alaska"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.7 - 8 km N of Borrego Springs, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41580808",
-      "source": "USGS",
-      "timestamp": "2026-11-27T17:29:54.137000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-27 17:26:25 UTC2026-11-27 17:26:25 UTC at epicenterLocation33.328\u00b0N 116.361\u00b0WDepth12.44 km (7.73 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Borrego",
-        "Springs"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.3 - 52 km W of Salamatof, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xmvqqd",
-      "source": "USGS",
-      "timestamp": "2026-11-27T17:13:25.383000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-27 17:12:15 UTC2026-11-27 17:12:15 UTC at epicenterLocation60.602\u00b0N 152.286\u00b0WDepth47.30 km (29.39 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Salamatof",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
       "heat_level": "LOW"
     }
   ]
