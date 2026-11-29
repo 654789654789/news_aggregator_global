@@ -1479,7 +1479,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.4,
+      "trend_score": 9.3,
       "source_count": 11,
       "sources_reporting": [
         "BBC",
@@ -1488,7 +1488,7 @@
         "NHK",
         "PBS"
       ],
-      "trend_accel": "+73%",
+      "trend_accel": "+72%",
       "heat_level": "CRITICAL"
     },
     {
@@ -7837,7 +7837,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.4,
+      "trend_score": 11.3,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -7847,7 +7847,7 @@
         "Verge",
         "Wired"
       ],
-      "trend_accel": "+85%",
+      "trend_accel": "+84%",
       "heat_level": "CRITICAL"
     },
     {
@@ -13594,6 +13594,39 @@
     }
   ],
   "World": [
+    {
+      "title": "Saudi coalition, Houthis trade strikes after evacuation warnings",
+      "link": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-11-30T05:06:29+05:30",
+      "score": 12,
+      "summary": "The Houthis said they had targeted the port in Jeddah as well as gas and military targets across the kingdom; Saudi-led coalition said they responded by striking the Houthi-held port of Ras Isa in Yemen",
+      "country": "Saudi Arabia",
+      "region": "Middle East",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Houthis"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Spain\u2019s far right wins chance to join government as PM S\u00e1nchez defeated",
       "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
@@ -20046,26 +20079,33 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
-      "link": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-11-28T22:01:39+05:30",
+      "title": "Hong Kong\u2019s Bear Turn Leaves Mega Stock Listings Under Water",
+      "link": "https://www.livemint.com/market/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water-11795995161689.html",
+      "source": "Livemint",
+      "timestamp": "2026-11-30T05:02:41+05:30",
       "score": 14,
-      "summary": "Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine's northern Chernihiv region, the State Emergency Service reported",
-      "country": "Ukraine",
-      "region": "Europe",
+      "summary": "A long slump in Hong Kong shares is casting a shadow over the city\u2019s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.",
+      "country": "India",
+      "region": "South Asia",
       "source_type": "Newspaper",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Ukraine",
-        "Russia"
+        "Kongs",
+        "Bear",
+        "Turn",
+        "Leaves",
+        "Mega",
+        "Stock",
+        "Listings",
+        "Under",
+        "Water"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -20076,13 +20116,11 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "The Hindu"
+        "Livemint"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+43%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week\u2019s bounce: Live updates",
       "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
@@ -26822,19 +26860,21 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Asia-Pacific markets close higher as investors look past fresh U.S. tariffs",
-      "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "source": "CNBC",
-      "timestamp": "2026-11-26T08:00:27+00:00",
-      "score": 14,
-      "summary": "Investors appeared to have shrugged off a fresh set of tariffs unveiled by the White House on Wednesday, targeting more than a dozen major trading partners.",
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-11-29T23:33:59+00:00",
+      "score": 12,
+      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
       "country": "US",
       "region": "Americas",
       "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "trust_score": 9,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [],
@@ -26845,15 +26885,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 3,
       "sources_reporting": [
-        "CNBC"
+        "BBC"
       ],
-      "trend_accel": "+54%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
       "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
@@ -32953,24 +32991,27 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Sports": [
     {
-      "title": "Board diversity and digital readiness linked to corporate adaptability during pandemic",
-      "link": "https://phys.org/news/2026-11-board-diversity-digital-readiness-linked.html",
-      "source": "Phys.org",
-      "timestamp": "2026-11-25T07:10:01-05:00",
-      "score": 10,
-      "summary": "Think \"pandemic\" and the word \"pivot\" is not far behind. What happened to organizational communications during COVID-19, though, was an unprecedented sea change. For businesses trying to stay connected to investors like pension and mutual funds, in-person roadshows, brokerage-...",
+      "title": "Follow live: George Kittle's one-handed TD catch brings 49ers closer",
+      "link": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
+      "source": "ESPN",
+      "timestamp": "2026-11-29T18:43:07-05:00",
+      "score": 15,
+      "summary": "null",
       "country": "US",
       "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
+      "topic_tags": [],
+      "entities": [
+        "George",
+        "Kittles"
       ],
-      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -32978,15 +33019,117 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 5,
       "sources_reporting": [
-        "Phys.org"
+        "ESPN"
       ],
-      "trend_accel": "+45%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Sports": [
+    },
+    {
+      "title": "Bengals' Burrow downplays potential ankle injury after win: 'I'll be all right'",
+      "link": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+      "source": "ESPN",
+      "timestamp": "2026-11-29T18:35:27-05:00",
+      "score": 12,
+      "summary": "Quarterback Joe Burrow downplayed a potential ankle injury that he picked up in the closing minutes of the Bengals' 19-9 victory over the Saints.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Burrow",
+        "Ill"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Titans QB Ward sets NFL record with 24th loss in first two seasons",
+      "link": "https://www.espn.com/nfl/story/_/id/50638960/titans-qb-ward-sets-nfl-record-24th-loss-2nd-season",
+      "source": "ESPN",
+      "timestamp": "2026-11-29T18:35:27-05:00",
+      "score": 15,
+      "summary": "Titans quarterback Cam Ward set an NFL record Sunday with his 24th loss in first two seasons.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ward",
+        "NFL"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Baltimore Ravens vs. Houston Texans Live Score and Stats - November 29, 2026 Gametracker - CBS Sports",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSWxOQnVWREJjejZYVTFYZndlZUNYTHNyT3FRbldxZUdQblJCN2FnMktpSmVJNjczZnJVNW1XbnpPcjBWQmxaVUhfcDUzWmdjV3JhdF9QMVVISXA2SUptMUhJXy1yaW9nNHdaTUVVWjVKU2dMc2h6Tw?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-11-29T23:31:29+00:00",
+      "score": 15,
+      "summary": "Baltimore Ravens vs. Houston Texans Live Score and Stats - November 29, 2026 Gametracker CBS SportsRavens Fall to Texans in Overtime, Extend Losing Streak to Seven Games | Game Recap Baltimore RavensKa'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ravens",
+        "Houston",
+        "Texans",
+        "Live",
+        "Score",
+        "Stats",
+        "November",
+        "Gametracker",
+        "CBS",
+        "Sports"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Google News"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Miami star WR Toney to return for ACC title game vs. Wake Forest",
       "link": "https://www.espn.com/college-football/story/_/id/50638173/miami-star-wr-malachi-toney-return-acc-title-game",
@@ -39653,146 +39796,6 @@
         "ESPN"
       ],
       "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "U.S. to co-host Women's World Cup in 2031; U.K. wins bid for 2035",
-      "link": "https://www.espn.com/soccer/story/_/id/50571732/womens-world-cup-united-states-united-kindgom",
-      "source": "ESPN",
-      "timestamp": "2026-11-23T11:21:24-05:00",
-      "score": 15,
-      "summary": "The United States has been confirmed as co-hosts of the 2031 Women's World Cup, before the United Kingdom will host the tournament four years later.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Sports Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Womens",
-        "World",
-        "Cup"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 14,
-      "sources_reporting": [
-        "AP",
-        "Bloomberg",
-        "ESPN",
-        "Reuters",
-        "Sky Sports"
-      ],
-      "trend_accel": "+69%",
-      "heat_level": "HOT"
-    },
-    {
-      "title": "Source: Mets agree to 1-year deal with veteran 1B Goldschmidt",
-      "link": "https://www.espn.com/mlb/story/_/id/50573673/sources-mets-agree-deal-veteran-1b-paul-goldschmidt",
-      "source": "ESPN",
-      "timestamp": "2026-11-23T11:21:24-05:00",
-      "score": 17,
-      "summary": "The New York Mets continued their spending spree Monday by coming to terms on a one-year deal with first baseman Paul Goldschmidt, a source told ESPN, a day after agreeing to give Tarik Skubal the largest contract ever to a pitcher.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Sports Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Mets",
-        "Goldschmidt"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "ESPN"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "UK confirmed as hosts of 2035 Women's World Cup",
-      "link": "https://www.skysports.com/football/news/12040/13615555/womens-world-cup-uk-announced-as-2035-hosts-as-costa-rica-jamaica-mexico-and-usa-host-in-2031",
-      "source": "Sky Sports",
-      "timestamp": "2026-11-23T15:05:00+00:00",
-      "score": 15,
-      "summary": "The UK has been confirmed as the host of the 2035 Women's World Cup.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Sports Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Womens",
-        "World",
-        "Cup"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 17,
-      "sources_reporting": [
-        "Bloomberg",
-        "ESPN",
-        "Guardian",
-        "NPR",
-        "Sky Sports"
-      ],
-      "trend_accel": "+64%",
-      "heat_level": "HOT"
-    },
-    {
-      "title": "British amateur star Moss-Birch signs with Jake Paul's MVP",
-      "link": "https://www.skysports.com/boxing/news/12040/13615593/amber-moss-birch-21-year-old-british-amateur-star-signs-with-jake-pauls-most-valuable-promotions",
-      "source": "Sky Sports",
-      "timestamp": "2026-11-23T14:00:00+00:00",
-      "score": 12,
-      "summary": "Amber Moss-Birch, a 21-year-old amateur star, has signed with Jake Paul\u2019s company, Most Valuable Promotions.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Sports Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "MossBirch",
-        "Jake",
-        "Pauls",
-        "MVP"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Sky Sports"
-      ],
-      "trend_accel": "+46%",
       "heat_level": "LOW"
     }
   ],
@@ -52545,6 +52548,69 @@
       "heat_level": "LOW"
     },
     {
+      "title": "M 3.3 - 81 km W of Petrolia, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471581",
+      "source": "USGS",
+      "timestamp": "2026-11-29T23:39:49.388000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-29 23:37:46 UTC2026-11-29 23:37:46 UTC at epicenterLocation40.364\u00b0N 125.241\u00b0WDepth23.08 km (14.34 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Petrolia"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.7 - 77 km NW of Aleneva, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrangn",
+      "source": "USGS",
+      "timestamp": "2026-11-29T23:38:23.910000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-29 23:37:03 UTC2026-11-29 23:37:03 UTC at epicenterLocation58.559\u00b0N 153.827\u00b0WDepth6.60 km (4.10 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Aleneva",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 3.5 - 35 km NE of Miches, Dominican Republic",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026333000",
       "source": "USGS",
@@ -58959,71 +59025,6 @@
       ],
       "severity_score": 3,
       "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.4 - 6 km W of West Bishop, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471066",
-      "source": "USGS",
-      "timestamp": "2026-11-28T22:42:28.864000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-28 22:39:46 UTC2026-11-28 22:39:46 UTC at epicenterLocation37.362\u00b0N 118.527\u00b0WDepth6.55 km (4.07 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "West",
-        "Bishop"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 3.8 - 8 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581864",
-      "source": "USGS",
-      "timestamp": "2026-11-28T22:30:18.443000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-28 22:27:56 UTC2026-11-28 22:27:56 UTC at epicenterLocation33.865\u00b0N 118.494\u00b0WDepth11.39 km (7.08 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WSW",
-        "Manhattan",
-        "Beach"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
       "mode": "strategic",
       "language": "en",
       "breaking": false,
