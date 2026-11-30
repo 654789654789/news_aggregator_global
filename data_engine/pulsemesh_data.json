@@ -1,6 +1,37 @@
 {
   "Politics": [
     {
+      "title": "Colom presses for tech jobs to go to Americans",
+      "link": "https://thehill.com/business/6247697-scott-colom-presses-for-tech-jobs-to-go-to-americans/",
+      "source": "The Hill",
+      "timestamp": "2026-11-29T23:52:56+00:00",
+      "score": 14,
+      "summary": "Mississippi Sen.-elect Scott Colom (D) pushed for more tech jobs to go to Americans instead of people from outside the country. \u201cFor example, you probably haven\u2019t heard a Democrat say this, but when it comes to [H-1B] visas, I think we need to make sure that people in America ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Americans"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "McCaul predicts \u2018strong, bipartisan support\u2019 on Huang investigation",
       "link": "https://thehill.com/policy/national-security/6247542-mccaul-predicts-strong-bipartisan-support-on-huang-investigation/",
       "source": "The Hill",
@@ -6634,23 +6665,26 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Delimitation Bill fundamentally against minorities, says U.P. forum",
-      "link": "https://www.thehindu.com/news/national/delimitation-bill-fundamentally-against-minorities-says-up-forum/article71754948.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-11-28T21:05:02+05:30",
-      "score": 14,
-      "summary": "India Against Unfair Delimitation alleges that the BJP will redraw constituency boundaries to suit its majoritarian agenda, making minority votes politically and electorally irrelevant in Uttar Pradesh and elsewhere",
+      "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "timestamp": "2026-11-30T00:00:00+00:00",
+      "score": 17,
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
       "country": "India",
       "region": "South Asia",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Bill"
+        "Astrobase",
+        "SpaceXstyle"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6659,15 +6693,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "The Hindu"
+        "TechCrunch"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+44%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1IySUFJVmNGaXhydHhBbjd1QnVXd252MDFmZnkwRF8yVmlzdHdrT2h4cV9MOTZKOW9ZT25OZjRYMWxqR0VTVkNBYnh6T2hoelF5WW5WYXJnWVhhLTRrMmZjY1pnOEtiZHB5VnhXVEwzbkVVN3QzT3dyX0d0NGhHeG1sYw?oc=5",
@@ -13556,27 +13588,30 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Best Red-Light Therapy for Hair Growth and Restoration (2026)",
-      "link": "https://www.wired.com/story/best-red-light-therapy-for-hair-growth/",
-      "source": "Wired",
-      "timestamp": "2026-11-25T10:01:00+00:00",
-      "score": 17,
-      "summary": "Don\u2019t fly to Turkey just yet. Our WIRED testers saw visible hair regrowth with these red-light therapy devices.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "title": "Right-Wing Bloc Wins Spanish Election, Defeating S\u00e1nchez",
+      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+      "source": "NYT",
+      "timestamp": "2026-11-29T23:58:01+00:00",
+      "score": 14,
+      "summary": "Prime Minister Pedro S\u00e1nchez, one of Europe\u2019s most prominent left-wing leaders, lost Spain\u2019s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
+      "country": "Spain",
+      "region": "Europe",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "RedLight",
-        "Therapy",
-        "Hair",
-        "Growth",
-        "Restoration"
+        "Bloc",
+        "Wins",
+        "Spanish",
+        "Election",
+        "Defeating",
+        "Snchez"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13587,13 +13622,106 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Wired"
+        "NYT"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+59%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+      "source": "NYT",
+      "timestamp": "2026-11-29T23:56:59+00:00",
+      "score": 14,
+      "summary": "The loss by Prime Minister Pedro S\u00e1nchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+      "country": "Spain",
+      "region": "Europe",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Snchez",
+        "Loses",
+        "ReElection",
+        "Spain",
+        "Conservatives"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Outback fertiliser plant aims to reduce Australia's reliance on imports",
+      "link": "https://www.abc.net.au/news/2026-11-30/outback-queensland-fertiliser-plant-approved-reduce-imports/107435114",
+      "source": "ABC Australia",
+      "timestamp": "2026-11-29T23:48:02+00:00",
+      "score": 14,
+      "summary": "A new fertiliser manufacturing plant approved in outback Queensland aims to turn locally mined phosphate into fertiliser for Australian farmers, reducing reliance on overseas imports and strengthening the nation's food security.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Australias"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Cost of miscarriage prevention drug slashed to $25 per script",
+      "link": "https://www.abc.net.au/news/2026-11-30/miscarriage-prevention-drug-utrogestan-added-to-pbs/107441616",
+      "source": "ABC Australia",
+      "timestamp": "2026-11-29T23:47:07+00:00",
+      "score": 13,
+      "summary": "Australian women who have experienced three or more miscarriages will have cheaper access to a progesterone drug which improves their chances of a live birth.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Saudi coalition, Houthis trade strikes after evacuation warnings",
       "link": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece",
@@ -19943,141 +20071,6 @@
         "The Hindu"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Pakistan vs Sri Lanka: ACC Men\u2019s Asia Cup Rising Stars 2026 \u2013 teams, start time",
-      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-11-28T17:07:44+00:00",
-      "score": 15,
-      "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-      "country": "Pakistan",
-      "region": "South Asia",
-      "source_type": "Newswire",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Sri",
-        "Lanka",
-        "ACC",
-        "Mens",
-        "Asia",
-        "Cup",
-        "Rising",
-        "Stars"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Al Jazeera"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-11-28T17:00:58+00:00",
-      "score": 15,
-      "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-      "country": "Qatar",
-      "region": "Middle East",
-      "source_type": "Newswire",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Manchester",
-        "United",
-        "Pochettino"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Al Jazeera"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
-      "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
-      "source": "France24",
-      "timestamp": "2026-11-28T16:52:58+00:00",
-      "score": 12,
-      "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu on Saturday offered to make way for opposition leader Gadi Eisenkot, saying his rival could take office first if the two agree to alternate as prime minister. Netanyahu said threats to the country's very existence justified d...",
-      "country": "Israel",
-      "region": "Middle East",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Eisenkot"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "France24"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Airstrike on Myanmar wedding venue kills around 20, say witnesses",
-      "link": "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-11-28T22:04:30+05:30",
-      "score": 17,
-      "summary": "Myanmar has been in the throes of civil war since a coup deposed Aung San Suu Kyi's elected government in 2021, and monitoring group ACLED says more than 100,000 people have been killed on all sides",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
-      "entities": [
-        "Myanmar"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+48%",
       "heat_level": "LOW"
     }
   ],
@@ -33290,7 +33283,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.1,
+      "trend_score": 8.0,
       "source_count": 10,
       "sources_reporting": [
         "Bloomberg",
@@ -48978,7 +48971,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.7,
+      "trend_score": 8.6,
       "source_count": 16,
       "sources_reporting": [
         "GQ",
@@ -52545,6 +52538,39 @@
         "NHC"
       ],
       "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.7 - 30 km SSW of Petersville, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xraysy",
+      "source": "USGS",
+      "timestamp": "2026-11-29T23:51:24.044000+00:00",
+      "score": 15,
+      "summary": "Time2026-11-29 23:50:11 UTC2026-11-29 23:50:11 UTC at epicenterLocation62.238\u00b0N 150.952\u00b0WDepth79.50 km (49.40 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "SSW",
+        "Petersville",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
       "heat_level": "LOW"
     },
     {
@@ -59004,37 +59030,6 @@
         "USGS"
       ],
       "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.9 - 7 km NW of Pinnacles, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471071",
-      "source": "USGS",
-      "timestamp": "2026-11-28T22:43:09.678000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-28 22:41:32 UTC2026-11-28 22:41:32 UTC at epicenterLocation36.574\u00b0N 121.197\u00b0WDepth4.70 km (2.92 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Pinnacles"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
       "heat_level": "LOW"
     }
   ]
