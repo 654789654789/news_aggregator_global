@@ -1,6 +1,44 @@
 {
   "Politics": [
     {
+      "title": "Landmark Energy Permit Bill Clears Key House Procedural Vote",
+      "link": "https://www.livemint.com/politics/landmark-energy-permit-bill-clears-key-house-procedural-vote-11796154045905.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-02T01:10:45+05:30",
+      "score": 12,
+      "summary": "Landmark legislation to speed the federal approval process for major US energy projects cleared a key procedural hurdle in the US House, paving the way for a final vote later Tuesday.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Energy",
+        "Permit",
+        "Bill",
+        "Clears",
+        "Key",
+        "House",
+        "Procedural",
+        "Vote"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Livemint"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
       "link": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
       "source": "The Hindu",
@@ -6682,25 +6720,57 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
-      "link": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
-      "source": "PBS",
-      "timestamp": "2026-11-30T18:50:41-05:00",
-      "score": 14,
-      "summary": "In our news wrap Monday, the College Board says it's investigating a \"sophisticated AI\" cyberattack that exposed some user data, the Supreme Court heard arguments on whether school employees can sue their employers directly under Title IX and former Philippines President Duter...",
+      "title": "Amazon and Best Buy are running \u2018buy two get one free\u2019 video game sales",
+      "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "source": "Verge",
+      "timestamp": "2026-12-01T14:39:34-05:00",
+      "score": 12,
+      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, ...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
+      "source_type": "Tech Publication",
+      "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Wrap",
-        "College",
-        "Board"
+        "Best",
+        "Buy"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Verge"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-01T19:38:52+00:00",
+      "score": 17,
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Eon"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6711,13 +6781,11 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "PBS"
+        "TechCrunch"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+44%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Wrapped 2026: the annual app recaps are back again",
       "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
@@ -10514,8 +10582,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.9,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -10997,14 +11065,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 10.6,
+      "source_count": 16,
       "sources_reporting": [
+        "BBC",
+        "Bloomberg",
+        "Google News",
+        "PBS",
+        "Verge",
         "Wired"
       ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
+      "trend_accel": "+84%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
@@ -13421,85 +13494,6 @@
         "Wired"
       ],
       "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
-      "link": "https://www.wired.com/story/black-friday-streaming-deals-11-28-2026/",
-      "source": "Wired",
-      "timestamp": "2026-11-28T08:49:12+00:00",
-      "score": 17,
-      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here\u2019s how to take advantage.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Found",
-        "Best",
-        "Black",
-        "Friday",
-        "Streaming",
-        "Deals",
-        "Apple",
-        "Disney",
-        "HBO",
-        "Max"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Wired"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-      "link": "https://www.wired.com/story/best-black-friday-phone-deals-11-28-26/",
-      "source": "Wired",
-      "timestamp": "2026-11-28T08:20:03+00:00",
-      "score": 17,
-      "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Found",
-        "Best",
-        "Black",
-        "Friday",
-        "Deals",
-        "Phones",
-        "Pixel",
-        "Moto",
-        "Off"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Wired"
-      ],
-      "trend_accel": "+47%",
       "heat_level": "LOW"
     }
   ],
@@ -20114,6 +20108,74 @@
     }
   ],
   "Business": [
+    {
+      "title": "Millions of Trump Accounts Are Unclaimed, But Children Are Already Collecting Money",
+      "link": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
+      "source": "NYT",
+      "timestamp": "2026-12-01T19:40:00+00:00",
+      "score": 14,
+      "summary": "Also known as 530A accounts, the savings vehicles have accumulated a total of $9 billion, according to the Trump administration.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Trump",
+        "Accounts",
+        "Are",
+        "Unclaimed",
+        "But",
+        "Children",
+        "Already",
+        "Collecting",
+        "Money"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Gold declines as firm dollar weighs; US jobs data in focus",
+      "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-02T01:07:47+05:30",
+      "score": 12,
+      "summary": "GLOBAL-PRECIOUS:Gold declines as firm dollar weighs; US jobs data in focus",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Livemint"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Apollo\u2019s Grewal Cautions Credit Investors on AI Concentration",
       "link": "https://www.livemint.com/market/apollos-grewal-cautions-credit-investors-on-ai-concentration-11796152811210.html",
@@ -26743,57 +26805,24 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-      "source": "CNBC",
-      "timestamp": "2026-11-30T07:27:33+00:00",
-      "score": 15,
-      "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial\u2019s WLFI token tumbled more than 50%.",
+      "title": "Wireless communications technique improves quantum error correction in simulations",
+      "link": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-01T14:40:07-05:00",
+      "score": 12,
+      "summary": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "World",
-        "Liberty"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
-      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-      "source": "CNBC",
-      "timestamp": "2026-11-30T07:20:26+00:00",
-      "score": 14,
-      "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Sakana",
-        "CEO"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -26803,13 +26832,40 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "CNBC"
+        "Phys.org"
       ],
-      "trend_accel": "+43%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
+    {
+      "title": "New model helps detect sources on degraded historical astronomical plates",
+      "link": "https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-01T14:40:01-05:00",
+      "score": 10,
+      "summary": "Researchers have recently developed Plate-YOLO (\"\u661f\u9274\" in Chinese), an object detection model designed to calibrate historical astronomical plates. They also developed a method that uses the Gaia reference catalog to fine-tune the model for new archives.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "New genome analysis tool helps track how pathogens evolve and spread",
       "link": "https://phys.org/news/2026-12-genome-analysis-tool-track-pathogens.html",
@@ -32828,52 +32884,26 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Sports": [
     {
-      "title": "New educational program developed for an often-overlooked group of gifted children",
-      "link": "https://phys.org/news/2026-11-overlooked-group-gifted-children.html",
-      "source": "Phys.org",
-      "timestamp": "2026-11-27T14:10:01-05:00",
-      "score": 10,
-      "summary": "Pupils from families with a lower socio-economic status (SES) perform less well at school than children from families with a high socio-economic status. They are also less likely to be identified as gifted pupils. Ph.D. candidate Lineke van Tricht has developed a program for s...",
+      "title": "Sources: Saints QB Shough out indefinitely due to separated shoulder",
+      "link": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+      "source": "ESPN",
+      "timestamp": "2026-12-01T14:34:33-05:00",
+      "score": 14,
+      "summary": "Saints quarterback Tyler Shough is out indefinitely because of a separated shoulder he suffered in Sunday's loss to the Bengals, sources said.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-11-27T19:03:18+00:00",
-      "score": 12,
-      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
+      "source_type": "Sports Publication",
+      "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "African"
+        "Saints",
+        "Shough"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -32882,15 +32912,78 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 3,
       "sources_reporting": [
-        "BBC"
+        "ESPN"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+50%",
       "heat_level": "LOW"
-    }
-  ],
-  "Sports": [
+    },
+    {
+      "title": "Men's Bracketology: Louisville leaps, Houston stays No. 1 overall",
+      "link": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+      "source": "ESPN",
+      "timestamp": "2026-12-01T14:34:33-05:00",
+      "score": 15,
+      "summary": "Pat Kelsey's turnaround of the Cardinals (see: their dominant Las Vegas showing) bodes well for the storied program's Final Four hopes.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Bracketology",
+        "Louisville",
+        "Houston"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Japanese MMA fighter Sekihara, 35, dies after slam knockout",
+      "link": "https://www.espn.com/mma/story/_/id/50655525/japanese-mma-fighter-sho-sekihara-35-dies-being-kod",
+      "source": "ESPN",
+      "timestamp": "2026-12-01T14:34:33-05:00",
+      "score": 15,
+      "summary": "Sho Sekihara, a Japanese flyweight MMA fighter, has died at age 35 from injuries he suffered in a legal slam knockout in his debut for the Rizin 55 promotion.",
+      "country": "Japan",
+      "region": "East Asia",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "MMA",
+        "Sekihara"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Haloti Ngata, Ravens defensive tackle and Super Bowl champion, dies at 42 - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUJUNnNGU0ozOXBuQkgxeHR0VnQzSUx3aDM5WnNPWFlmZXlIXzZVVkRrT084WXlmOXUwLW9Bd0ZKZDFOdzZhbVRDUE82cDlQRWZKUk1rVkZCNTNTX2hPb0dpWDVZYWlLQVVGSVk5U19SOUlTZlY2ZFdEQ0xLaWh6TlpGVE9lWDRtSlRFSGRYYV9QMGZtWHNtTUl3TEdnY0pFRFlFcERvcEk4U28zU3FkWXpLTjV0UUQyRHc?oc=5",
@@ -39620,106 +39713,170 @@
       ],
       "trend_accel": "+43%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Bumrah rises to joint-second in Test bowling rankings, Rabada up to sixth",
-      "link": "https://www.cricinfo.com/ci/content/story/1563908.html?ex_cid=OTC-RSS",
-      "source": "Cricinfo",
-      "timestamp": "2026-11-25T10:05:40+00:00",
-      "score": 12,
-      "summary": "Rishabh Pant, Shubman Gill and Yashasvi Jaiswal have consolidated their places in the top ten among Test batters",
-      "country": "Global",
-      "region": "Global",
-      "source_type": "Custom Feed",
-      "trust_score": 7,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Test",
-        "Rabada"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Cricinfo"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "T20 Blast 2027 women's fixtures: Holders The Blaze change their name",
-      "link": "https://www.skysports.com/cricket/news/12040/13616042/vitality-blast-womens-fixtures-2027-matches-dates-and-day-by-day-schedule-including-finals-day",
-      "source": "Sky Sports",
-      "timestamp": "2026-11-25T10:00:00+00:00",
-      "score": 15,
-      "summary": "Check out the fixtures for the T20 Blast women\u2019s competition in 2027, which starts on Friday May 21 and concludes with Finals Day at Trent Bridge on Sunday July 18..",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Sports Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Blast",
-        "Holders",
-        "Blaze"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Sky Sports"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "T20 Blast 2027 men's fixtures: Northants look to defend their title",
-      "link": "https://www.skysports.com/cricket/news/12040/13616022/vitality-blast-mens-fixtures-2027-matches-dates-and-day-by-day-schedule-including-finals-day",
-      "source": "Sky Sports",
-      "timestamp": "2026-11-25T10:00:00+00:00",
-      "score": 15,
-      "summary": "Check out the fixtures for the T20 Blast men's competition in 2027, which starts on Friday May 21 and concludes with Finals Day at Edgbaston on Saturday July 17.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Sports Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Blast",
-        "Northants"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Sky Sports"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
     }
   ],
   "Entertainment": [
+    {
+      "title": "Everything We Know About \u2018The Housemaid\u2019s Secret\u2019 Film So Far",
+      "link": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
+      "source": "Deadline",
+      "timestamp": "2026-12-01T19:45:04+00:00",
+      "score": 14,
+      "summary": "A sequel to Paul Feig\u2019s The Housemaid will hit the big screen in 2027. The film started coming together at the beginning of 2026 when it was greenlit by Lionsgate. Several faces both in front of and behind the camera in the first film will return to reprise their roles for the...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Know",
+        "About",
+        "Housemaids",
+        "Secret",
+        "Film",
+        "Far"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Channel 4 Drops Controversial Huw Edwards Doc Hours Before Premiere",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/channel-4-drops-huw-edwards-doc-1236765899/",
+      "source": "THR",
+      "timestamp": "2026-12-01T19:43:50+00:00",
+      "score": 15,
+      "summary": "The embattled UK network\u2019s head chose to \u201cpause tonight\u2019s broadcast\u201d after being heavily criticized for airing a film about the disgraced former BBC anchor.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Drops",
+        "Controversial",
+        "Huw",
+        "Edwards",
+        "Doc",
+        "Hours",
+        "Before",
+        "Premiere"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Broadway Scores Best Thanksgiving Week Ever With $49M Gross; \u2018Hamilton\u2019 Nears $4M Take, \u2018A Few Good Men\u2019 Breaks House Record",
+      "link": "https://deadline.com/2026/12/broadway-best-thanksgiving-week-1237237039/",
+      "source": "Deadline",
+      "timestamp": "2026-12-01T19:32:07+00:00",
+      "score": 15,
+      "summary": "Broadway had its best attended and highest grossing Thanksgiving week in its recorded history, nor\u2019easters and delayed parades be damned. With Hamilton grossing nearly $4 million for one week and six other productions breaking the $2 million mark, the total for all 37 shows wa...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Scores",
+        "Best",
+        "Thanksgiving",
+        "Week",
+        "Ever",
+        "Gross",
+        "Hamilton",
+        "Nears",
+        "Take",
+        "Few",
+        "Good",
+        "Men",
+        "Breaks",
+        "House",
+        "Record"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Casey McQuiston on Predicting Texas\u2019 Blue Wave in \u2018Red, White & Royal Blue\u2019: \u201cI Am Never Wrong; I\u2019m Only Early\u201d",
+      "link": "https://www.hollywoodreporter.com/news/politics-news/red-white-and-royal-blue-author-texas-blue-wave-midterms-1236765293/",
+      "source": "THR",
+      "timestamp": "2026-12-01T19:31:45+00:00",
+      "score": 12,
+      "summary": "The author, who\u2019s got both a new novella and anticipated sequel lined up in the same universe, explains how their 2019 book's eerie prophecy came from years of watching organizers lay the groundwork",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "McQuiston",
+        "Predicting",
+        "Texas",
+        "Blue",
+        "Wave",
+        "Red",
+        "White",
+        "Royal",
+        "Never",
+        "Wrong",
+        "Only",
+        "Early"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
     {
       "title": "New York Film Critics Circle Picks \u2018You Can See Everything\u2019 as Best Film of 2026",
       "link": "https://www.hollywoodreporter.com/movies/movie-news/new-york-film-critics-circle-2026-winners-list-1236765748/",
@@ -47545,172 +47702,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "DWTS' Rylee Arnold, Walker Lyons Break Up After 2 Years of Dating",
-      "link": "https://www.eonline.com/news/1438496/dwts-rylee-arnold-walker-lyons-break-up-after-2-years-of-dating?cmpid=rss-syndicate-genericrss-us-top_stories",
-      "source": "E! News",
-      "timestamp": "2026-11-30T19:40:46+00:00",
-      "score": 15,
-      "summary": "Rylee Arnold is waltzing into a new chapter solo. The Dancing With the Stars pro confirmed she and Walker Lyons have broken up after two years of dating, sharing what led to her and the Brigham...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Rylee",
-        "Arnold",
-        "Walker",
-        "Lyons",
-        "Break",
-        "After",
-        "Years",
-        "Dating"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "E! News"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Outlander: Blood of My Blood\u2019 Bosses on Potentially Killing Off Key Couple: \u201cAll Bets Are Off\u201d for Future",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/outlander-blood-of-my-blood-season-2-finale-interview-1236764878/",
-      "source": "THR",
-      "timestamp": "2026-11-30T19:35:00+00:00",
-      "score": 12,
-      "summary": "Showrunner Matthew B. Roberts, joined by fellow executive producer Maril Davis, answers all of THR\u2019s burning questions after another eventful season in the \u2018Outlander\u2019 universe, while also addressing the likelihood of original cast cameos and sharing an update on plans for a s...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Blood",
-        "Bosses",
-        "Potentially",
-        "Killing",
-        "Off",
-        "Key",
-        "Couple",
-        "All",
-        "Bets",
-        "Are",
-        "Future"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Longtime U2 Manager Paul McGuinness Dies at 75: \u2018We Owe Him So Much\u2019",
-      "link": "https://variety.com/2026/music/news/paul-mcguiness-dead-u2-manager-1236961145/",
-      "source": "Variety",
-      "timestamp": "2026-11-30T19:23:52+00:00",
-      "score": 15,
-      "summary": "Paul McGuinness, who managed U2 for 35 years, from their earliest days as Dublin teenagers to becoming one of the biggest rock bands in history, died Monday, according to an announcement on the band\u2019s social media accounts. No cause of death was announced; he was 75. \u201cEven whe...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Manager",
-        "Paul",
-        "McGuinness",
-        "Dies",
-        "Owe",
-        "Him",
-        "Much"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 11,
-      "sources_reporting": [
-        "Deadline",
-        "Guardian",
-        "NHK",
-        "Reuters",
-        "THR",
-        "Variety"
-      ],
-      "trend_accel": "+83%",
-      "heat_level": "CRITICAL"
-    },
-    {
-      "title": "\u2018Concrete Land\u2019 Director to Buy Land for Family in Doc With Doha Prize Money, but Adds, \u2018They Changed My Life More Than I Changed Theirs\u2019",
-      "link": "https://variety.com/2026/film/global/concrete-land-asmahan-bkerat-doha-1236960851/",
-      "source": "Variety",
-      "timestamp": "2026-11-30T19:20:11+00:00",
-      "score": 12,
-      "summary": "A pet sheep named Badrya brought Palestinian-Jordanian filmmaker Asmahan Bkerat and her childhood friend and creative partner Ban Maraqa into the lives of the Najars, an Afro-Palestinian Bedouin family living on the outskirts of Amman. Intrigued when they spotted the family\u2019s ...",
-      "country": "Qatar",
-      "region": "Middle East",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Land",
-        "Director",
-        "Buy",
-        "Family",
-        "Doc",
-        "Doha",
-        "Prize",
-        "Money",
-        "Adds",
-        "They",
-        "Changed",
-        "Life",
-        "More",
-        "Than",
-        "Theirs"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -53097,6 +53088,40 @@
         "NHC"
       ],
       "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.5 - 54 km ESE of Knik River, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xukors",
+      "source": "USGS",
+      "timestamp": "2026-12-01T19:38:24.745000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-01 19:37:23 UTC2026-12-01 19:37:23 UTC at epicenterLocation61.315\u00b0N 147.945\u00b0WDepth29.30 km (18.21 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ESE",
+        "Knik",
+        "River",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
       "heat_level": "LOW"
     },
     {
@@ -59647,39 +59672,6 @@
         "USGS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.9 - 44 km E of Knik River, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xskdlt",
-      "source": "USGS",
-      "timestamp": "2026-11-30T17:26:09.789000+00:00",
-      "score": 15,
-      "summary": "Time2026-11-30 17:25:08 UTC2026-11-30 17:25:08 UTC at epicenterLocation61.399\u00b0N 148.093\u00b0WDepth24.00 km (14.91 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Knik",
-        "River",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
       "heat_level": "LOW"
     }
   ]
