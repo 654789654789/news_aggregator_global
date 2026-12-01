@@ -3942,7 +3942,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.4,
+      "trend_score": 11.3,
       "source_count": 15,
       "sources_reporting": [
         "AP",
@@ -3952,7 +3952,7 @@
         "PBS",
         "PBS"
       ],
-      "trend_accel": "+82%",
+      "trend_accel": "+81%",
       "heat_level": "CRITICAL"
     },
     {
@@ -13509,6 +13509,142 @@
   ],
   "World": [
     {
+      "title": "North Korean Leaders Usually Travel Abroad by Train \u2014 and in Style",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+      "source": "NYT",
+      "timestamp": "2026-12-01T03:08:54+00:00",
+      "score": 14,
+      "summary": "\u200bKim Jong-un is taking a slow-moving, bulletproof train dubbed \u201cThe Sun\u201d to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
+      "country": "South Korea",
+      "region": "East Asia",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Korean",
+        "Leaders",
+        "Usually",
+        "Travel",
+        "Abroad",
+        "Train",
+        "Style"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Accused claims memory loss from fall on evening of alleged murder",
+      "link": "https://www.abc.net.au/news/2026-12-01/merril-kelly-murder-trial-brian-barnes-quambatook/107446466",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-01T03:02:55+00:00",
+      "score": 12,
+      "summary": "The prosecution told the jury Merril Kelly was the 'heart and soul' of her small community and the accused man held a \"grudge\" against her.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "North Korea\u2019s Kim heads to China for first state visit",
+      "link": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-01T08:31:22+05:30",
+      "score": 12,
+      "summary": "Mr. Kim reportedly left Pyongyang by his private train on November 30 with top officials including senior Workers\u2019 Party official Jo Yong Won and Foreign Minister Choe Son Hui",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Koreas",
+        "Kim",
+        "China"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 11.5,
+      "source_count": 16,
+      "sources_reporting": [
+        "AP",
+        "BBC",
+        "BBC",
+        "Google News",
+        "NHK",
+        "NPR",
+        "The Hindu"
+      ],
+      "trend_accel": "+82%",
+      "heat_level": "CRITICAL"
+    },
+    {
+      "title": "Anthropic says AI could crack encryption protecting the internet",
+      "link": "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-01T03:01:05+00:00",
+      "score": 14,
+      "summary": "Anthropic said an algorithm developed by its AI models had lowered its \"long-term confidence\" in two major post-quantum encryption standards, raising questions about whether some protocols designed to protect data from future quantum computers are weaker than previously thought.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "SAD-BJP's Punjab poll promise: 5,000 units of free electricity for every household",
       "link": "https://timesofindia.indiatimes.com/india/sad-bjps-punjab-poll-promise-5000-units-of-free-electricity-for-every-household/articleshow/136311876.cms",
       "source": "Times of India",
@@ -13861,14 +13997,15 @@
       "breaking": false,
       "trending": true,
       "trend_score": 11.7,
-      "source_count": 15,
+      "source_count": 16,
       "sources_reporting": [
         "BBC",
         "Bloomberg",
         "Google News",
         "Guardian",
         "NHK",
-        "NPR"
+        "NPR",
+        "The Hindu"
       ],
       "trend_accel": "+86%",
       "heat_level": "CRITICAL"
@@ -14478,14 +14615,15 @@
       "breaking": false,
       "trending": true,
       "trend_score": 11.7,
-      "source_count": 17,
+      "source_count": 18,
       "sources_reporting": [
         "BBC",
         "Google News",
         "NHK",
         "NPR",
         "PBS",
-        "Reuters"
+        "Reuters",
+        "The Hindu"
       ],
       "trend_accel": "+87%",
       "heat_level": "CRITICAL"
@@ -18246,8 +18384,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 11.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 20,
       "sources_reporting": [
         "ABC Australia",
@@ -19913,126 +20051,6 @@
       "source_count": 4,
       "sources_reporting": [
         "NYT"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Developers offer another plot instead of refund, commission awards Rs 17.5L to couple",
-      "link": "https://timesofindia.indiatimes.com/legal/news/hyderabad-consumer-court-orders-developers-to-refund-balance-rs-17-5-lakh-with-9-interest-to-couple-who-paid-rs-20-lakh-advance-for-a-plot-says-buyers-cannot-be-forced-to-accept-another-plot-after-developers-allegedly-agreed-to-refund/articleshow/136280988.cms",
-      "source": "Times of India",
-      "timestamp": "2026-11-30T09:39:05+05:30",
-      "score": 15,
-      "summary": "A Hyderabad couple sought a refund for their advance payment due to issues with the property title. After not receiving the plot, the couple approached consumer court for their refund. The court ruled in favor of the couple and directed the developer to refund Rs 17.5 lakh wit...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Times of India"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Alleged kidnapper charged after 270km drive, police pursuit",
-      "link": "https://www.abc.net.au/news/2026-11-30/port-macquarie-tamworth-kidnapping-charge/107442264",
-      "source": "ABC Australia",
-      "timestamp": "2026-11-30T04:08:45+00:00",
-      "score": 13,
-      "summary": "A 46-year-old man is refused bail after allegedly kidnapping a woman in Port Macquarie and driving to Tamworth.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Spanish election may give far-right power for first time since dictatorship",
-      "link": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758",
-      "source": "ABC Australia",
-      "timestamp": "2026-11-30T04:06:49+00:00",
-      "score": 12,
-      "summary": "One of Europe's last leftist leaders has been defeated in Spain, where the conservative People's Party is expected to form a coalition with the far-right Vox party.",
-      "country": "Spain",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Ebola death toll tops 6,000 in DR Congo\u2019s worst outbreak on record",
-      "link": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-      "source": "France24",
-      "timestamp": "2026-11-30T03:51:47+00:00",
-      "score": 15,
-      "summary": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday. Authorities recorded 12,254 cases. Health and humanitarian sources said the toll could be higher ...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
-      "entities": [
-        "Congos"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "France24"
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
@@ -23839,7 +23857,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.4,
+      "trend_score": 9.3,
       "source_count": 13,
       "sources_reporting": [
         "AP",
@@ -23848,7 +23866,7 @@
         "Google News",
         "Reuters"
       ],
-      "trend_accel": "+72%",
+      "trend_accel": "+71%",
       "heat_level": "CRITICAL"
     },
     {
@@ -32925,6 +32943,38 @@
   ],
   "Sports": [
     {
+      "title": "New Zealand and India play out rare 0-0 series after rain spoils last day",
+      "link": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
+      "source": "Cricinfo",
+      "timestamp": "2026-12-01T03:01:19+00:00",
+      "score": 17,
+      "summary": "The draw took both New Zealand and India further away from qualification for the World Test Championship final",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Custom Feed",
+      "trust_score": 7,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Zealand",
+        "India"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Cricinfo"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "FSU coaching intel: Names to know as Glenn Schumann builds out his staff - 247Sports",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEttdDlkdjBtZmlWbDc4NXFGTDV2UjRlS0JRS29MWFo4M0VubXFDMUNqMVdDcGk0djgtV1NnaFFzaVA5dngwbXFkeVpvOWhUb0xtdnlBNmVWTXBONEFCZTlCcUxzWjUzTUlYSDJvNDFaRC1BUDIxZnV6Nk52aHlISmlzSkllNnZXbnFqWm1qM2ZSaE5nRXpnWU9pSWx0TnZLYjVSTmJfNl8xbGJ1VUtQcVFMWGpxckxCWkFjNWxBaGZKdHFHaTdaZUs3bU5pXy13QWNrVUlGRktQQQ?oc=5",
       "source": "Google News",
@@ -33286,7 +33336,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.9,
+      "trend_score": 7.8,
       "source_count": 12,
       "sources_reporting": [
         "BBC",
@@ -39705,24 +39755,34 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Entertainment": [
     {
-      "title": "'I live for these moments': Daniels again delivers in clutch for Commanders",
-      "link": "https://www.espn.com/nfl/story/_/id/50580514/jayden-daniels-delivers-another-late-game-drive-commanders-win-vs-bengals-mnf",
-      "source": "ESPN",
-      "timestamp": "2026-11-24T12:04:18-05:00",
-      "score": 14,
-      "summary": "After failing multiple times in late-game situations earlier this season, Commanders quarterback Jayden Daniels put together a second consecutive winning drive Monday night as Washington kicked a last-second field goal to beat Cincinnati 22-20.",
+      "title": "NBCUniversal Shutting Down Universal Studios Hollywood Tuesday as Storm Threatens L.A.",
+      "link": "https://www.hollywoodreporter.com/business/business-news/nbcuniversal-closing-universal-studios-hollywood-la-storm-1236765476/",
+      "source": "THR",
+      "timestamp": "2026-12-01T03:06:51+00:00",
+      "score": 12,
+      "summary": "The rare closure of the theme park comes as Los Angeles is set to receive pouring rain and flood conditions.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Sports Publication",
+      "source_type": "Entertainment",
       "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Climatic"
+      ],
       "entities": [
-        "Daniels",
-        "Commanders"
+        "Shutting",
+        "Down",
+        "Universal",
+        "Studios",
+        "Hollywood",
+        "Tuesday",
+        "Storm",
+        "Threatens"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -39731,15 +39791,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 4,
       "sources_reporting": [
-        "ESPN"
+        "THR"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
-    }
-  ],
-  "Entertainment": [
+    },
     {
       "title": "Gypsy Rose Blanchard Addresses Boyfriend Rumor After Ken Urker's Death",
       "link": "https://www.eonline.com/news/1438511/gypsy-rose-blanchard-not-dating-new-boyfriend-nick-lee-after-ken-urker?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -47820,49 +47878,6 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Rob Lowe Claims \u2018Hotel New Hampshire\u2019 Director Encouraged Cast to \u201cHave Sex With Each Other\u201d",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/",
-      "source": "THR",
-      "timestamp": "2026-11-29T19:32:40+00:00",
-      "score": 14,
-      "summary": "Lowe starred in director Tony Richardson's 1984 film with Nastassja Kinski and Jodie Foster.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Lowe",
-        "Claims",
-        "Hotel",
-        "New",
-        "Hampshire",
-        "Director",
-        "Encouraged",
-        "Cast",
-        "Have",
-        "Sex",
-        "Each",
-        "Other"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 10,
-      "sources_reporting": [
-        "THR",
-        "Variety"
-      ],
-      "trend_accel": "+68%",
-      "heat_level": "HOT"
     }
   ],
   "Lifestyle": [
@@ -52794,6 +52809,105 @@
         "NHC"
       ],
       "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.0 - 22 km SW of Tyonek, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdsea",
+      "source": "USGS",
+      "timestamp": "2026-12-01T03:13:05.013000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-01 03:11:51 UTC2026-12-01 03:11:51 UTC at epicenterLocation60.951\u00b0N 151.466\u00b0WDepth74.40 km (46.23 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Tyonek",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.9 - 7 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41583864",
+      "source": "USGS",
+      "timestamp": "2026-12-01T03:06:09.362000+00:00",
+      "score": 15,
+      "summary": "DYFI? - IITime2026-12-01 02:43:59 UTC2026-12-01 02:43:59 UTC at epicenterLocation33.845\u00b0N 118.469\u00b0WDepth12.69 km (7.89 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WSW",
+        "Hermosa",
+        "Beach"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.2 - 73 km ENE of Port Alsworth, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdhue",
+      "source": "USGS",
+      "timestamp": "2026-12-01T03:02:54.619000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-01 02:59:50 UTC2026-12-01 02:59:50 UTC at epicenterLocation60.483\u00b0N 153.121\u00b0WDepth16.60 km (10.31 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Port",
+        "Alsworth",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+58%",
       "heat_level": "LOW"
     },
     {
@@ -59248,113 +59362,6 @@
         "USGS"
       ],
       "trend_accel": "+60%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Green earthquake (Magnitude 7.5M, Depth:31km) in Rat Islands, Aleutian Islands 30/11/2026 03:07 UTC, Few people affected in MMI IV.",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027",
-      "source": "GDACS",
-      "timestamp": "2026-11-30T03:24:02+00:00",
-      "score": 15,
-      "summary": "On 11/30/2026 3:07:45 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 7.5M, Depth:31km.",
-      "country": "EU",
-      "region": "Europe",
-      "source_type": "International Monitoring",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Seismic"
-      ],
-      "entities": [
-        "Magnitude",
-        "Depthkm",
-        "Rat",
-        "Islands",
-        "Aleutian",
-        "UTC",
-        "Few",
-        "MMI"
-      ],
-      "severity_score": 9,
-      "alert_level": "critical",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "GDACS"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.8 - 12 km S of Fern Forest, Hawaii",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75078132",
-      "source": "USGS",
-      "timestamp": "2026-11-30T03:18:45.060000+00:00",
-      "score": 17,
-      "summary": "Time2026-11-30 03:15:09 UTC2026-11-30 03:15:09 UTC at epicenterLocation19.353\u00b0N 155.146\u00b0WDepth0.17 km (0.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Fern",
-        "Forest",
-        "Hawaii"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 7.5 - 293 km ESE of Attu Station, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/attpaoox",
-      "source": "USGS",
-      "timestamp": "2026-11-30T03:15:59.228000+00:00",
-      "score": 15,
-      "summary": "ShakeMap - V Time2026-11-30 03:07:45 UTC2026-11-30 03:07:45 UTC at epicenterLocation51.623\u00b0N 176.986\u00b0EDepth31.00 km (19.26 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ESE",
-        "Attu",
-        "Station",
-        "Alaska"
-      ],
-      "severity_score": 9,
-      "alert_level": "critical",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
       "heat_level": "LOW"
     }
   ]
