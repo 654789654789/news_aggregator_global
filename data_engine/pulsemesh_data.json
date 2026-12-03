@@ -1,6 +1,38 @@
 {
   "Politics": [
     {
+      "title": "Lawmakers more skeptical of Huang after hearing from Nvidia counsel",
+      "link": "https://thehill.com/policy/technology/6255763-lawmakers-skeptical-huang-nvidia-counsel/",
+      "source": "The Hill",
+      "timestamp": "2026-12-03T02:19:59+00:00",
+      "score": 12,
+      "summary": "House lawmakers appeared more skeptical of Nvidia CEO Jensen Huang\u2019s testimony after emerging from more than eight hours of questioning with Nvidia\u2019s general counsel Tim Teter on Wednesday. The chairs of the House Foreign Affairs Committee and House Select Committee on the Chi...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Huang",
+        "Nvidia"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Stevens says she\u2019s \u2018been sleeping like a baby\u2019 after El-Sayed fallout",
       "link": "https://thehill.com/homenews/campaign/6255735-stevens-defends-rogers-endorsement/",
       "source": "The Hill",
@@ -6598,23 +6630,26 @@
       ],
       "trend_accel": "+68%",
       "heat_level": "SURGING"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "ED attaches assets worth \u20b975.08 crore in Unitech case",
-      "link": "https://www.thehindu.com/news/national/ed-attaches-assets-worth-7508-crore-in-unitech-case/article71768045.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-02T13:17:58+05:30",
-      "score": 17,
-      "summary": "The ED says it has provisionally attached properties linked to land aggregators and other entities, taking the total attached in the case to about \u20b92,349 crore",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
+      "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "Verge",
+      "timestamp": "2026-12-02T21:27:25-05:00",
+      "score": 12,
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security -...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Unitech"
+        "Jensen",
+        "Huang"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6623,15 +6658,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 5,
       "sources_reporting": [
-        "The Hindu"
+        "Verge"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -13200,22 +13233,32 @@
       ],
       "trend_accel": "+53%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "US county court is now paper-only following cybersecurity incident",
-      "link": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
-      "source": "Verge",
-      "timestamp": "2026-11-30T05:35:46-05:00",
-      "score": 10,
-      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice...",
+      "title": "Strike in Kyiv kills 10, damages another European diplomatic building - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdC1NQzBjZUZNdXY3MG9WMW1mbVZTemJvX2kzeG5reU5TemhCTC1CTjJQUmFuRnAxV1gxU3V5RnBYZ3h0cVZndXlxSjM0ZWlOODgwa0xnMW1OcmtQeF9GaEZjaUw5akc2UkVKbHBuSExnWWR4Nk9UT3BZRUVaQjhuR3FqUzUybVkyanlOQWY4OHU1ZFRSSS0xZ3BmeWJTTmZYQ1NiLUhzeXNna0U?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-03T02:21:04+00:00",
+      "score": 15,
+      "summary": "Strike in Kyiv kills 10, damages another European diplomatic building The Washington PostGerman embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say BBCGerman embassy damaged as Russia pounds Ukraine, killing at least 21 Reuters'Center of Kyiv ...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Tech Publication",
+      "source_type": "Aggregator",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
+      "topic_tags": [
+        "Military",
+        "Geopolitics"
+      ],
+      "entities": [
+        "Kyiv",
+        "European",
+        "Washington",
+        "Post"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -13223,15 +13266,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "Verge"
+        "Google News"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "French runners fined $50k after filming social video on ancient Chilean site",
       "link": "https://www.abc.net.au/news/2026-12-03/french-athletes-fined-for-damaging-ancient-chilean-site/107455608",
@@ -19806,38 +19847,6 @@
         "The Hindu"
       ],
       "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Breaking: Bougainville's independence dream rejected by PNG",
-      "link": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-02T02:34:39+00:00",
-      "score": 14,
-      "summary": "PNG's parliament votes against ratifying a referendum to allow Bougainville to break away from PNG and become its own country.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bougainvilles",
-        "PNG"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": true,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -26616,6 +26625,39 @@
   ],
   "Science": [
     {
+      "title": "Satellite measures floodwater heights in Australian wetlands to within ten centimeters",
+      "link": "https://phys.org/news/2026-12-satellite-floodwater-heights-australian-wetlands.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-02T21:20:01-05:00",
+      "score": 12,
+      "summary": "Researchers from The Australian National University (ANU) have used new satellite technology to measure water levels in Australia's rivers and wetlands with an accuracy of better than 10 centimeters (4 inches), providing unprecedented insight into how water moves through the c...",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Climatic"
+      ],
+      "entities": [
+        "Australian"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Plant virologist's work leads to virus-resistant rice",
       "link": "https://phys.org/news/2026-12-virologist-virus-resistant-rice.html",
       "source": "Phys.org",
@@ -32632,37 +32674,6 @@
         "Phys.org"
       ],
       "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "New landslide model tracks debris beyond slope collapse to better predict hazards",
-      "link": "https://phys.org/news/2026-11-landslide-tracks-debris-slope-collapse.html",
-      "source": "Phys.org",
-      "timestamp": "2026-11-30T19:20:02-05:00",
-      "score": 10,
-      "summary": "With the Golden State's mix of wildfires and El Ni\u00f1o storms, Californians are all too aware of the hazards posed by landslides. But in truth, more lives, livelihoods and infrastructure are vulnerable than most risk assessments convey.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Climatic"
-      ],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+44%",
       "heat_level": "LOW"
     }
   ],
@@ -52909,6 +52920,105 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 1.8 - 42 km WSW of Petersville, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xwuinm",
+      "source": "USGS",
+      "timestamp": "2026-12-03T02:30:52.685000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-03 02:29:25 UTC2026-12-03 02:29:25 UTC at epicenterLocation62.407\u00b0N 151.558\u00b0WDepth96.80 km (60.15 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WSW",
+        "Petersville",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 0.7 - 65 km ENE of Pedro Bay, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xwuesi",
+      "source": "USGS",
+      "timestamp": "2026-12-03T02:27:54.190000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-03 02:25:02 UTC2026-12-03 02:25:02 UTC at epicenterLocation59.924\u00b0N 152.977\u00b0WDepth56.90 km (35.36 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Pedro",
+        "Bay",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+61%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.8 - 47 km N of Valdez, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xwtyyp",
+      "source": "USGS",
+      "timestamp": "2026-12-03T02:20:25.297000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-03 02:18:24 UTC2026-12-03 02:18:24 UTC at epicenterLocation61.555\u00b0N 146.384\u00b0WDepth27.20 km (16.90 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Valdez",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 1.6 - 68 km WNW of Happy Valley, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xwtong",
       "source": "USGS",
@@ -59429,104 +59539,6 @@
         "USGS"
       ],
       "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 4.7 - 22 km S of Hihifo, Tonga",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8",
-      "source": "USGS",
-      "timestamp": "2026-12-02T01:22:25.040000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-02 01:06:23 UTC2026-12-02 01:06:23 UTC at epicenterLocation16.154\u00b0S 173.833\u00b0WDepth108.16 km (67.21 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Hihifo",
-        "Tonga"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.2 - 50 km NE of Pedro Bay, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuvxdk",
-      "source": "USGS",
-      "timestamp": "2026-12-02T01:17:54.038000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-02 01:16:58 UTC2026-12-02 01:16:58 UTC at epicenterLocation60.074\u00b0N 153.417\u00b0WDepth27.20 km (16.90 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Pedro",
-        "Bay",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.9 - 13 km WSW of Tatitlek, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuvuij",
-      "source": "USGS",
-      "timestamp": "2026-12-02T01:15:07.328000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-02 01:13:45 UTC2026-12-02 01:13:45 UTC at epicenterLocation60.825\u00b0N 146.920\u00b0WDepth23.50 km (14.60 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WSW",
-        "Tatitlek",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
