@@ -1,6 +1,38 @@
 {
   "Politics": [
     {
+      "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+      "link": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+      "source": "PBS",
+      "timestamp": "2026-12-04T13:52:56-05:00",
+      "score": 14,
+      "summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Court",
+        "Maine"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "PBS"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
       "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
       "source": "NYT",
@@ -5933,7 +5965,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.8,
+      "trend_score": 10.7,
       "source_count": 18,
       "sources_reporting": [
         "BBC",
@@ -5943,7 +5975,7 @@
         "PBS",
         "The Hill"
       ],
-      "trend_accel": "+79%",
+      "trend_accel": "+78%",
       "heat_level": "CRITICAL"
     },
     {
@@ -6570,49 +6602,46 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee",
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6063526/nvidia-ceo-jensen-huang-testifies-before-the-senate-banking-committee",
-      "source": "NPR",
-      "timestamp": "2026-12-03T17:07:34-05:00",
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-04T18:52:15+00:00",
       "score": 12,
-      "summary": "Nvidia CEO Jensen Huang faced his first public congressional hearing, where Senators grilled him about national security concerns related to his affair and the diversion of Nvidia's chips to China.",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
+      "source_type": "Tech Publication",
+      "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "CEO",
-        "Jensen",
-        "Huang",
-        "Senate",
-        "Banking",
-        "Committee"
+        "Huangs",
+        "Nvidias"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 11,
+      "trending": true,
+      "trend_score": 10.4,
+      "source_count": 17,
       "sources_reporting": [
-        "BBC",
+        "AP",
         "Bloomberg",
-        "Google News",
-        "Guardian",
-        "NPR"
+        "NHK",
+        "TechCrunch",
+        "Verge",
+        "Wired"
       ],
-      "trend_accel": "+66%",
-      "heat_level": "SURGING"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+77%",
+      "heat_level": "CRITICAL"
+    },
     {
       "title": "Trump is flip-flopping on Jensen Huang",
       "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
@@ -6919,17 +6948,18 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.5,
-      "source_count": 16,
+      "trend_score": 10.5,
+      "source_count": 17,
       "sources_reporting": [
         "AP",
         "BBC",
         "Bloomberg",
+        "TechCrunch",
         "Verge",
         "Wired"
       ],
-      "trend_accel": "+70%",
-      "heat_level": "SURGING"
+      "trend_accel": "+80%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
@@ -8153,17 +8183,18 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.2,
-      "source_count": 10,
+      "trend_score": 10.2,
+      "source_count": 11,
       "sources_reporting": [
         "BBC",
         "NHK",
         "PBS",
+        "TechCrunch",
         "Verge",
         "Wired"
       ],
-      "trend_accel": "+66%",
-      "heat_level": "SURGING"
+      "trend_accel": "+76%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Google\u2019s easy-to-use mesh router is on sale for nearly a third of its usual price",
@@ -9127,8 +9158,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "AP",
@@ -13158,25 +13189,28 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-01T15:10:22+00:00",
+      "title": "UK and France accuse Russia of stooping to 'new low' over 'fake' transcript",
+      "link": "https://www.abc.net.au/news/2026-12-05/uk-and-france-accuse-russia-over-fake-transcript/107465078",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-04T18:54:44+00:00",
       "score": 12,
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "summary": "The alleged transcript purports to show France's President Emmanuel Macron and UK Prime Minister Andy Burnham wanting to prolong the war in Ukraine for years.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [
         "Geopolitics"
       ],
       "entities": [
-        "China"
+        "France",
+        "Russia"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13185,15 +13219,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "TechCrunch"
+        "ABC Australia"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
@@ -19760,30 +19792,56 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
+    }
+  ],
+  "Business": [
+    {
+      "title": "Potential government shutdown could derail holiday travel",
+      "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-04T18:59:00+00:00",
+      "score": 12,
+      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
     },
     {
-      "title": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Will Return Home",
-      "link": "https://www.nytimes.com/2026/12/03/world/americas/winner-of-venezuelas-2024-presidential-vote-edmundo-gonzalez-will-return-home.html",
-      "source": "NYT",
-      "timestamp": "2026-12-03T19:18:51+00:00",
-      "score": 15,
-      "summary": "His return follows that of his ally, Mar\u00eda Corina Machado, the country\u2019s most popular opposition leader.",
-      "country": "Venezuela",
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-04T18:58:12+00:00",
+      "score": 14,
+      "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+      "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
+      "source_type": "Broadcaster",
+      "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Venezuelas",
-        "Presidential",
-        "Vote",
-        "Edmundo",
-        "Gonzlez",
-        "Will",
-        "Return",
-        "Home"
+        "Jensen",
+        "Huang",
+        "Nvidia"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19792,15 +19850,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "NYT"
+        "CNBC"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Government shutdown threat could derail holiday travel",
       "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
@@ -26353,14 +26409,105 @@
       ],
       "trend_accel": "+60%",
       "heat_level": "LOW"
+    }
+  ],
+  "Science": [
+    {
+      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+      "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-04T14:00:11-05:00",
+      "score": 10,
+      "summary": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
     },
     {
-      "title": "Nvidia\u2019s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
-      "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
-      "source": "NYT",
-      "timestamp": "2026-12-03T14:21:32+00:00",
+      "title": "Rewriting the rules on how a spin glass can form",
+      "link": "https://phys.org/news/2026-12-rewriting-glass.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-04T14:00:06-05:00",
+      "score": 10,
+      "summary": "Spin glasses are among the most mysterious and least understood magnetic phases of matter. In conventional magnets, tiny magnetic moments, or spins, settle into an orderly arrangement below a certain temperature. However, in spin glasses, spins that have frustrated interaction...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "NASA volunteers tracked Artemis II, could help future missions",
+      "link": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-04T14:00:04-05:00",
       "score": 12,
-      "summary": "Strategic intelligence signal ingested from NYT.",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Artemis"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
+      "link": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html",
+      "source": "NYT",
+      "timestamp": "2026-12-04T18:51:33+00:00",
+      "score": 14,
+      "summary": "In newly released data from the deactivated Gaia spacecraft, astronomers think they\u2019ve found evidence for the contested world next door Proxima c.",
       "country": "US",
       "region": "Americas",
       "source_type": "Newspaper",
@@ -26369,9 +26516,13 @@
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Huang",
-        "Megaspeed",
-        "House"
+        "Telescope",
+        "May",
+        "Have",
+        "Found",
+        "Debated",
+        "Planet",
+        "Proxima"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26384,43 +26535,9 @@
       "sources_reporting": [
         "NYT"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+45%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-03T14:10:22+00:00",
-      "score": 15,
-      "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Trump",
-        "Media"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Science": [
     {
       "title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
       "link": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
@@ -29318,7 +29435,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.0,
+      "trend_score": 8.9,
       "source_count": 12,
       "sources_reporting": [
         "BBC",
@@ -29327,8 +29444,8 @@
         "NHK",
         "NYT"
       ],
-      "trend_accel": "+70%",
-      "heat_level": "CRITICAL"
+      "trend_accel": "+69%",
+      "heat_level": "SURGING"
     },
     {
       "title": "New scorpion species discovered in the extreme environment of Chile's Atacama Desert",
@@ -32447,124 +32564,6 @@
       "trending": false,
       "trend_score": 0.0,
       "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Public inquiry call after toxic waste documentary",
-      "link": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-02T20:27:07+00:00",
-      "score": 10,
-      "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "BBC"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Losing atoms could help catalysts last longer, scientists find",
-      "link": "https://phys.org/news/2026-12-atoms-catalysts-longer-scientists.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-02T15:20:04-05:00",
-      "score": 10,
-      "summary": "Catalysts usually become less effective when they lose metal atoms. However, an international research team has discovered an unusual exception: In a specially designed molecular structure, the initial loss of cobalt atoms can help the remaining catalyst resist further degrada...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "History of sustainability research analyzed and defined in new study",
-      "link": "https://phys.org/news/2026-12-history-sustainability.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-02T15:20:01-05:00",
-      "score": 12,
-      "summary": "The term \"sustainability\" generally refers to finding ways to avoid harming the longevity of the planet while still facilitating consumption that humans require. Businesses are often judged on such practices\u2014even though there is still no clear consensus on what constitutes sus...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "41 elephants die in Botswana, apparently of thirst",
-      "link": "https://phys.org/news/2026-12-elephants-die-botswana-apparently-thirst.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-02T15:10:01-05:00",
-      "score": 15,
-      "summary": "The government said at least 41 elephants have died in a Botswana game reserve, apparently from lack of water, in a new wildlife die-off in the country, which is prone to dry weather.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Botswana"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
       "sources_reporting": [
         "Phys.org"
       ],
@@ -39339,6 +39338,162 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Morgan Wallen\u2019s Chart Run \u2018Got (Even) Better\u2019 in 2026 With a Playful Kiss-Off Song",
+      "link": "https://variety.com/2026/music/news/morgan-wallen-i-got-better-hitmakers-1236965570/",
+      "source": "Variety",
+      "timestamp": "2026-12-04T19:00:00+00:00",
+      "score": 15,
+      "summary": "It\u2019s never a matter of if Morgan Wallen will place songs in the year-end top 25 \u2014 just which ones, and how many. His top hits this year included the title track from 2025\u2019s mega-selling \u201cI\u2019m the Problem\u201d album, plus his duet with Ella Langley on a fresh song she brought to him...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Wallens",
+        "Chart",
+        "Run",
+        "Got",
+        "Even",
+        "Better",
+        "Playful",
+        "KissOff",
+        "Song"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Elisabeth Moss Set For Peacock Home Invasion Drama Series \u2018The Break-In\u2019",
+      "link": "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/",
+      "source": "Deadline",
+      "timestamp": "2026-12-04T19:00:00+00:00",
+      "score": 12,
+      "summary": "On the heels of Apple\u2019s Imperfect Women, and with Hulu\u2019s Conviction upcoming, Elisabeth Moss has found her next lead TV role in The Break-In, a Peacock drama from the creatives behind the streamer\u2019s recent Critics\u2019 Choice and Golden Globe-nominated series All Her Fault. Megan ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Moss",
+        "Set",
+        "Peacock",
+        "Home",
+        "Invasion",
+        "Drama",
+        "Series",
+        "BreakIn"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 7,
+      "sources_reporting": [
+        "Deadline",
+        "Variety"
+      ],
+      "trend_accel": "+64%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Elisabeth Moss Set for Lead Role in Peacock Limited Series \u2018The Break-In\u2019",
+      "link": "https://variety.com/2026/tv/news/elisabeth-moss-peacock-limited-series-the-break-in-1236965910/",
+      "source": "Variety",
+      "timestamp": "2026-12-04T19:00:00+00:00",
+      "score": 12,
+      "summary": "Elisabeth Moss will star in the upcoming Peacock series adaptation of \u201cThe Break-In,\u201d Variety has learned. Moss will play the lead role of Alice Rathbone. She is the first cast member confirmed for the series. The series was announced at the streamer back in June. It is based ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Moss",
+        "Set",
+        "Lead",
+        "Role",
+        "Peacock",
+        "Limited",
+        "Series",
+        "BreakIn"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 7,
+      "sources_reporting": [
+        "Deadline",
+        "Variety"
+      ],
+      "trend_accel": "+60%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Brittany Mahomes Calls Out Paige DeSorbo Over \"Sad\" Allergy Comments",
+      "link": "https://www.eonline.com/news/1438617/brittany-mahomes-calls-out-paige-desorbo-over-comments-on-food-allergies?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-04T18:55:55+00:00",
+      "score": 14,
+      "summary": "Brittany Mahomes isn't giggling about Paige DeSorbo's latest commentary. The wife of Kansas City Chiefs quarterback Patrick Mahomes took issue with the Summer House alum jokingly calling out...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Mahomes",
+        "Calls",
+        "Out",
+        "Paige",
+        "DeSorbo",
+        "Over",
+        "Sad",
+        "Allergy",
+        "Comments"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "From \u2018Club Kid\u2019 to \u2018Elsinore\u2019 Queer Stories Gain Awards Momentum: \u2018What Gets My Queer Joy Going Is the Fact That They\u2019re All Commercial Films\u2019",
       "link": "https://variety.com/2026/film/focus/2027-oscars-queer-films-club-kid-elsinore-coward-1236962790/",
@@ -47185,165 +47340,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "After Breaking Records With \u2018The Odyssey,\u2019 Glendale\u2019s Historic Alex Theatre Prepares for 70mm Screenings of \u2018Dune 3\u2019",
-      "link": "https://variety.com/2026/film/features/alex-theatre-dune-3-70mm-1236963698/",
-      "source": "Variety",
-      "timestamp": "2026-12-03T18:06:10+00:00",
-      "score": 15,
-      "summary": "It\u2019s no secret that cinema is back \u2014 especially in the Los Angeles area. For the Alex Theatre in Glendale, Calif., that resurgence means more than just getting people back into the theater. Earlier this year, the historic venue became the highest-grossing theater to host 70mm ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Breaking",
-        "Records",
-        "Odyssey",
-        "Glendales",
-        "Historic",
-        "Alex",
-        "Theatre",
-        "Prepares",
-        "Screenings",
-        "Dune"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": true,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018NCIS: New York\u2019 and \u2018Cupertino\u2019 Renewed for Second Seasons at CBS",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/",
-      "source": "THR",
-      "timestamp": "2026-12-03T18:00:04+00:00",
-      "score": 12,
-      "summary": "The two rookie dramas have put up solid ratings numbers so far.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "New",
-        "York",
-        "Cupertino",
-        "Renewed",
-        "Second",
-        "Seasons",
-        "CBS"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 14,
-      "sources_reporting": [
-        "Deadline",
-        "Guardian",
-        "NHK",
-        "PBS",
-        "THR",
-        "Variety"
-      ],
-      "trend_accel": "+88%",
-      "heat_level": "CRITICAL"
-    },
-    {
-      "title": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/tcm-michael-caine-tribute-1236768160/",
-      "source": "THR",
-      "timestamp": "2026-12-03T18:00:00+00:00",
-      "score": 14,
-      "summary": "\u2018The Ipcress File,\u2019 \u2018Get Carter,\u2019 \u2018The Italian Job,\u2019 \u2018Hannah and Her Sisters\u2019 and \u2018Alfie\u2019 are among his movies being shown in January and March.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Honor",
-        "Michael",
-        "Caine",
-        "EightFilm",
-        "Tribute",
-        "Exclusive"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018NCIS: New York\u2019 & \u2018Cupertino\u2019 Renewed For Season 2 By CBS",
-      "link": "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
-      "source": "Deadline",
-      "timestamp": "2026-12-03T18:00:00+00:00",
-      "score": 15,
-      "summary": "You can set the clock by CBS. On Dec. 3, 2025, the network gave early Season 2 renewals to its two new fall drama series, Sheriff Country and Boston Blue, while deferring decision on its new fall comedy, DMV. Exactly a year later to the day, the network has given early Season ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "New",
-        "York",
-        "Cupertino",
-        "Renewed",
-        "Season",
-        "CBS"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 15,
-      "sources_reporting": [
-        "AP",
-        "BBC",
-        "Deadline",
-        "NPR",
-        "THR",
-        "Variety"
-      ],
-      "trend_accel": "+82%",
-      "heat_level": "CRITICAL"
     }
   ],
   "Lifestyle": [
@@ -52496,87 +52492,106 @@
       ],
       "trend_accel": "+67%",
       "heat_level": "SURGING"
-    },
-    {
-      "title": "Bogner\u2019s 2026 Black Friday Sale Will Have You Covered on the Slopes",
-      "link": "https://www.gq.com/gallery/bogner-black-friday-sale-11-27-2026",
-      "source": "GQ",
-      "timestamp": "2026-11-27T18:54:27+00:00",
-      "score": 15,
-      "summary": "Bogner is letting you shred through their sale section with a clean 25% off this Black Friday.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Black",
-        "Friday",
-        "Sale",
-        "Will",
-        "Have",
-        "You",
-        "Covered",
-        "Slopes"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "GQ"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Models Off-Duty Love a Salmon Sneaker\u2014Black Friday 2026 Lets You Get a Pair for Less",
-      "link": "https://www.vogue.com/article/salomon-sneakers-black-friday-sale-2026",
-      "source": "Vogue",
-      "timestamp": "2026-11-27T18:48:12+00:00",
-      "score": 17,
-      "summary": "It\u2019s no secret the model off-duty set loves a comfy shoe, with Salomon sneakers being one of their top choices\u2014get a pair for less this Black Friday.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "OffDuty",
-        "Love",
-        "Salmon",
-        "SneakerBlack",
-        "Friday",
-        "Lets",
-        "You",
-        "Get",
-        "Pair",
-        "Less"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Vogue"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.4 - 1 km NW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473671",
+      "source": "USGS",
+      "timestamp": "2026-12-04T18:59:28.411000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-04 18:57:50 UTC2026-12-04 18:57:50 UTC at epicenterLocation38.784\u00b0N 122.768\u00b0WDepth3.45 km (2.14 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.7 - 50 km NNE of Chitina, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzxbwm",
+      "source": "USGS",
+      "timestamp": "2026-12-04T18:52:14.804000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-04 18:50:39 UTC2026-12-04 18:50:39 UTC at epicenterLocation61.931\u00b0N 144.061\u00b0WDepth0.30 km (0.19 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "NNE",
+        "Chitina",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 5.0 - Prince Edward Islands region",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
+      "source": "USGS",
+      "timestamp": "2026-12-04T18:50:25.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-04 18:30:30 UTC2026-12-04 18:30:30 UTC at epicenterLocation43.831\u00b0S 41.571\u00b0EDepth10.00 km (6.21 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Prince",
+        "Edward",
+        "Islands"
+      ],
+      "severity_score": 7,
+      "alert_level": "high",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.5 - 8 km NE of Coso Junction, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585408",
@@ -59085,104 +59100,6 @@
         "GDACS"
       ],
       "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.9 - 88 km SE of King Salmon, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxxqdk",
-      "source": "USGS",
-      "timestamp": "2026-12-03T17:10:34.549000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-03 17:07:49 UTC2026-12-03 17:07:49 UTC at epicenterLocation58.204\u00b0N 155.463\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "King",
-        "Salmon",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.5 - 22 km WSW of Patterson, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473186",
-      "source": "USGS",
-      "timestamp": "2026-12-03T16:37:21.319000+00:00",
-      "score": 15,
-      "summary": "DYFI? - IIITime2026-12-03 16:15:57 UTC2026-12-03 16:15:57 UTC at epicenterLocation37.396\u00b0N 121.355\u00b0WDepth-0.40 km (-0.25 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WSW",
-        "Patterson"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.9 - 85 km NNW of Karluk, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxwhdy",
-      "source": "USGS",
-      "timestamp": "2026-12-03T16:28:04.014000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-03 16:27:28 UTC2026-12-03 16:27:28 UTC at epicenterLocation58.243\u00b0N 155.132\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Karluk",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
       "heat_level": "LOW"
     }
   ]
