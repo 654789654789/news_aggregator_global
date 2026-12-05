@@ -1,6 +1,37 @@
 {
   "Politics": [
     {
+      "title": "Trump official says Huang lost security clearance, \u2018no plans\u2019 for reinstatement",
+      "link": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+      "source": "The Hill",
+      "timestamp": "2026-12-05T01:18:36+00:00",
+      "score": 12,
+      "summary": "Energy Secretary Chris Wright said Friday Nvidia CEO Jensen Huang lost the security clearance needed for government lab access when he resigned amid a high-profile scandal surrounding his extramarital affairs, one of which involved an alleged Chinese intelligence asset. \u201cIt wa...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Huang"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Akhilesh alleges large-scale 'fraud\u2019 in U.P. voter lists, says SP will form separate committee to monitor",
       "link": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-alleges-large-scale-fraud-in-up-voter-lists-says-sp-will-form-separate-committee-to-monitor/article71778042.ece",
       "source": "The Hindu",
@@ -6597,26 +6628,27 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "FBI arrests Indian gangster Major Singh in California",
-      "link": "https://www.thehindu.com/news/national/fbi-arrests-indian-gangster-major-singh-in-california/article71775886.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-04T11:21:47+05:30",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-05T01:29:08+00:00",
       "score": 12,
-      "summary": "According to the FBI, the Jaggu Bhagwanpuria gang is an organised transnational criminal organisation that originated in Punjab and operated in the California district of the U.S. and elsewhere",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Indian",
-        "Major",
-        "Singh",
-        "California"
+        "SEC",
+        "Nvidia",
+        "Huang"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6625,15 +6657,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "The Hindu"
+        "TechCrunch"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
       "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -13167,25 +13197,25 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Jensen Huang doesn't think he gave secret info to Chinese spy, he tells Congress",
-      "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "source": "Ars",
-      "timestamp": "2026-12-01T18:40:54+00:00",
-      "score": 12,
-      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Fire in Perth's south contained as warm conditions persist",
+      "link": "https://www.abc.net.au/news/2026-12-05/bertram-the-spectacles-perth-bushfire-contained-firefighters/107465540",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-05T01:29:43+00:00",
+      "score": 14,
+      "summary": "A bushfire that reached an emergency level yesterday afternoon and forced some residents to evacuate from the Bertram area has been contained, as firefighters continue to patrol.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Huang",
-        "Chinese",
-        "Congress"
+        "Perths"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13196,13 +13226,47 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Ars"
+        "ABC Australia"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+44%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Tiger Woods last, Scottie Scheffler first at Hero World Challenge",
+      "link": "https://www.abc.net.au/news/2026-12-05/tiger-woods-sits-dead-last-after-putting-woes/107465554",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-05T01:28:43+00:00",
+      "score": 12,
+      "summary": "Tiger Woods says he is happier with his play on day two of the Hero Challenge, but putting problems continued as he carded a three-over 75 on his return to professional golf.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Woods",
+        "Scottie",
+        "Scheffler",
+        "Hero",
+        "World",
+        "Challenge"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Police look for truck after rock kills bus driver",
       "link": "https://www.abc.net.au/news/2026-12-05/vic-police-look-for-truck-after-donnybrook-fatal/107465410",
@@ -19705,25 +19769,27 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-12-04T01:47:51+00:00",
+      "title": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-05T01:30:51+00:00",
       "score": 14,
-      "summary": "Haitian and El Salvadoran troops have retaken key sites in a gang-controlled area near Port-au-Prince.",
-      "country": "Qatar",
-      "region": "Middle East",
-      "source_type": "Newswire",
+      "summary": "Follow live updates on the release of the transcript of Nvidia CEO Jensen Huang's closed-door House testimony.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Haitian"
+        "Nvidia",
+        "CEO",
+        "Live"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19732,51 +19798,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 3,
       "sources_reporting": [
-        "Al Jazeera"
+        "CNBC"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Canadian tourist injured in crocodile attack on Mexico beach - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzZCc2NUSlNMemREbHRHTFVzSHNpNVJrWFZUNjRaUXpRMmZibTAwQ0ZFQkl4cjNjMllZVnd5clE1LUstTU9LRzBLWjR0WXAtWFM4aWF0bWZuOTg2S1h0aGNnSGJ2NGF5a1hSLXVDTEhiM1pQWWJVQmlDdHZoeV8zNlpHSjJid0tseUVyRTVkd1FwM2Z4cUp1Zk1LTEtRSEHSAaQBQVVfeXFMUGpsemo4S1YzZlFoYWYzQ25mZFJKR3lrX29PZ1ROenE5emtjQkhBUFFkTHNNLXVlcDBzNkdWRkdMelNPU1VmNmVXQ05pX3lhRlBnS2hEMU1WeTRfTHIxSF9KLWNMTW5wNDlQUHRUU2ItTUhHYmt4VERfMzZkVzIzM2VRa3NIVWxNOGxCTkhNaC15UG41TG12LUdIWld1WloxZktlX3Y?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-04T01:18:45+00:00",
-      "score": 12,
-      "summary": "Canadian tourist injured in crocodile attack on Mexico beach ABC News - Breaking News, Latest News and VideosSwimmer mauled by crocodile at Mexican tourist resort The TelegraphVideo shows tourist try to escape crocodile attack in Mexico YahooHorror moment tourist is dragged un...",
-      "country": "Canada",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Mexico",
-        "ABC",
-        "News",
-        "Breaking",
-        "Latest",
-        "Videos"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": true,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+43%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Business": [
     {
       "title": "Jensen Huang said \u2018I do not recall\u2019 more than 100 times in House testimony \u2014 and other new takeaways",
       "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
@@ -26298,37 +26326,6 @@
         "CNBC"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-      "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "timestamp": "2026-12-03T17:52:00+00:00",
-      "score": 14,
-      "summary": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Financial Publication",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "These"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "MarketWatch"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -33515,7 +33512,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.5,
+      "trend_score": 7.4,
       "source_count": 16,
       "sources_reporting": [
         "Google News",
@@ -39251,6 +39248,124 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Lisa Maxwell Shares Cause of Death of 27-Year-Old Daughter Beau Jessup",
+      "link": "https://www.eonline.com/news/1438631/lisa-maxwell-shares-daughter-beau-jessups-cause-of-death-as-malnutrition?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-05T01:20:19+00:00",
+      "score": 15,
+      "summary": "Lisa Maxwell is sharing more insight into the death of her daughter Beau Jessup. Less than a month after the Columbia University journalism student died in New York City at the age of 27, the...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Maxwell",
+        "Shares",
+        "Cause",
+        "Death",
+        "YearOld",
+        "Daughter",
+        "Beau",
+        "Jessup"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+      "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
+      "source": "Variety",
+      "timestamp": "2026-12-05T01:19:47+00:00",
+      "score": 15,
+      "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department\u2019s pardon website on...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Holiday",
+        "Gets",
+        "Trump",
+        "Pardon",
+        "Drug",
+        "Case"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom \u2018Clyde\u2019, Reuniting With \u2018Hannah Montana\u2019 Co-Creator Barry O\u2019Brien",
+      "link": "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
+      "source": "Deadline",
+      "timestamp": "2026-12-05T01:18:55+00:00",
+      "score": 12,
+      "summary": "With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four key auspices have re-teamed for a new music-driven sitcom, Clyde. Hannah Montana series regulars Billy Ray Cyrus and Jason Earles are set to star in the proj...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ray",
+        "Cyrus",
+        "Jason",
+        "Earles",
+        "Headline",
+        "MusicThemed",
+        "Sitcom",
+        "Clyde",
+        "Reuniting",
+        "Hannah",
+        "Montana",
+        "CoCreator",
+        "Barry",
+        "OBrien"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "\u2018Sunrise On The Reaping\u2019 Harvesting No. 1 With $21M; \u2018Violent Night 2\u2019 $13M+ WW Opening \u2013 Box Office Update",
       "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
@@ -47147,125 +47262,6 @@
         "Variety"
       ],
       "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Zendaya Didn\u2019t Executive Produce Final Season of \u2018Euphoria\u2019 Because \u201cIt Was Better for Me Not to Be as Involved\u201d",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/zendaya-euphoria-executive-produce-season-3-not-as-involved-1236769016/",
-      "source": "THR",
-      "timestamp": "2026-12-03T22:03:00+00:00",
-      "score": 12,
-      "summary": "The Emmy winner executive produced season two of the HBO series, and is addressing why she didn't EP season three.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Didnt",
-        "Executive",
-        "Produce",
-        "Final",
-        "Season",
-        "Euphoria",
-        "Because",
-        "Was",
-        "Better",
-        "Not",
-        "Involved"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Disney Adds Ex-Walmart CEO Doug McMillon To Board Of Directors As Bob Iger Wraps Final Term",
-      "link": "https://deadline.com/2026/12/disney-walmart-doug-mcmillon-board-directors-bob-iger-exits-1237240170/",
-      "source": "Deadline",
-      "timestamp": "2026-12-03T21:59:35+00:00",
-      "score": 12,
-      "summary": "Disney has added former Walmart CEO Doug McMillon to its board of directors, to fill the seat of the soon-to-depart CEO Bob Iger. The company said McMillon\u2019s appointment will take effect on February 2, 2027. Iger\u2019s current contract with Disney runs out at the end of December. ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Adds",
-        "ExWalmart",
-        "CEO",
-        "Doug",
-        "McMillon",
-        "Board",
-        "Directors",
-        "Bob",
-        "Iger",
-        "Wraps",
-        "Final",
-        "Term"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Night Custodians Form Union at Knott\u2019s Berry Farm",
-      "link": "https://www.hollywoodreporter.com/business/business-news/night-custodians-union-knotts-berry-farm-1236768632/",
-      "source": "THR",
-      "timestamp": "2026-12-03T21:56:23+00:00",
-      "score": 12,
-      "summary": "A group of full-time, part-time and seasonal workers at the Orange County institution has opted to join LiUNA Local 724.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Custodians",
-        "Form",
-        "Union",
-        "Knotts",
-        "Berry",
-        "Farm"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
