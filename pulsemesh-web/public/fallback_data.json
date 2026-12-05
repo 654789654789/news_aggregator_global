@@ -6659,6 +6659,37 @@
   ],
   "Tech": [
     {
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "Verge",
+      "timestamp": "2026-12-05T14:49:32-05:00",
+      "score": 14,
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Anthropic"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Verge"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch",
@@ -7468,7 +7499,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.1,
+      "trend_score": 10.0,
       "source_count": 17,
       "sources_reporting": [
         "AP",
@@ -13194,23 +13225,27 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-01T20:16:23+00:00",
-      "score": 14,
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
+      "title": "Serbia\u2019s next gov\u2019t to stop arms exports to Israel, says student movement",
+      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "source": "Al Jazeera",
+      "timestamp": "2026-12-05T19:56:43+00:00",
+      "score": 12,
+      "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel\u2019s Gaza war as genocide.",
+      "country": "Israel",
+      "region": "Middle East",
+      "source_type": "Newswire",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Geopolitics"
+      ],
       "entities": [
-        "Starmind"
+        "Israel"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13219,15 +13254,47 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 2,
       "sources_reporting": [
-        "TechCrunch"
+        "Al Jazeera"
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Fort Hood shooter executed by firing squad in first US military execution since 1961",
+      "link": "https://timesofindia.indiatimes.com/world/us/nidal-hasan-executed-by-firing-squad-at-fort-hood-first-us-military-execution-since-1961/articleshow/136489071.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-06T01:17:10+05:30",
+      "score": 15,
+      "summary": "Nidal Malik Hasan was executed by firing squad at Fort Hood, Texas, for killing 13 people in 2009. His execution marked the first military execution since 1961 and the only firing squad execution since World War II. Around 70 people attended the execution, which did not includ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Hood"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 8,
+      "sources_reporting": [
+        "France24",
+        "Times of India"
+      ],
+      "trend_accel": "+60%",
+      "heat_level": "HOT"
+    },
     {
       "title": "US military puts Fort Hood shooter to death by firing squad, first time since 1961",
       "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
@@ -13253,14 +13320,22 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 11.1,
+      "source_count": 14,
       "sources_reporting": [
-        "France24"
+        "ABC Australia",
+        "BBC",
+        "Bloomberg",
+        "CBC News",
+        "France24",
+        "NHK",
+        "Reuters",
+        "The Hindu",
+        "Times of India"
       ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
+      "trend_accel": "+85%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
@@ -13737,8 +13812,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": true,
-      "trending": true,
-      "trend_score": 11.1,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "ABC Australia",
@@ -19719,69 +19794,47 @@
       ],
       "trend_accel": "+53%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "HIV/AIDS: Treatment has greatly improved, but \u2018the burden is still on the person because of stigma\u2019",
-      "link": "https://www.france24.com/en/hiv-aids-treatment-has-greatly-improved-but-the-burden-is-still-on-the-person-because-of-stigma",
-      "source": "France24",
-      "timestamp": "2026-12-04T14:05:14+00:00",
-      "score": 14,
-      "summary": "People living with HIV can now have the same life expectancy as people without the virus, yet many continue to face stigma. Axelle Delinotte, a board member of the Families Committee, an association founded by 60 families in the Paris region affected by HIV, discusses the prog...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Treatment"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "France24"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "AirAsia to impose carbon surcharge on international flights",
-      "link": "https://www.thehindu.com/news/international/airasia-to-impose-carbon-surcharge-on-international-fights/article71776394.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-04T19:18:36+05:30",
-      "score": 12,
-      "summary": "From January 15, a levy of between $0.48 and $3.58 will be added to flight prices, depending on the route and seat type, the airline said",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
     }
   ],
   "Business": [
+    {
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-05T19:53:50+00:00",
+      "score": 15,
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Army",
+        "Maj",
+        "Nidal",
+        "Hasan",
+        "Fort",
+        "Hood"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
       "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
@@ -26304,39 +26357,6 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-03T21:28:10+00:00",
-      "score": 12,
-      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "November",
-        "Friday",
-        "Heres"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
@@ -29811,7 +29831,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.7,
+      "trend_score": 8.6,
       "source_count": 11,
       "sources_reporting": [
         "BBC",
@@ -30886,7 +30906,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.9,
+      "trend_score": 7.8,
       "source_count": 15,
       "sources_reporting": [
         "BBC",
@@ -38966,6 +38986,162 @@
   ],
   "Entertainment": [
     {
+      "title": "Final Golden Globes Nominations Predictions: \u2018The Odyssey\u2019 Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
+      "link": "https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/",
+      "source": "Variety",
+      "timestamp": "2026-12-05T20:01:11+00:00",
+      "score": 12,
+      "summary": "Netflix and Homer are predicted to rule the Globes. Christopher Nolan\u2019s \u201cThe Odyssey\u201d is heading into Monday\u2019s nominations morning as the film to beat. The Universal Pictures epic is projected to land 10 nominations: motion picture (drama), director, screenplay, score, cinemat...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Golden",
+        "Globes",
+        "Nominations",
+        "Predictions",
+        "Odyssey",
+        "Chases",
+        "History",
+        "Robert",
+        "Pattinson",
+        "Eyes",
+        "Rare",
+        "Film",
+        "Hat",
+        "Trick"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Marlyne Barrett Dies: \u2018Chicago Med\u2019 Star Was 48",
+      "link": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/",
+      "source": "Deadline",
+      "timestamp": "2026-12-05T20:00:00+00:00",
+      "score": 15,
+      "summary": "The One Chicago family has suffered a big loss: Chicago Med original cast member Marlyne Barrett passed away earlier today, Dec. 5, after a brief illness. She was 48. According to Barrett\u2019s family, the illness was not related to her previous battle with cancer. Barrett is best...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Barrett",
+        "Dies",
+        "Chicago",
+        "Med",
+        "Star",
+        "Was"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 8,
+      "sources_reporting": [
+        "Deadline",
+        "Variety"
+      ],
+      "trend_accel": "+66%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Marlyne Barrett, \u2018Chicago Med\u2019 Actor, Dies at 48",
+      "link": "https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636/",
+      "source": "Variety",
+      "timestamp": "2026-12-05T20:00:00+00:00",
+      "score": 15,
+      "summary": "Marlyne Barrett, best known for her role as Maggie Lockwood on NBC\u2019s \u201cChicago Med,\u201d died on Dec. 5 after a brief illness. She was 48. \u201cMarlyne was a valued member of the Wolf and Chicago families, and we are deeply saddened to lose her so soon,\u201d Peter Jankowski, COO of Wolf En...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Barrett",
+        "Chicago",
+        "Med",
+        "Actor",
+        "Dies"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 7,
+      "sources_reporting": [
+        "Deadline",
+        "Variety"
+      ],
+      "trend_accel": "+60%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Mike Leigh Breaks Down the Emotional Bedside Singalong in \u2018Tender Loving Care\u2019",
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696/",
+      "source": "THR",
+      "timestamp": "2026-12-05T20:00:00+00:00",
+      "score": 12,
+      "summary": "The 83-year-old filmmaker breaks down a quiet family scene from the film which was crafted through his signature unscripted process.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Leigh",
+        "Breaks",
+        "Down",
+        "Emotional",
+        "Bedside",
+        "Singalong",
+        "Tender",
+        "Loving",
+        "Care"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Cypriot Writer-Director Myrsini Aristidou On Her \u201cVery Personal\u201d Debut Feature \u2018Hold Onto Me\u2019 \u2013 Contenders International",
       "link": "https://deadline.com/2026/12/hold-onto-me-myrsini-aristidou-interview-cyprus-oscars-1237240797/",
       "source": "Deadline",
@@ -41069,7 +41245,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.0,
+      "trend_score": 10.9,
       "source_count": 19,
       "sources_reporting": [
         "AP",
@@ -41079,7 +41255,7 @@
         "THR",
         "Variety"
       ],
-      "trend_accel": "+87%",
+      "trend_accel": "+86%",
       "heat_level": "CRITICAL"
     },
     {
@@ -46867,155 +47043,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Only Murders in the Building\u2019 Goes to London",
-      "link": "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html",
-      "source": "NYT",
-      "timestamp": "2026-12-04T10:02:35+00:00",
-      "score": 12,
-      "summary": "Season 6 of the mystery comedy usually called \u201cOnly Murders in the Building\u201d heads to London, with familiar British faces and a playful approach to cultural conflict.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Murders",
-        "Building",
-        "Goes",
-        "London"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Lana Del Rey Drops First Holiday Song \u2018Calico Christmas\u2019",
-      "link": "https://variety.com/2026/music/news/lana-del-rey-holiday-song-calico-christmas-1236965492/",
-      "source": "Variety",
-      "timestamp": "2026-12-04T09:54:32+00:00",
-      "score": 12,
-      "summary": "Lana Del Rey has gifted the world her first-ever holiday song, \u201cCalico Christmas.\u201d Backed by piano and a healthy dose of jingle bells, the track sees the singer-songwriter croon about pancakes, velvet stockings, candy canes and other festive fare. \u201cThis holiday, things will be...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Del",
-        "Rey",
-        "Drops",
-        "First",
-        "Holiday",
-        "Song",
-        "Calico",
-        "Christmas"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Trump Administration \u2018Concerned\u2019 by \u2018Netflix Tax\u2019 Proposals in U.K.",
-      "link": "https://variety.com/2026/tv/global/netflix-tax-uk-bbc-concerning-state-department-1236965501/",
-      "source": "Variety",
-      "timestamp": "2026-12-04T09:47:59+00:00",
-      "score": 12,
-      "summary": "The State Department has said it is concerned about a proposed \u201cNetflix tax\u201d in the U.K. to fund the BBC. Currently U.K. viewers must pay a \u00a3180 ($240) annual charge called a \u201clicense fee\u201d to watch live content on any platform or to watch the BBC\u2019s streaming platform iPlayer. ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Administration",
-        "Concerned",
-        "Netflix",
-        "Tax",
-        "Proposals"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner & CEO",
-      "link": "https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519/",
-      "source": "Deadline",
-      "timestamp": "2026-12-04T09:39:45+00:00",
-      "score": 14,
-      "summary": "EXCLUSIVE: Kevin Trehy, the former EVP of Physical Production and Managing Director of Warner Bros. Productions UK, has joined production services company In Plain Sight Group (IPS) as Partner and CEO. At Warner Bros., Trehy worked across the studio\u2019s slate, including The Dark...",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Warner",
-        "Bros",
-        "Production",
-        "Chief",
-        "Kevin",
-        "Trehy",
-        "Joins",
-        "Plain",
-        "Sight",
-        "Group",
-        "Partner",
-        "CEO"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -52336,6 +52363,104 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 4.8 - south of the Kermadec Islands",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
+      "source": "USGS",
+      "timestamp": "2026-12-05T19:50:16.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-05 19:22:37 UTC2026-12-05 19:22:37 UTC at epicenterLocation32.315\u00b0S 178.241\u00b0WDepth10.00 km (6.21 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Kermadec",
+        "Islands"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.9 - 2 km ESE of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474061",
+      "source": "USGS",
+      "timestamp": "2026-12-05T19:47:59.105000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-05 19:46:24 UTC2026-12-05 19:46:24 UTC at epicenterLocation38.772\u00b0N 122.738\u00b0WDepth1.33 km (0.83 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ESE",
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+60%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.7 - 52 km ENE of Pedro Bay, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybuvvr",
+      "source": "USGS",
+      "timestamp": "2026-12-05T19:46:45.191000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-05 19:43:00 UTC2026-12-05 19:43:00 UTC at epicenterLocation59.887\u00b0N 153.196\u00b0WDepth127.40 km (79.16 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Pedro",
+        "Bay",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.5 - 52 km E of Pedro Bay, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybuvvr",
@@ -58784,104 +58909,6 @@
         "USGS"
       ],
       "trend_accel": "+61%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.0 - 1 km SW of P\u0101hala, Hawaii",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080327",
-      "source": "USGS",
-      "timestamp": "2026-12-04T20:27:38.040000+00:00",
-      "score": 17,
-      "summary": "Time2026-12-04 20:24:06 UTC2026-12-04 20:24:06 UTC at epicenterLocation19.192\u00b0N 155.489\u00b0WDepth27.94 km (17.36 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Phala",
-        "Hawaii"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.8 - 86 km NNW of Karluk, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaacdy",
-      "source": "USGS",
-      "timestamp": "2026-12-04T20:21:44.020000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-04 20:20:56 UTC2026-12-04 20:20:56 UTC at epicenterLocation58.253\u00b0N 155.128\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Karluk",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Green forest fire notification in Central African Republic",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034240",
-      "source": "GDACS",
-      "timestamp": "2026-12-04T20:04:29+00:00",
-      "score": 12,
-      "summary": "On 01/12/2026, a forest fire started in Central African Republic, until 04/12/2026.",
-      "country": "EU",
-      "region": "Europe",
-      "source_type": "International Monitoring",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Central",
-        "African",
-        "Republic"
-      ],
-      "severity_score": 4,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "GDACS"
-      ],
-      "trend_accel": "+55%",
       "heat_level": "LOW"
     }
   ]
