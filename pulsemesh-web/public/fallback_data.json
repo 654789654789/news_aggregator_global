@@ -15912,7 +15912,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.4,
+      "trend_score": 11.3,
       "source_count": 18,
       "sources_reporting": [
         "Al Jazeera",
@@ -15924,7 +15924,7 @@
         "Reuters",
         "The Hindu"
       ],
-      "trend_accel": "+85%",
+      "trend_accel": "+84%",
       "heat_level": "CRITICAL"
     },
     {
@@ -26417,6 +26417,35 @@
   ],
   "Science": [
     {
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "link": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-06T17:20:01-05:00",
+      "score": 10,
+      "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the v...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Gaia observes the movements of galaxies\u2014millions of light-years away",
       "link": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
       "source": "Phys.org",
@@ -32521,35 +32550,6 @@
         "Phys.org"
       ],
       "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Dog-faced bat proposed as a subspecies in 1987 finally gets species status",
-      "link": "https://phys.org/news/2026-12-dog-subspecies-species-status.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-03T10:00:02-05:00",
-      "score": 13,
-      "summary": "A bat that for decades was classified as part of a widely distributed species now has its own identity. Named Molossops olrogi, the species belongs to the group popularly known as dog-faced bats and is described in an article published in the journal Zoosystematics and Evolution.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+52%",
       "heat_level": "LOW"
     }
   ],
@@ -52293,6 +52293,73 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 1.6 - 67 km ENE of Pedro Bay, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydwdah",
+      "source": "USGS",
+      "timestamp": "2026-12-06T22:22:08.877000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-06 22:20:38 UTC2026-12-06 22:20:38 UTC at epicenterLocation60.034\u00b0N 153.010\u00b0WDepth109.50 km (68.04 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Pedro",
+        "Bay",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.8 - 115 km WNW of Yakutat, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydvyoa",
+      "source": "USGS",
+      "timestamp": "2026-12-06T22:17:00.191000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-06 22:15:25 UTC2026-12-06 22:15:25 UTC at epicenterLocation59.960\u00b0N 141.615\u00b0WDepth3.70 km (2.30 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Yakutat",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 1.6 - 57 km NE of Chitina, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydvpsq",
       "source": "USGS",
@@ -58783,70 +58850,6 @@
         "Google News"
       ],
       "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 4.8 - south of the Kermadec Islands",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
-      "source": "USGS",
-      "timestamp": "2026-12-05T19:50:16.040000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-05 19:22:37 UTC2026-12-05 19:22:37 UTC at epicenterLocation32.315\u00b0S 178.241\u00b0WDepth10.00 km (6.21 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Kermadec",
-        "Islands"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.9 - 2 km ESE of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474061",
-      "source": "USGS",
-      "timestamp": "2026-12-05T19:47:59.105000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-05 19:46:24 UTC2026-12-05 19:46:24 UTC at epicenterLocation38.772\u00b0N 122.738\u00b0WDepth1.33 km (0.83 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ESE",
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+60%",
       "heat_level": "LOW"
     }
   ]
