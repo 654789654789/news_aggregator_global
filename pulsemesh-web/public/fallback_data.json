@@ -7630,7 +7630,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.9,
+      "trend_score": 9.8,
       "source_count": 17,
       "sources_reporting": [
         "AP",
@@ -13231,6 +13231,38 @@
     }
   ],
   "World": [
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-06T09:12:23+00:00",
+      "score": 12,
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Bondi",
+        "Beach"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "BBC"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
       "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
@@ -19715,39 +19747,6 @@
         "France24"
       ],
       "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "New Zealand comedian Urzila Carlson reveals she has cancer",
-      "link": "https://www.abc.net.au/news/2026-12-05/comedian-urzila-carlson-reveals-she-has-cancer/107465160",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-04T21:08:21+00:00",
-      "score": 12,
-      "summary": "Kiwi comedian Urzila Carlson has revealed she has cancer and will soon undergo chemotherapy and radiation treatment.",
-      "country": "New Zealand",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Zealand",
-        "Urzila",
-        "Carlson"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ],
@@ -52112,6 +52111,39 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 4.2 - 21 km ENE of La Playa, Mexico",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug32",
+      "source": "USGS",
+      "timestamp": "2026-12-06T09:11:26.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-06 08:42:28 UTC2026-12-06 08:42:28 UTC at epicenterLocation23.102\u00b0N 109.466\u00b0WDepth10.00 km (6.21 mi)",
+      "country": "Mexico",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Playa",
+        "Mexico"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 1.8 - 11 km SW of Trapper Creek, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycvhls",
       "source": "USGS",
@@ -58626,39 +58658,6 @@
         "USGS"
       ],
       "trend_accel": "+59%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 4.7 - South Sandwich Islands region",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
-      "source": "USGS",
-      "timestamp": "2026-12-05T10:04:27.040000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-05 09:17:40 UTC2026-12-05 09:17:40 UTC at epicenterLocation58.016\u00b0S 26.126\u00b0WDepth116.00 km (72.08 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "South",
-        "Sandwich",
-        "Islands"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
