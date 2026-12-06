@@ -1842,7 +1842,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.4,
+      "trend_score": 11.3,
       "source_count": 19,
       "sources_reporting": [
         "Bloomberg",
@@ -1853,7 +1853,7 @@
         "PBS",
         "The Hill"
       ],
-      "trend_accel": "+82%",
+      "trend_accel": "+81%",
       "heat_level": "CRITICAL"
     },
     {
@@ -1885,7 +1885,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.5,
+      "trend_score": 11.4,
       "source_count": 17,
       "sources_reporting": [
         "BBC",
@@ -8005,7 +8005,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.9,
+      "trend_score": 9.8,
       "source_count": 17,
       "sources_reporting": [
         "AP",
@@ -13219,6 +13219,40 @@
   ],
   "World": [
     {
+      "title": "\u2018Self-respect comes first\u2019: Rohini targets family after RJD MPs back delimitation Bill",
+      "link": "https://timesofindia.indiatimes.com/india/i-am-the-question-jawab-ki-jimmedari-aapki-rohini-acharyas-cryptic-post-targets-rjd-family-after-cross-voting/articleshow/136499737.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-06T17:36:44+05:30",
+      "score": 12,
+      "summary": "Strategic intelligence signal ingested from Times of India.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Rohini",
+        "RJD",
+        "MPs",
+        "Bill"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "'No need to worry about air defence': IAF fulfils its role in Sudarshan Chakra",
       "link": "https://timesofindia.indiatimes.com/defence/news/no-need-to-worry-about-air-defence-iaf-fulfils-its-role-in-sudarshan-chakra-says-air-chief/articleshow/136499453.cms",
       "source": "Times of India",
@@ -15630,7 +15664,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.3,
+      "trend_score": 11.2,
       "source_count": 15,
       "sources_reporting": [
         "ABC Australia",
@@ -19727,27 +19761,31 @@
       ],
       "trend_accel": "+54%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Top Rubio aide Dan Holler becomes latest senior official to leave U.S. State Department",
-      "link": "https://www.thehindu.com/news/international/top-rubio-aide-dan-holler-becomes-latest-senior-official-to-leave-us-state-department/article71778962.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-05T04:23:06+05:30",
-      "score": 14,
-      "summary": "Dan Holler, who led U.S. delegations in talks between Israel and Lebanon, will be leaving his post once a replacement can be found",
-      "country": "India",
-      "region": "South Asia",
+      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family\u2019s Budget",
+      "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
+      "source": "NYT",
+      "timestamp": "2026-12-06T12:08:45+00:00",
+      "score": 15,
+      "summary": "Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.",
+      "country": "US",
+      "region": "Americas",
       "source_type": "Newspaper",
-      "trust_score": 8,
+      "trust_score": 9,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Rubio",
-        "Dan",
-        "Holler",
-        "State",
-        "Department"
+        "Trip",
+        "NFL",
+        "Game",
+        "Can",
+        "Blitz",
+        "Familys",
+        "Budget"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19756,15 +19794,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 5,
       "sources_reporting": [
-        "The Hindu"
+        "NYT"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
       "link": "https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html",
@@ -26318,38 +26354,6 @@
       "source_count": 3,
       "sources_reporting": [
         "Livemint"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
-      "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-04T00:15:08+00:00",
-      "score": 17,
-      "summary": "Traders looked ahead to November's payrolls report, which is due on Friday morning.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "November",
-        "Live"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CNBC"
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
@@ -38663,46 +38667,6 @@
       ],
       "trend_accel": "+43%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Mandel\u2019s Final Thoughts: Alabama lost the Iron Bowl and its CFP case. But never count it out - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGlmNklVWnVXcDlJMkZIRjFDbFF0TElOM2xlSDBfczBiOFp4T1hUZlhwanFvdmU3VlZWVjdCZmlrVHV5amxHdXhmTlZFV0VJZ0tOVEQtRzZudHBtYXBTR0poZ3p6ZUJXeFJIbzA1cnVnNGFteF9uY1N6MkI3OGx0aDBVSzVnS2VXN1lodVhhbTdfY3JKdTB3alJXel8wWlMwWlE?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-11-29T12:07:47+00:00",
-      "score": 12,
-      "summary": "Mandel\u2019s Final Thoughts: Alabama lost the Iron Bowl and its CFP case. But never count it out The New York TimesAlabama's CFP hopes in peril after shocking loss to Auburn ESPNKalen DeBoer, Nick Saban stat will have Alabama fans up in arms Yahoo SportsAuburn Tigers vs. Alabama C...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Final",
-        "Thoughts",
-        "Alabama",
-        "Iron",
-        "Bowl",
-        "CFP",
-        "But",
-        "New",
-        "York",
-        "Times"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+43%",
-      "heat_level": "LOW"
     }
   ],
   "Entertainment": [
@@ -47580,7 +47544,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.9,
+      "trend_score": 7.8,
       "source_count": 14,
       "sources_reporting": [
         "BBC",
@@ -52096,6 +52060,103 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 2.2 - 5 km SW of Lytle Creek, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586296",
+      "source": "USGS",
+      "timestamp": "2026-12-06T12:15:18.358000+00:00",
+      "score": 15,
+      "summary": "DYFI? - IITime2026-12-06 12:07:02 UTC2026-12-06 12:07:02 UTC at epicenterLocation34.231\u00b0N 117.545\u00b0WDepth7.30 km (4.54 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Lytle",
+        "Creek"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.7 - 1 km N of Fern Forest, Hawaii",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081242",
+      "source": "USGS",
+      "timestamp": "2026-12-06T12:14:12.350000+00:00",
+      "score": 17,
+      "summary": "Time2026-12-06 12:10:41 UTC2026-12-06 12:10:41 UTC at epicenterLocation19.482\u00b0N 155.138\u00b0WDepth28.97 km (18.00 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Fern",
+        "Forest",
+        "Hawaii"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 4.8 - D'Entrecasteaux Islands region",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f",
+      "source": "USGS",
+      "timestamp": "2026-12-06T12:09:50.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-06 11:40:27 UTC2026-12-06 11:40:27 UTC at epicenterLocation9.711\u00b0S 154.475\u00b0EDepth10.00 km (6.21 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "DEntrecasteaux",
+        "Islands"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 0.8 - 6 km ENE of Cabazon, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586288",
@@ -58550,102 +58611,6 @@
         "USGS"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.1 - 5 km NW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473926",
-      "source": "USGS",
-      "timestamp": "2026-12-05T11:54:28.638000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-05 11:52:52 UTC2026-12-05 11:52:52 UTC at epicenterLocation38.811\u00b0N 122.791\u00b0WDepth1.12 km (0.70 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.0 - 19 km SSE of Honaunau-Napoopoo, Hawaii",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080542",
-      "source": "USGS",
-      "timestamp": "2026-12-05T11:42:56.750000+00:00",
-      "score": 17,
-      "summary": "Time2026-12-05 11:39:35 UTC2026-12-05 11:39:35 UTC at epicenterLocation19.287\u00b0N 155.817\u00b0WDepth9.98 km (6.20 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSE",
-        "HonaunauNapoopoo",
-        "Hawaii"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.2 - 54 km E of Cordova, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybeufq",
-      "source": "USGS",
-      "timestamp": "2026-12-05T11:42:54.329000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-05 11:41:22 UTC2026-12-05 11:41:22 UTC at epicenterLocation60.497\u00b0N 144.775\u00b0WDepth14.70 km (9.13 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Cordova",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+52%",
       "heat_level": "LOW"
     }
   ]
