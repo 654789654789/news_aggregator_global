@@ -13201,6 +13201,37 @@
   ],
   "World": [
     {
+      "title": "Occupational violence 'a daily part' of the job for ACT paramedics",
+      "link": "https://www.abc.net.au/news/2026-12-08/occupational-violence-act-paramedics-ambulance-call-takers/107474496",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-08T02:46:57+00:00",
+      "score": 14,
+      "summary": "Paramedics and ambulance call-takers in the ACT are facing increasing incidents of violence and aggression, prompting a call for Canberrans to \"do much better than this\".",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ACT"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Australian Arrested on Suspicion of Collecting Information for China",
       "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
       "source": "NYT",
@@ -19669,40 +19700,42 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
-      "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
-      "source": "France24",
-      "timestamp": "2026-12-07T04:18:43+00:00",
+      "title": "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
+      "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-08T02:50:33+00:00",
       "score": 12,
-      "summary": "Malaysia began a second round of repatriations to Myanmar on Monday, AFP reported, under a plan that rights groups fear could endanger migrants returned to the war-torn country. AFP counted at least 20 buses entering the Lumut naval base, where the migrants were expected to bo...",
-      "country": "Malaysia",
-      "region": "Southeast Asia",
+      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "country": "China",
+      "region": "East Asia",
       "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Geopolitics"
+      ],
       "entities": [
-        "Myanmar"
+        "November"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": true,
+      "breaking": false,
       "trending": false,
       "trend_score": 0.0,
       "source_count": 5,
       "sources_reporting": [
-        "France24"
+        "CNBC"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+45%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Indian shares seen higher as oil slides; Fed in focus",
       "link": "https://www.livemint.com/market/stock-market-news/indian-shares-seen-higher-as-oil-slides-fed-in-focus-11796697090196.html",
@@ -26351,28 +26384,25 @@
       ],
       "trend_accel": "+43%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Five Takeaways From Jensen Huang\u2019s Closed-Door Congressional Testimony",
-      "link": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-      "source": "NYT",
-      "timestamp": "2026-12-05T08:22:37+00:00",
+      "title": "Study: Multilingual choirs can foster language learning, social inclusion and active citizenship",
+      "link": "https://phys.org/news/2026-12-multilingual-choirs-foster-language-social.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-07T22:00:06-05:00",
       "score": 12,
-      "summary": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+      "summary": "By integrating language learning into choral activities, multilingual choirs can strengthen participants' confidence in using Finnish, promote social participation and community building, and create new pathways to inclusion in society, according to doctoral research from Joha...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Science Publication",
       "trust_score": 9,
-      "source_bias": "Moderate",
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Takeaways",
-        "Jensen",
-        "Huangs",
-        "ClosedDoor",
-        "Congressional",
-        "Testimony"
+        "Multilingual"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26381,15 +26411,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "NYT"
+        "Phys.org"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+49%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "Three water molecules may form the core of a hydrated proton",
       "link": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
@@ -27543,7 +27571,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.8,
+      "trend_score": 10.7,
       "source_count": 13,
       "sources_reporting": [
         "BBC",
@@ -27553,7 +27581,7 @@
         "Phys.org",
         "The Hindu"
       ],
-      "trend_accel": "+82%",
+      "trend_accel": "+81%",
       "heat_level": "CRITICAL"
     },
     {
@@ -32439,35 +32467,6 @@
         "Phys.org"
       ],
       "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "The world's worst droughts are syncing up",
-      "link": "https://phys.org/news/2026-11-world-worst-droughts-syncing.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-04T09:00:06-05:00",
-      "score": 10,
-      "summary": "Severe droughts around the world have been syncing up more often since 2000, according to a new study. Through dependence on global supply chains, droughts striking multiple major food production regions at once can make food less accessible and affordable even in places unaff...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+48%",
       "heat_level": "LOW"
     }
   ],
@@ -38525,24 +38524,35 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Entertainment": [
     {
-      "title": "New Zealand and India play out rare 0-0 series after rain spoils last day",
-      "link": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
-      "source": "Cricinfo",
-      "timestamp": "2026-12-01T03:01:19+00:00",
-      "score": 17,
-      "summary": "The draw took both New Zealand and India further away from qualification for the World Test Championship final",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Custom Feed",
-      "trust_score": 7,
-      "source_bias": "Low",
+      "title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
+      "link": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+      "source": "Rolling Stone",
+      "timestamp": "2026-12-08T03:00:29+00:00",
+      "score": 14,
+      "summary": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z's headlining halftime gig",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Zealand",
-        "India"
+        "Carey",
+        "John",
+        "Legend",
+        "Lainey",
+        "Wilson",
+        "Perform",
+        "Super",
+        "Bowl",
+        "LXI",
+        "Pregame",
+        "Show"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -38551,15 +38561,97 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 10,
       "sources_reporting": [
-        "Cricinfo"
+        "Rolling Stone",
+        "Variety"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+62%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
+      "link": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
+      "source": "Variety",
+      "timestamp": "2026-12-08T02:57:50+00:00",
+      "score": 14,
+      "summary": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California. The announcement was made during Monday Night Football and marks a return to the Super Bowl field for Carey, who sang \u201cThe Star-Spangle...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Carey",
+        "Sing",
+        "National",
+        "Anthem",
+        "Super",
+        "Bowl",
+        "John",
+        "Legend",
+        "Lainey",
+        "Wilson",
+        "Also",
+        "Set",
+        "Perform"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 7,
+      "sources_reporting": [
+        "Rolling Stone",
+        "Variety"
+      ],
+      "trend_accel": "+66%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "The Ring Child Star Played Surprising Role in Nvidia CEO Investigation",
+      "link": "https://www.eonline.com/news/1438679/the-ring-child-star-david-dorfman-involved-in-nvidia-ceo-jensen-huang-case?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-08T02:54:33+00:00",
+      "score": 12,
+      "summary": "It took the world around seven days to realize that David Dorfman is no longer an actor. The former child star\u2014known for his role as Naomi Watts' son in 2002's The Ring and its 2005 sequel The...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ring",
+        "Child",
+        "Star",
+        "Played",
+        "Surprising",
+        "Role",
+        "Nvidia",
+        "CEO",
+        "Investigation"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Entertainment": [
+    },
     {
       "title": "Donald Trump Insists Now Closed Kennedy Center Was \u201cDead,\u201d But That His Administration Saved It",
       "link": "https://deadline.com/2026/12/trump-kennedy-center-closure-3-1237243782/",
@@ -46520,128 +46612,6 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Kylie Kelce Reveals If She Would Ever Join Dancing With the Stars",
-      "link": "https://www.eonline.com/news/1438655/kylie-kelce-shuts-down-ridiculous-dancing-with-the-stars-rumors?cmpid=rss-syndicate-genericrss-us-top_stories",
-      "source": "E! News",
-      "timestamp": "2026-12-06T23:37:50+00:00",
-      "score": 12,
-      "summary": "Kylie Kelce won\u2019t be showing off her dance moves in the ballroom anytime soon. After the Not Gonna Lie podcast host learned a dance routine with the Radio City Rockettes for a segment in a recent...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Kelce",
-        "Reveals",
-        "She",
-        "Would",
-        "Ever",
-        "Join",
-        "Dancing",
-        "Stars"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "E! News"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like \u2018I\u2019m Not In Love,\u2019 Dies at 81",
-      "link": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
-      "source": "Variety",
-      "timestamp": "2026-12-06T23:06:43+00:00",
-      "score": 15,
-      "summary": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley\u2019s death was announced by PR entrepreneur Lynne Franks. No cause of death was reported. \u201cThe saddest news today from his wife Sue, that my dear friend of fifty years, the talented Kevin Godley bri...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Godley",
-        "Founding",
-        "Drummer",
-        "Behind",
-        "Hits",
-        "Like",
-        "Not",
-        "Love",
-        "Dies"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "British Independent Film Awards: Clio Barnard\u2019s \u2018I See Buildings Fall Like Lightning\u2019 Takes Best Film \u2014 Full Winners List",
-      "link": "https://deadline.com/2026/12/bifas-2026-winners-1237242104/",
-      "source": "Deadline",
-      "timestamp": "2026-12-06T22:41:38+00:00",
-      "score": 12,
-      "summary": "Clio Barnard\u2019s I See Buildings Fall Like Lightning dominated this evening\u2019s British Independent Film Awards in London, winning five awards, including Best British Independent Film. Jason Isaacs presented the Best British Independent Film award to the I See Buildings Fall Like ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Independent",
-        "Film",
-        "Awards",
-        "Clio",
-        "Barnards",
-        "See",
-        "Buildings",
-        "Fall",
-        "Like",
-        "Lightning",
-        "Takes",
-        "Best",
-        "Full",
-        "Winners",
-        "List"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -47216,7 +47186,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.2,
+      "trend_score": 7.1,
       "source_count": 15,
       "sources_reporting": [
         "AP",
@@ -47224,7 +47194,7 @@
         "NPR",
         "Vogue"
       ],
-      "trend_accel": "+69%",
+      "trend_accel": "+68%",
       "heat_level": "HOT"
     },
     {
@@ -51165,6 +51135,70 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.6 - 18 km E of Little Lake, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587024",
+      "source": "USGS",
+      "timestamp": "2026-12-08T02:58:44.296000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-08 02:55:10 UTC2026-12-08 02:55:10 UTC at epicenterLocation35.937\u00b0N 117.702\u00b0WDepth2.97 km (1.85 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Little",
+        "Lake"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.2 - 27 km SW of Petersville, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygbcmv",
+      "source": "USGS",
+      "timestamp": "2026-12-08T02:51:55.832000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-08 02:49:12 UTC2026-12-08 02:49:12 UTC at epicenterLocation62.297\u00b0N 151.069\u00b0WDepth81.20 km (50.46 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Petersville",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.9 - 14 km ENE of P\u0101hala, Hawaii",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75082032",
@@ -57675,70 +57709,6 @@
         "USGS"
       ],
       "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 89 km NE of Tonopah, Nevada",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927884",
-      "source": "USGS",
-      "timestamp": "2026-12-07T00:07:35.403000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-07 00:04:57 UTC2026-12-07 00:04:57 UTC at epicenterLocation38.527\u00b0N 116.385\u00b0WDepth0.87 km (0.54 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Tonopah",
-        "Nevada"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 3.1 - 54 km NW of Toyah, Texas",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yaclpu",
-      "source": "USGS",
-      "timestamp": "2026-12-06T23:57:33.021000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-06 23:46:46 UTC2026-12-06 23:46:46 UTC at epicenterLocation31.669\u00b0N 104.198\u00b0WDepth6.10 km (3.79 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Toyah",
-        "Texas"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
       "heat_level": "LOW"
     }
   ]
