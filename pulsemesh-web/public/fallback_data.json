@@ -1,6 +1,49 @@
 {
   "Politics": [
     {
+      "title": "Supreme Court Justices Appear Skeptical of Trump\u2019s Third-Country Deportation Process",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+      "source": "NYT",
+      "timestamp": "2026-12-09T20:50:33+00:00",
+      "score": 12,
+      "summary": "A majority of the justices questioned whether migrants were provided enough notice before the Trump administration sent them to third countries.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Court",
+        "Justices",
+        "Appear",
+        "Skeptical",
+        "Trumps",
+        "ThirdCountry",
+        "Deportation",
+        "Process"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 10.9,
+      "source_count": 16,
+      "sources_reporting": [
+        "AP",
+        "Google News",
+        "NHK",
+        "NYT",
+        "Reuters",
+        "The Hill"
+      ],
+      "trend_accel": "+85%",
+      "heat_level": "CRITICAL"
+    },
+    {
       "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
       "link": "https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/",
       "source": "The Hill",
@@ -967,7 +1010,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.6,
+      "trend_score": 10.8,
       "source_count": 14,
       "sources_reporting": [
         "Bloomberg",
@@ -978,7 +1021,7 @@
         "Reuters",
         "The Hill"
       ],
-      "trend_accel": "+81%",
+      "trend_accel": "+82%",
       "heat_level": "CRITICAL"
     },
     {
@@ -1525,7 +1568,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.6,
+      "trend_score": 10.8,
       "source_count": 12,
       "sources_reporting": [
         "AP",
@@ -1535,7 +1578,7 @@
         "PBS",
         "The Hill"
       ],
-      "trend_accel": "+79%",
+      "trend_accel": "+80%",
       "heat_level": "CRITICAL"
     },
     {
@@ -4790,8 +4833,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.5,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "Bloomberg",
@@ -6568,28 +6611,28 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Cyclone 'Kaani' LIVE: Cyclonic Storm likely to intensify by today evening",
-      "link": "https://www.thehindu.com/news/national/cyclone-kaani-live-updates-imd-weather-forecast-indian-ocean-cyclone-bay-of-bengal-storm-news/article71794048.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-09T08:57:16+05:30",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-09T20:53:13+00:00",
       "score": 12,
-      "summary": "Cyclonic Storm 'Kaani' is expected to move west-southwestwards and strengthen into a Severe Cyclonic Storm",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [
-        "Climatic"
+        "Geopolitics"
       ],
       "entities": [
-        "Kaani",
-        "LIVE",
-        "Cyclonic",
-        "Storm"
+        "Hawley",
+        "Republican"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6598,15 +6641,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "The Hindu"
+        "TechCrunch"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+50%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Google will spin up quantum computer at MIT in 2028",
       "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
@@ -12973,24 +13014,55 @@
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
+    }
+  ],
+  "World": [
+    {
+      "title": "Court hears teenage boy's terror charges 'over-egged' in latest bail bid",
+      "link": "https://www.abc.net.au/news/2026-12-10/nt-teenager-accused-of-terrorism-offences-third-bail-attempt/107479708",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-09T20:58:41+00:00",
+      "score": 12,
+      "summary": "Lawyers for a 14-year-old boy charged with terrorism offences have accused prosecutors of \"hype\" and \"over-egging\" the charges against him, saying \"cooler heads need to prevail\", as a judge considers his release on bail.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
     },
     {
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "source": "Verge",
-      "timestamp": "2026-12-04T11:00:00-05:00",
-      "score": 12,
-      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. T...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Man accused of attacking MP Helen Haines moved to mental health hospital",
+      "link": "https://www.abc.net.au/news/2026-12-10/brendan-nugent-mental-health-hospital-helen-haines/107470566",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-09T20:53:18+00:00",
+      "score": 14,
+      "summary": "A man accused of attacking a federal MP has been moved into forensic mental health care.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Incredibles",
-        "Netflix"
+        "Helen",
+        "Haines"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -12999,15 +13071,45 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "Verge"
+        "ABC Australia"
       ],
-      "trend_accel": "+52%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027",
+      "link": "https://www.cbc.ca/news/world/canada-us-trade-deal-negotiations-progress-marco-rubio-december-2026-9.7454718?cmp=rss",
+      "source": "CBC News",
+      "timestamp": "2026-12-09T15:50:00-05:00",
+      "score": 17,
+      "summary": "A key member of the Trump administration said he doesn't expect Canada and the United States to reach a trade deal before the end of the year.",
+      "country": "Canada",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Trump",
+        "CanadaUS"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "CBC News"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Former champ Keys to miss Australian Open but 'not pregnant'",
       "link": "https://www.abc.net.au/news/2026-12-10/former-champ-keys-misses-australian-open-but-not-pregnant/107482180",
@@ -15851,7 +15953,7 @@
       "language": "en",
       "breaking": true,
       "trending": true,
-      "trend_score": 11.4,
+      "trend_score": 11.3,
       "source_count": 11,
       "sources_reporting": [
         "Al Jazeera",
@@ -15861,7 +15963,7 @@
         "PBS",
         "Reuters"
       ],
-      "trend_accel": "+90%",
+      "trend_accel": "+89%",
       "heat_level": "CRITICAL"
     },
     {
@@ -19395,56 +19497,25 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Bankey Bihari temple donations rise Rs 2cr after SC bars pujaris from taking collections",
-      "link": "https://timesofindia.indiatimes.com/india/bankey-bihari-temple-donations-up-by-rs-2-crore-after-supreme-court-bars-pujaris-from-taking-collections/articleshow/136573295.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-09T01:36:37+05:30",
-      "score": 15,
-      "summary": "The Supreme Court's high-powered committee reported a rise in donation collections at Bankey Bihari Ji temple. This increase followed the restriction on priests accepting donations directly from devotees. The committee emphasized transparency and accountability in donation han...",
-      "country": "India",
-      "region": "South Asia",
+      "title": "Takeaways from the Fed\u2019s meeting and decision to raise rates.",
+      "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+      "source": "NYT",
+      "timestamp": "2026-12-09T20:59:43+00:00",
+      "score": 14,
+      "summary": "Strategic intelligence signal ingested from NYT.",
+      "country": "US",
+      "region": "Americas",
       "source_type": "Newspaper",
-      "trust_score": 7,
+      "trust_score": 9,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Bihari"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Times of India"
-      ],
-      "trend_accel": "+43%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "NATO spy suspect to remain behind bars pending trial after Belgian prosecutor appeal",
-      "link": "https://www.cbc.ca/news/canada/canadian-nato-intern-spy-suspect-remaining-in-custody-9.7452888?cmp=rss",
-      "source": "CBC News",
-      "timestamp": "2026-12-08T15:05:45-05:00",
-      "score": 14,
-      "summary": "Biwei Zhang, the 33-year-old computer scientist accused of spying on NATO military headquarters, will continue to await trial in prison, a Belgian court ruled on Tuesday. Two weeks ago, a different court had decided that Zhang could be released under electronic monitoring, whi...",
-      "country": "Belgium",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Belgian"
+        "Feds"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19455,31 +19526,57 @@
       "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "CBC News"
+        "NYT"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "COVID cases are spiking as a new \u2018perijove\u2019 variant looks \u2018primed to infect more people\u2019",
+      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-09T20:55:00+00:00",
+      "score": 10,
+      "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Financial Publication",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "MarketWatch"
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
     },
     {
-      "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
-      "link": "https://www.cbc.ca/news/politics/u-s-canada-military-relations-history-9.7452451?cmp=rss",
-      "source": "CBC News",
-      "timestamp": "2026-12-08T15:03:35-05:00",
-      "score": 12,
-      "summary": "The U.S. is reportedly planning to shut the Canada out of some U.S.-led military exercises, in the latest sign of the worsening relationship between the two long-time allies. Here's a brief overview of the military relationship and how it has unfolded over the years.",
+      "title": "Microsoft\u2019s stock is having its worst day since February. Here\u2019s why.",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-09T20:53:00+00:00",
+      "score": 14,
+      "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "source_type": "Financial Publication",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
+      "topic_tags": [],
       "entities": [
-        "United",
-        "States",
-        "CanadaUS"
+        "February",
+        "Heres"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19488,15 +19585,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 4,
       "sources_reporting": [
-        "CBC News"
+        "MarketWatch"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Dow drops 250 points after Fed forecasts two more hikes next year: Live updates",
       "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
@@ -25940,83 +26035,50 @@
       ],
       "trend_accel": "+53%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
-      "link": "https://www.livemint.com/market/stock-market-news/adani-power-shares-up-26-in-2026-bernstein-remains-bullish-with-outperform-rating-heres-what-it-said-11796735705904.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-08T19:33:53+05:30",
-      "score": 17,
-      "summary": "Adani Power shares: Bernstein has maintained its 'Outperform' rating on Adani Power, describing the recent correction in its share price as an opportunity to accumulate the stock ahead of the summer season.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Power",
-        "Bernstein",
-        "Heres"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Traders raise a toast to return of VWAP with sharply higher options transactions",
-      "link": "https://www.livemint.com/market/traders-raise-a-toast-to-return-of-vwap-with-sharply-higher-options-transactions-11796732410642.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-08T19:31:27+05:30",
-      "score": 14,
-      "summary": "After regulators restored VWAP settlement for derivatives expiry days, index options trading rose sharply. Tuesday\u2019s volume reached 47.36 crore contracts, 32% above the average during the CAS period, signaling renewed participation and confidence. CAS remains in place for 213 ...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "VWAP"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "'Don't go without', says council in festive food offer",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-08T13:56:50+00:00",
-      "score": 10,
-      "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Broadcaster",
+      "title": "No shopping around: We humans are more like foragers",
+      "link": "https://phys.org/news/2026-12-humans-foragers.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-09T16:00:06-05:00",
+      "score": 12,
+      "summary": "Every week, Becket Ebitz buys bananas. He doesn't stop to ask whether he should buy oranges instead. He just buys the bananas. And that pattern typifies human decision-making, said Ebitz, a professor in Universit\u00e9 de Montr\u00e9al's Department of Neuroscience.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
       "trust_score": 9,
-      "source_bias": "Low",
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Doubling the genome can help animals survive extreme environmental stress",
+      "link": "https://phys.org/news/2026-12-genome-animals-survive-extreme-environmental.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-09T15:50:04-05:00",
+      "score": 10,
+      "summary": "Doubling an animal's entire genome generally comes at a huge cost, but new research has found that, under certain conditions, it may also offer a remarkable survival advantage. The study, published in Nature Communications by researchers from Trinity's School of Genetics and M...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [],
@@ -26029,13 +26091,40 @@
       "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "BBC"
+        "Phys.org"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
+    {
+      "title": "Loneliness and bullying among challenges facing children with additional needs in elementary schools",
+      "link": "https://phys.org/news/2026-12-loneliness-bullying-children-additional-elementary.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-09T15:50:01-05:00",
+      "score": 10,
+      "summary": "Children with additional needs are more likely to experience loneliness and bullying at school, according to the latest Children's School Lives report.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Photosynthetic protein factories share striking family likeness",
       "link": "https://phys.org/news/2026-12-photosynthetic-protein-factories-family.html",
@@ -32065,93 +32154,6 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Chemists work to solve heat and noise concerns of AI data centers",
-      "link": "https://phys.org/news/2026-12-chemists-noise-ai-centers.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-07T16:00:08-05:00",
-      "score": 14,
-      "summary": "The computing power that supports artificial intelligence comes with an engineering challenge: How do you keep those machines cool without causing environmental damage and disrupting nearby residents' lives? A University of Mississippi chemist says a new compound may help solv...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Surf break protection law needs five guiding principles, study argues",
-      "link": "https://phys.org/news/2026-12-surf-law-principles.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-07T16:00:02-05:00",
-      "score": 10,
-      "summary": "Jesse Reiblich's expertise in surf conservation and law comes together right at the surf line in a recent paper in the journal Coastal Management.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "AI estimates how much health problems hinder work from brief smartphone videos",
-      "link": "https://phys.org/news/2026-12-ai-health-problems-hinder-smartphone.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-07T15:50:06-05:00",
-      "score": 12,
-      "summary": "Presenteeism, in which employees continue working despite physical or mental health problems that may limit their ability to perform effectively, poses a significant challenge for both employees and organizations. However, assessing work function impairment associated with pre...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -37849,6 +37851,164 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Art Directors Guild Sets 2027 ADG Awards Career Honorees, Hall Of Famer & Host",
+      "link": "https://deadline.com/2026/12/art-directors-guild-awards-2027-host-honorees-1237245980/",
+      "source": "Deadline",
+      "timestamp": "2026-12-09T21:00:00+00:00",
+      "score": 15,
+      "summary": "The Art Directors Guild has revealed the special honorees and newest Hall of Famer who will be feted at its 2027 ADG Awards, along with the show\u2019s host. Production designer Dennis Gassner, concept artist Tim Flattery, set designer Ron Yates and graphic artist Ted Haigh are set...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Directors",
+        "Guild",
+        "Sets",
+        "ADG",
+        "Awards",
+        "Career",
+        "Honorees",
+        "Hall",
+        "Famer",
+        "Host"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "From \u2018Alf\u2019 to Zucker, The 100 NBC Stars, Producers and Executives Who Made the Peacock Proud Throughout Its First Century",
+      "link": "https://variety.com/lists/nbc-100-biggest-stars-anniversary/",
+      "source": "Variety",
+      "timestamp": "2026-12-09T21:00:00+00:00",
+      "score": 15,
+      "summary": "Over the course of its 100 years in radio, television and streaming, NBC was built by several separate but equally important groups: talent, producers and executives who created, starred in and transmitted the entertainment, news and sports we\u2019ve all watched together. There ha...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Bio-Security"
+      ],
+      "entities": [
+        "Alf",
+        "Zucker",
+        "NBC",
+        "Stars",
+        "Producers",
+        "Executives",
+        "Who",
+        "Made",
+        "Peacock",
+        "Proud",
+        "Throughout",
+        "Its",
+        "First",
+        "Century"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Fyre Festival to Return in 2027 Under New Leadership",
+      "link": "https://variety.com/2026/music/news/fyre-festival-return-in-2027-under-new-leadership-1236970240/",
+      "source": "Variety",
+      "timestamp": "2026-12-09T21:00:00+00:00",
+      "score": 15,
+      "summary": "A decade after it spectacularly crashed and burned, Fyre Festival is returning in 2027 under entirely new leadership. The festival announcement nearly coincides with the day the original Fyre was announced on December 12, 2016, by businessman Billy McFarland, who promised a lu...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Festival",
+        "Return",
+        "Under",
+        "New",
+        "Leadership"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "The Good List: 6 Things to Add Delight to Your Day",
+      "link": "https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html",
+      "source": "NYT",
+      "timestamp": "2026-12-09T20:55:11+00:00",
+      "score": 15,
+      "summary": "Lost things found, tiny detail work and a love letter to the unpopular.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Good",
+        "List",
+        "Things",
+        "Add",
+        "Delight",
+        "Your",
+        "Day"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Lil Sebastian, More Humans Set for NBC 100th Anniversary Special",
       "link": "https://www.hollywoodreporter.com/tv/tv-news/family-ties-lil-sebastian-nbc-100th-anniversary-special-1236773131/",
@@ -45664,152 +45824,6 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Streaming Users Are Really Settling Into Their Subscription Choices",
-      "link": "https://www.hollywoodreporter.com/business/business-news/streaming-subscription-signups-churn-fall-2026-data-update-1236771905/",
-      "source": "THR",
-      "timestamp": "2026-12-08T19:19:38+00:00",
-      "score": 12,
-      "summary": "New data from Antenna finds that premium-streaming signups are down 9 percent this fall, when churn has hit a three-year low.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Users",
-        "Are",
-        "Really",
-        "Settling",
-        "Into",
-        "Their",
-        "Subscription",
-        "Choices"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Rockford Files\u2019 Trailer Gets Jim Rockford Out of Prison and Into Trouble",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/rockford-files-trailer-david-boreanaz-nbc-1236772101/",
-      "source": "THR",
-      "timestamp": "2026-12-08T19:04:55+00:00",
-      "score": 14,
-      "summary": "David Boreanaz stars in the remake of the classic private eye show.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Files",
-        "Trailer",
-        "Gets",
-        "Jim",
-        "Rockford",
-        "Out",
-        "Prison",
-        "Into",
-        "Trouble"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Songs From the Best Boxed Sets and Reissues of 2026",
-      "link": "https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html",
-      "source": "NYT",
-      "timestamp": "2026-12-08T19:02:19+00:00",
-      "score": 15,
-      "summary": "Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Best",
-        "Boxed",
-        "Sets",
-        "Reissues"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Beck\u2019s \u2018Ride Lonesome\u2019 Tour Will Ramble On in 2027",
-      "link": "https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/",
-      "source": "Rolling Stone",
-      "timestamp": "2026-12-08T19:02:10+00:00",
-      "score": 15,
-      "summary": "The singer-songwriter has announced a fresh slate of North American dates for April and May",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Ride",
-        "Lonesome",
-        "Tour",
-        "Will",
-        "Ramble"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Rolling Stone"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -47143,7 +47157,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.9,
+      "trend_score": 7.8,
       "source_count": 18,
       "sources_reporting": [
         "AP",
