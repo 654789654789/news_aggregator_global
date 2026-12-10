@@ -1,6 +1,68 @@
 {
   "Politics": [
     {
+      "title": "SC verdict on flag-hoisting at dargah is disappointing, says Stalin",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/sc-verdict-on-flag-hoisting-at-dargah-is-disappointing-says-stalin/article71800167.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-11T00:54:45+05:30",
+      "score": 12,
+      "summary": "Strategic intelligence signal ingested from The Hindu.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Stalin"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "TTDC opens restaurant at Omandurar hospital",
+      "link": "https://www.thehindu.com/news/cities/chennai/ttdc-opens-restaurant-at-omandurar-hospital/article71800945.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-11T00:54:29+05:30",
+      "score": 12,
+      "summary": "Minister for Tourism said that the restaurant will provide quality food at a nominal cost",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Omandurar"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Huang to tell Intel committee he had \u2018poor judgement\u2019 about security",
       "link": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/",
       "source": "The Hill",
@@ -2908,14 +2970,17 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 8.0,
+      "source_count": 11,
       "sources_reporting": [
-        "BBC"
+        "BBC",
+        "Bloomberg",
+        "Guardian",
+        "NPR"
       ],
-      "trend_accel": "+61%",
-      "heat_level": "LOW"
+      "trend_accel": "+72%",
+      "heat_level": "SURGING"
     },
     {
       "title": "BSNL subscribers can settle dues at National Lok Adalat on December 12",
@@ -5900,8 +5965,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.2,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 12,
       "sources_reporting": [
         "AP",
@@ -6105,14 +6170,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
+      "trending": true,
+      "trend_score": 8.2,
+      "source_count": 18,
       "sources_reporting": [
-        "Google News"
+        "AP",
+        "BBC",
+        "Google News",
+        "NYT",
+        "Reuters"
       ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
+      "trend_accel": "+69%",
+      "heat_level": "SURGING"
     },
     {
       "title": "Labour Party investigating potential hack of members' details",
@@ -6488,19 +6557,52 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Johnson pledges to consider farm bill",
-      "link": "https://thehill.com/newsletters/energy-environment/6270451-johnson-pledges-to-consider-farm-bill/",
-      "source": "The Hill",
-      "timestamp": "2026-12-09T23:55:05+00:00",
-      "score": 10,
-      "summary": "{beacon} Energy & Environment Energy & Environment The Big Story Johnson pledges to consider farm bill Speaker Mike Johnson on Wednesday said he would bring the farm bill to a vote before the end of this Congress as soon as this week, a pledge that comes as some Republicans ra...",
+      "title": "Google\u2019s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "Verge",
+      "timestamp": "2026-12-10T14:29:32-05:00",
+      "score": 12,
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, acco...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Gemini"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Verge"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Allstate\u2019s website is down again, while agents complain of continued outages",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-10T19:18:10+00:00",
+      "score": 12,
+      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [],
@@ -6511,51 +6613,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "The Hill"
+        "TechCrunch"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-      "source": "NPR",
-      "timestamp": "2026-12-09T18:47:39-05:00",
-      "score": 17,
-      "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Jensen",
-        "Huangs"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": true,
-      "trend_score": 8.2,
-      "source_count": 12,
-      "sources_reporting": [
-        "BBC",
-        "NPR",
-        "PBS",
-        "Reuters",
-        "The Hill"
-      ],
-      "trend_accel": "+73%",
-      "heat_level": "SURGING"
-    }
-  ],
-  "Tech": [
     {
       "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
       "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
@@ -8641,7 +8705,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.1,
+      "trend_score": 8.0,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -12920,31 +12984,24 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Resident Evil Veronica Will Get a New Look at the Game Awards 2026",
-      "link": "https://www.gadgets360.com/games/news/resident-evil-veronica-trailer-the-game-awards-2026-12427883",
-      "source": "Gadgets 360",
-      "timestamp": "2026-12-07T12:28:17+05:30",
-      "score": 15,
-      "summary": "Geoff Keighley has confirmed that the next Resident Evil title will be amongst the games shown at The Game Awards 2026 on December 10. Developer Capcom will likely share a new look at gameplay from Resident Evil Veronica. The survival horror game was revealed at Summer Game Fe...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Thousands of elderly stranded in hospital as doctors struggle to stay afloat",
+      "link": "https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-10T19:25:16+00:00",
+      "score": 10,
+      "summary": "The number of older Australians left languishing in public hospitals around the country has increased to almost 4,000, and doctors warn they are struggling to stay afloat.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Evil",
-        "Veronica",
-        "Will",
-        "Get",
-        "New",
-        "Look",
-        "Game",
-        "Awards"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -12954,27 +13011,28 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Gadgets 360"
+        "ABC Australia"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
     },
     {
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "source": "Verge",
-      "timestamp": "2026-12-06T20:05:21-05:00",
+      "title": "High Country radio station broadcasts Neo-Nazi messages",
+      "link": "https://www.abc.net.au/news/2026-12-11/ovens-valley-radio-station-neo-nazi-messaging/107443844",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-10T19:24:39+00:00",
       "score": 12,
-      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "summary": "A pirate radio station transmitting in Victoria's High Country has been broadcasting offensive and racist content, including racist and Neo-Nazi messaging and discussion justifying killing police officers.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "TikTok"
+        "Country",
+        "NeoNazi"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -12985,13 +13043,71 @@
       "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "Verge"
+        "ABC Australia"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+45%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "India-Canada ties, a new normal and opportunity",
+      "link": "https://www.thehindu.com/opinion/lead/india-canada-ties-a-new-normal-and-opportunity/article71800996.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-11T00:52:53+05:30",
+      "score": 10,
+      "summary": "Trade, technology and security cooperation can help rebuild trust between the two countries",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Industry must capitalise on the FTA momentum",
+      "link": "https://www.thehindu.com/opinion/op-ed/industry-must-capitalise-on-the-fta-momentum/article71801048.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-11T00:46:20+05:30",
+      "score": 12,
+      "summary": "India\u2019s trade agreements open markets; its industry must now deliver export success",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "FTA"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Ex-patient of banned psychiatrist calls out regulator action",
       "link": "https://www.abc.net.au/news/2026-12-11/psychiatrist-henry-caudle-ahpra-health-regulator-concerns/107479832",
@@ -19466,19 +19582,92 @@
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "US existing home sales hit 16-year low in sign of housing market stress",
-      "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
-      "source": "FT",
-      "timestamp": "2026-12-09T18:47:55+00:00",
-      "score": 15,
-      "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 amid high borrowing costs",
+      "title": "Time\u2019s \u2018Person of the Year\u2019 Dario Amodei is now the face of AI",
+      "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-10T19:25:00+00:00",
+      "score": 14,
+      "summary": "Time chose Amodei \u2018for pioneering a new form of intelligence\u2019 and \u2018giving voice to the promise and the risks of this new age;\u2019 Editor-in-Chief Sam Jacobs wrote in a letter to readers",
       "country": "US",
       "region": "Americas",
+      "source_type": "Financial Publication",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Person",
+        "Year",
+        "Dario",
+        "Amodei"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "MarketWatch"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
+      "link": "https://www.livemint.com/market/wall-street-whatsapp-retention-rules-to-get-sec-overhaul-11796930634542.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-11T00:53:54+05:30",
+      "score": 12,
+      "summary": "The Securities and Exchange Commission is significantly moving to reduce the need for financial institutions to track and retain many messages sent by brokers and advisers on WhatsApp and other platforms.",
+      "country": "India",
+      "region": "South Asia",
       "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Street",
+        "WhatsApp",
+        "Retention",
+        "Rules",
+        "Get",
+        "SEC",
+        "Overhaul"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Livemint"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-10T19:23:00+00:00",
+      "score": 12,
+      "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP NewsOnline unemployment systems are offline in many states after apparent AI-involved attacks CNNCyberattack Disrupts State Unemployment Systems The New York TimesUnemployment sites i...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [],
@@ -19489,38 +19678,7 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "FT"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Boeing says layoffs will not impact 737 MAX production",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-09T18:38:53+00:00",
-      "score": 15,
-      "summary": "Boeing says layoffs will not impact 737 MAX production Reuters",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "MAX"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 5,
       "sources_reporting": [
         "Google News"
       ],
@@ -19528,69 +19686,38 @@
       "heat_level": "LOW"
     },
     {
-      "title": "Questions remain over Meanjin's axing as literary journal returns home",
-      "link": "https://www.abc.net.au/news/2026-12-10/meanjin-literary-journal-relaunch-qut-brisbane/107455310",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-09T18:30:00+00:00",
-      "score": 14,
-      "summary": "QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-year-old magazine. What does the future hold for the literary journal as it begins a new chapter in Brisbane?",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Meanjins"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Music quiz: Test your knowledge of 2026 in music",
-      "link": "https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-09T18:30:00+00:00",
+      "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-10T19:21:00+00:00",
       "score": 15,
-      "summary": "Ten questions on the biggest music stories of 2026. How many can you get right?",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "country": "Iran",
+      "region": "Middle East",
+      "source_type": "Financial Publication",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Test"
+        "Iran",
+        "American",
+        "Feds"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": false,
+      "breaking": true,
       "trending": false,
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "ABC Australia"
+        "MarketWatch"
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "State Unemployment Benefits Systems Hit in Cyberattack",
       "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
@@ -25972,141 +26099,100 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-09T14:37:50+00:00",
-      "score": 14,
-      "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Intel",
-        "Chair",
-        "Crawford",
-        "Jensen",
-        "Huang",
-        "Chinese"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-      "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-09T14:35:51+00:00",
-      "score": 12,
-      "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Scott",
-        "Boras"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Stocks slip as traders brace for a likely Fed hike: Live updates",
-      "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-09T14:30:52+00:00",
-      "score": 14,
-      "summary": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Fed",
-        "Live"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-      "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-09T14:26:48+00:00",
-      "score": 14,
-      "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "AIdriven",
-        "Many"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
+    {
+      "title": "Fish fins offer clues to how limbs got distinct upper and lower sides",
+      "link": "https://phys.org/news/2026-12-fish-fins-clues-limbs-distinct.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-10T14:20:10-05:00",
+      "score": 10,
+      "summary": "Whether they use fins to swim, legs to run or wings to fly, animals with backbones share ancient genetic instructions that help build these structures. New research published in PLOS Biology, co-authored by Marcus Davis, dean of the College of Arts and Sciences at Western New ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Beyond destruction: How images of human suffering shape perceptions of war",
+      "link": "https://phys.org/news/2026-12-destruction-images-human-perceptions-war.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-10T14:20:03-05:00",
+      "score": 12,
+      "summary": "War coverage brings the realities of armed conflict into people's everyday lives through images of bombed buildings and military equipment and photographs of civilians fleeing conflict. Such images can evoke powerful emotional reactions and influence how people understand the ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "How"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "The ABCs of academia and business collaboration",
+      "link": "https://phys.org/news/2026-12-abcs-academia-business-collaboration.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-10T14:20:01-05:00",
+      "score": 12,
+      "summary": "Partnerships between universities and businesses can help address social and environmental challenges, but the effectiveness of centers designed to facilitate them depends on the complexity of the relationships involved, according to research published in the International Jou...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ABCs"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Decades of Yukon data show how red squirrels make up for shorter lives",
       "link": "https://phys.org/news/2026-12-decades-yukon-red-squirrels-shorter.html",
@@ -32111,95 +32197,6 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Large uniaxial strain enables control of transport properties in layered antiferromagnets",
-      "link": "https://phys.org/news/2026-12-large-uniaxial-strain-enables-properties.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-08T15:20:09-05:00",
-      "score": 12,
-      "summary": "Two-dimensional (2D) materials have attracted growing attention as a promising platform for exploring novel physical phenomena and developing next-generation electronic devices. Among them, van der Waals layered materials are particularly appealing because they can be exfoliat...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "New research highlights Antarctic penguins' vulnerability and resilience to climate change",
-      "link": "https://phys.org/news/2026-12-highlights-antarctic-penguins-vulnerability-resilience.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-08T15:00:15-05:00",
-      "score": 12,
-      "summary": "Climate change is rapidly altering marine ecosystems, especially in polar regions. In Antarctica, declining sea ice and retreating glaciers leave an uncertain future for penguins, whose nesting and foraging grounds are disappearing. New research led by scientists from MBARI an...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Antarctic"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "The public shows limited sensitivity to climate warming from 1.5\u00b0C to 4.0\u00b0C",
-      "link": "https://phys.org/news/2026-12-limited-sensitivity-climate-15c-40c.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-08T15:00:10-05:00",
-      "score": 13,
-      "summary": "A survey published in PNAS Nexus shows that while the public feels climate warming poses risks to humanity, people's concern is only weakly linked to how much warming is projected. In 2015, the international community adopted a goal of keeping warming well below 2 \u00b0C above pre...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -37516,6 +37513,86 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "\u2018Tuner\u2019: Read The Screenplay That Strikes A Chord Between Music And Crime",
+      "link": "https://deadline.com/2026/12/tuner-script-daniel-roher-robert-ramsay-read-the-screenplay-1237246328/",
+      "source": "Deadline",
+      "timestamp": "2026-12-10T19:30:00+00:00",
+      "score": 12,
+      "summary": "Deadline\u2019s Read the Screenplay series spotlighting the year\u2019s most talked-about scripts continues with Tuner, Black Bear\u2019s crime thriller from Oscar-winning filmmaker Daniel Roher, who co-wrote the screenplay with Robert Ramsey. The movie, which world premiered at the Tellurid...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Read",
+        "Screenplay",
+        "That",
+        "Strikes",
+        "Chord",
+        "Between",
+        "Music",
+        "Crime"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "\u2018The Way Home\u2019 Team Set to Adapt \u2018The Summer We Met\u2019 Novel for Hallmark+ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/the-way-home-team-adapt-the-summer-we-met-hallmark-plus-1236970919/",
+      "source": "Variety",
+      "timestamp": "2026-12-10T19:30:00+00:00",
+      "score": 12,
+      "summary": "The mother-daughter producing team behind \u201cThe Way Home\u201d has found their next project. Heather Conkie and Alex Clarke will showrun and executive produce \u201cThe Summer We Met,\u201d a multigenerational drama based on Hope Holloway and Cecilia Scott\u2019s novel of the same name, for Hallma...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Way",
+        "Home",
+        "Team",
+        "Set",
+        "Adapt",
+        "Summer",
+        "Met",
+        "Novel",
+        "Hallmark",
+        "EXCLUSIVE"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Charli XCX Looks Back on 2026 (and Razzes John Summit)",
       "link": "https://www.rollingstone.com/music/music-news/charli-xcx-2026-wuthering-heights-music-fashion-film-essay-1235673518/",
@@ -45490,91 +45567,44 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "TV Ratings: \u2018Marshals\u2019 Rides to No. 1 in Early Season Cross-Platform Numbers",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/marshals-cross-platform-ratings-early-2026-27-season-1236772889/",
-      "source": "THR",
-      "timestamp": "2026-12-09T18:00:22+00:00",
-      "score": 15,
-      "summary": "CBS has 11 of the 20 most watched shows in the first set of publicly released long-tail data.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Ratings",
-        "Marshals",
-        "Rides",
-        "Early",
-        "Season",
-        "CrossPlatform",
-        "Numbers"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "CBS\u2019 Amy Reisenbach on Surprise \u2018Sheriff Country\u2019 Success, What\u2019s Changed Under the New Skydance and a Season 40 Renewal for \u2018The Amazing Race\u2019",
-      "link": "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/",
-      "source": "Variety",
-      "timestamp": "2026-12-09T18:00:00+00:00",
-      "score": 15,
-      "summary": "It\u2019s been a busy week for CBS Entertainment president Amy Reisenbach and her team. CBS just renewed freshman hits \u201cNCIS: New York\u201d and \u201cCupertino\u201d for Season 2 next year. The network also announced two new scripted dramas for next season: \u201cEdgewater Medical\u201d (a spinoff of the ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Amy",
-        "Reisenbach",
-        "Surprise",
-        "Sheriff",
-        "Country",
-        "Success",
-        "Whats",
-        "Changed",
-        "Under",
-        "New",
-        "Skydance",
-        "Season",
-        "Renewal",
-        "Amazing",
-        "Race"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
+    {
+      "title": "My Packing Style: Designer Suzie Kondi",
+      "link": "https://www.vogue.com/article/packing-style-suzie-kondi",
+      "source": "Vogue",
+      "timestamp": "2026-12-10T19:20:52+00:00",
+      "score": 12,
+      "summary": "Take a peek inside Suzie Kondi\u2019s travel bag\u2014along with the packing tips the founder of her eponymous label swears by.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Lifestyle",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Packing",
+        "Style",
+        "Designer",
+        "Suzie",
+        "Kondi"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Vogue"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
     {
       "title": "From Oprah Winfrey to Jennifer Lopez, the Stars Aligned for a B Celebration at Chateau Marmont",
       "link": "https://www.vogue.com/slideshow/brunello-cucinelli-dinner-chateau-marmont",
@@ -50313,46 +50343,125 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "CrisisWatch": [
     {
-      "title": "Bad Bunny Shaved His Beard\u2014Then Immediately Grew It Back",
-      "link": "https://www.gq.com/story/bad-bunny-shaved-face",
-      "source": "GQ",
-      "timestamp": "2026-12-03T19:25:19+00:00",
+      "title": "Colombia Earthquake Emergency Response: Three-Month Update",
+      "link": "https://reliefweb.int/report/colombia/colombia-earthquake-emergency-response-three-month-update",
+      "source": "ReliefWeb",
+      "timestamp": "2026-12-10T19:29:49+00:00",
       "score": 12,
-      "summary": "Benito celebrated his fifth time as Spotify\u2019s Global Top Artist with five championship rings and a freshly shaven face.",
-      "country": "US",
+      "summary": "Country: Colombia Source: International Medical Corps Please refer to the attached file. On August 10, 2026, a magnitude 7.4 earthquake struck western Colombia, with its epicenter in San Jos\u00e9 del Palmar, Choc\u00f3 department. The earthquake and subsequent aftershocks caused widesp...",
+      "country": "Colombia",
       "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "International Agency",
+      "trust_score": 10,
+      "source_bias": "None",
       "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bunny",
-        "Shaved",
-        "His",
-        "BeardThen",
-        "Immediately",
-        "Grew",
-        "Back"
+      "topic_tags": [
+        "Seismic"
       ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
+      "entities": [
+        "Earthquake",
+        "Emergency",
+        "Response",
+        "ThreeMonth",
+        "Update"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
       "language": "en",
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 5,
       "sources_reporting": [
-        "GQ"
+        "ReliefWeb"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "CrisisWatch": [
+    },
+    {
+      "title": "2026-12-10 Time of Issue: 21:11:00 hours IST (Night) ALL INDIA WEATHER SUMMARY AND FORECAST BULLETIN Significant Weather Feature - India Meteorological Department",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtMmZWbmVYWGZCM1pHTWs0Mmw4VEgxSXlESDRfd3VLa1dXYWtWYUdOT2Etbno2ZGxDT2QzMGE0VW5hZ2RTQ3ZDb1c1angzOWhtemo1YzBzQmZmM3pZMWpRN0w5T0g3MHd3bFhPdUliLWNDQQ?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-10T19:25:53+00:00",
+      "score": 15,
+      "summary": "2026-12-10 Time of Issue: 21:11:00 hours IST (Night) ALL INDIA WEATHER SUMMARY AND FORECAST BULLETIN Significant Weather Feature India Meteorological Department",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Time",
+        "Issue",
+        "IST",
+        "Night",
+        "ALL",
+        "INDIA",
+        "WEATHER",
+        "SUMMARY",
+        "AND",
+        "FORECAST",
+        "BULLETIN",
+        "Significant",
+        "Weather",
+        "Feature",
+        "India",
+        "Meteorological",
+        "Department"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Google News"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Colombia Flash update drones - November 2026",
+      "link": "https://reliefweb.int/report/colombia/colombia-flash-update-drones-november-2026-english",
+      "source": "ReliefWeb",
+      "timestamp": "2026-12-10T19:19:35+00:00",
+      "score": 15,
+      "summary": "Country: Colombia Source: UN Mine Action Service Please refer to the attached file. Uncrewed Aircraft System (UAS) Attacks carrying Explosive Ordnance in Colombia, 2026: More Than One Attack per Day, with Nearly 40% Civilian Casualties KEY FINDINGS Victims Nearly 40% of the 49...",
+      "country": "Colombia",
+      "region": "Americas",
+      "source_type": "International Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Flash",
+        "November"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "ReliefWeb"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.0 - 3 km NNW of The Geysers, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476476",
@@ -56817,107 +56926,6 @@
         "USGS"
       ],
       "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.8 - 4 km SW of P\u0101hala, Hawaii",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75082707",
-      "source": "USGS",
-      "timestamp": "2026-12-09T16:43:58.890000+00:00",
-      "score": 17,
-      "summary": "Time2026-12-09 16:40:23 UTC2026-12-09 16:40:23 UTC at epicenterLocation19.175\u00b0N 155.510\u00b0WDepth26.63 km (16.55 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Phala",
-        "Hawaii"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Panama: Panam\u00e1: Dos Meses Despu\u00e9s del Terremoto",
-      "link": "https://reliefweb.int/report/panama/panama-dos-meses-despues-del-terremoto",
-      "source": "ReliefWeb",
-      "timestamp": "2026-12-09T16:38:57+00:00",
-      "score": 12,
-      "summary": "Country: Panama Sources: UN Country Team in Panama, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. El 9 de octubre de 2026 un terremoto de magnitud 7.5 con epicentro a 39 km al noroeste de Tonos\u00ed, en Los Santos, y a solo 4 km d...",
-      "country": "UN",
-      "region": "Global",
-      "source_type": "International Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Panam",
-        "Dos",
-        "Meses",
-        "Despus",
-        "Terremoto"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "ReliefWeb"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "WFP Algeria Country Brief, December 2026",
-      "link": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-december-2026",
-      "source": "ReliefWeb",
-      "timestamp": "2026-12-09T16:26:06+00:00",
-      "score": 15,
-      "summary": "Country: Algeria Source: World Food Programme Please refer to the attached file. IN NUMBERS 133,672 rations provided in November 1,151 mt of food distributed in November USD 171,068 in cash transferred through the nutrition programme in November. USD 13.2 M required in the nex...",
-      "country": "UN",
-      "region": "Global",
-      "source_type": "International Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Algeria",
-        "Country",
-        "Brief",
-        "December"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "ReliefWeb"
-      ],
-      "trend_accel": "+55%",
       "heat_level": "LOW"
     }
   ]
