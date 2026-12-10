@@ -1,6 +1,71 @@
 {
   "Politics": [
     {
+      "title": "Huang to tell Intel committee he had \u2018poor judgement\u2019 about security",
+      "link": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/",
+      "source": "The Hill",
+      "timestamp": "2026-12-10T19:06:36+00:00",
+      "score": 12,
+      "summary": "Nvidia CEO Jensen Huang will tell members of the House Intelligence Committee on Thursday that he takes responsibility for exercising \u201cpoor judgement\u201d about security during his affair with former tech executive Alice Huang. \u201cMy affair with Alice Hung was a personal mistake. It...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Intel"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Trump administration ends Temporary Protected Status for Lebanon",
+      "link": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon",
+      "source": "PBS",
+      "timestamp": "2026-12-10T14:04:12-05:00",
+      "score": 12,
+      "summary": "The decision announced Thursday by the Department of Homeland Security comes as the White House moves to make more immigrants in the U.S. eligible for deportation.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Temporary",
+        "Protected",
+        "Status",
+        "Lebanon"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "PBS"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Watch live: House Democrats address policy priorities amid spending fight",
       "link": "https://thehill.com/homenews/house/6272420-watch-live-house-democrats-press-conference-spending-fight-policy-priorities/",
       "source": "The Hill",
@@ -6488,79 +6553,46 @@
       ],
       "trend_accel": "+73%",
       "heat_level": "SURGING"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Rubio Says U.S. Agencies Have Differences Over Chip Exports and Spy Scandal",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-      "source": "NYT",
-      "timestamp": "2026-12-09T23:37:31+00:00",
-      "score": 12,
-      "summary": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "source": "Ars",
+      "timestamp": "2026-12-10T19:06:48+00:00",
+      "score": 14,
+      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Says",
-        "Agencies",
-        "Have",
-        "Differences",
-        "Over",
-        "Chip",
-        "Exports",
-        "Spy",
-        "Scandal"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas",
-      "source": "NPR",
-      "timestamp": "2026-12-09T18:35:57-05:00",
-      "score": 15,
-      "summary": "In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed. NPR's Sacha Pfeiffer speaks with Tess Vrbin of the Arkansas Advocate.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
+      "source_type": "Tech Publication",
+      "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Arkansas"
+        "Utah",
+        "First",
+        "Amendment"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 8.4,
+      "source_count": 13,
       "sources_reporting": [
-        "NPR"
+        "Ars",
+        "BBC",
+        "Bloomberg",
+        "NPR",
+        "Verge"
       ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+71%",
+      "heat_level": "SURGING"
+    },
     {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -6684,8 +6716,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 7.8,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 9,
       "sources_reporting": [
         "AP",
@@ -8608,14 +8640,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 8.1,
+      "source_count": 18,
       "sources_reporting": [
+        "AP",
+        "Ars",
+        "BBC",
+        "Guardian",
         "Verge"
       ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
+      "trend_accel": "+73%",
+      "heat_level": "SURGING"
     },
     {
       "title": "The Verge\u2019s guide to affordable holiday gifts under $25",
@@ -12553,8 +12589,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 7.8,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 12,
       "sources_reporting": [
         "AP",
@@ -12953,24 +12989,24 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-06T21:42:49+00:00",
-      "score": 17,
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Ex-patient of banned psychiatrist calls out regulator action",
+      "link": "https://www.abc.net.au/news/2026-12-11/psychiatrist-henry-caudle-ahpra-health-regulator-concerns/107479832",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-10T19:02:41+00:00",
+      "score": 10,
+      "summary": "A former patient of a Victorian psychiatrist disciplined over inappropriate behaviour says the regulator never told her about its investigation, despite using her own patient experience to inform its allegations.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Anything"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -12978,15 +13014,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 3,
       "sources_reporting": [
-        "TechCrunch"
+        "ABC Australia"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Mozzies like you more if you drink beer and party hard, study suggests",
       "link": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058",
@@ -14683,7 +14717,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.5,
+      "trend_score": 10.4,
       "source_count": 16,
       "sources_reporting": [
         "AP",
@@ -19554,27 +19588,60 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
+    }
+  ],
+  "Business": [
+    {
+      "title": "State Unemployment Benefits Systems Hit in Cyberattack",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+      "source": "NYT",
+      "timestamp": "2026-12-10T19:08:20+00:00",
+      "score": 12,
+      "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Unemployment",
+        "Benefits",
+        "Systems",
+        "Hit",
+        "Cyberattack"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
     },
     {
-      "title": "The 2027 AACTA Award nominations are out: Here's who made the list",
-      "link": "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-09T18:30:00+00:00",
-      "score": 15,
-      "summary": "Miles Franklin adaptation My Brilliant Career led the AACTAs television nominations, while Everest drama Tenzing dominated the film categories.",
-      "country": "Australia",
-      "region": "Oceania",
+      "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-10T19:05:08+00:00",
+      "score": 17,
+      "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+      "country": "US",
+      "region": "Americas",
       "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
+      "topic_tags": [],
       "entities": [
-        "AACTA",
-        "Award",
-        "Heres"
+        "November"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19585,13 +19652,40 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "ABC Australia"
+        "CNBC"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
+    {
+      "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+      "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-10T19:01:16+00:00",
+      "score": 14,
+      "summary": "Investor Todd Gordon is betting on Cloudflare to benefit from growing cybersecurity threats and the rise of AI agents.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback",
       "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
@@ -26010,103 +26104,6 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "timestamp": "2026-12-09T14:23:00+00:00",
-      "score": 14,
-      "summary": "Petco\u2019s stock is sinking after the company acknowledged that animal owners \u201cskipped nonessential tests\u201d and \u201cstretched the time between visits\u201d to the vet.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Financial Publication",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Petco"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "MarketWatch"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Tata Investment, Tata Chemicals shares in focus; Tata Sons plans IPO within 6 months of shareholder nod, says report",
-      "link": "https://www.livemint.com/market/stock-market-news/tata-investment-tata-chemicals-shares-in-focus-tata-sons-plans-ipo-within-6-months-of-shareholder-nod-says-report-11796824772413.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-09T19:50:56+05:30",
-      "score": 15,
-      "summary": "Tata Sons plans to tell the RBI it intends to list within six months of shareholder approval, Reuters reported. The move could focus investor attention on listed group companies Tata Investment Corporation and Tata Chemicals, as Tata Sons faces regulatory requirements and lega...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Investment",
-        "Tata",
-        "Chemicals",
-        "Sons",
-        "IPO"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-09T14:14:55+00:00",
-      "score": 14,
-      "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Tesla"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
@@ -27467,7 +27464,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.5,
+      "trend_score": 8.4,
       "source_count": 16,
       "sources_reporting": [
         "AP",
@@ -37520,6 +37517,168 @@
   ],
   "Entertainment": [
     {
+      "title": "Charli XCX Looks Back on 2026 (and Razzes John Summit)",
+      "link": "https://www.rollingstone.com/music/music-news/charli-xcx-2026-wuthering-heights-music-fashion-film-essay-1235673518/",
+      "source": "Rolling Stone",
+      "timestamp": "2026-12-10T19:13:06+00:00",
+      "score": 17,
+      "summary": "\"I always knew that my work from the mid-2010s, alongside that of my peers, was part of something interesting, helping pave the way for a different type of pop star to be front and centre,\" she writes",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "XCX",
+        "Looks",
+        "Back",
+        "Razzes",
+        "John",
+        "Summit"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Rolling Stone"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Ben Whishaw Joins Zendaya in Alex Garland\u2019s New Sci-Fi Movie for A24 (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066/",
+      "source": "THR",
+      "timestamp": "2026-12-10T19:05:37+00:00",
+      "score": 15,
+      "summary": "Emma D'Arcy also stars in the untitled feature that is aiming to launch production next year.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Whishaw",
+        "Joins",
+        "Zendaya",
+        "Alex",
+        "Garlands",
+        "New",
+        "SciFi",
+        "Movie",
+        "Exclusive"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Taylor Swift Salutes Randy Newman at Society of Composers & Lyricists Event: \u2018Every New Generation Born Creates Randy Newman Fans",
+      "link": "https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546/",
+      "source": "Variety",
+      "timestamp": "2026-12-10T19:03:27+00:00",
+      "score": 12,
+      "summary": "The iconic American singer-songwriter-composer Randy Newman was honored with a Lifetime Achievement Award by the Society of Composers & Lyricists Wednesday night including a surprise introduction by Taylor Swift. Swift, who wrote and sings \u201cI Knew It, I Knew You\u201d at the end of...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Swift",
+        "Salutes",
+        "Randy",
+        "Newman",
+        "Society",
+        "Composers",
+        "Lyricists",
+        "Event",
+        "Every",
+        "New",
+        "Generation",
+        "Born",
+        "Creates",
+        "Fans"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Lena Dunham Exits \u201810 Things I Hate About You\u2019 Broadway Musical Creative Team",
+      "link": "https://www.hollywoodreporter.com/lifestyle/arts/lena-dunham-exits-10-things-i-hate-about-you-broadway-1236774120/",
+      "source": "THR",
+      "timestamp": "2026-12-10T19:01:57+00:00",
+      "score": 15,
+      "summary": "Dunham was set to co-write the book, but will now act as a producer due to scheduling conflicts.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Dunham",
+        "Exits",
+        "Things",
+        "Hate",
+        "About",
+        "You",
+        "Broadway",
+        "Musical",
+        "Creative",
+        "Team"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 6,
+      "sources_reporting": [
+        "Deadline",
+        "THR"
+      ],
+      "trend_accel": "+59%",
+      "heat_level": "HOT"
+    },
+    {
       "title": "Colin Farrell to Star in Prime Video\u2019s A24 Adaptation of Hit Novel \u2018We Begin at the End\u2019 (EXCLUSIVE)",
       "link": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
       "source": "Variety",
@@ -45413,175 +45572,48 @@
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Marshals\u2019 Is Fall\u2019s No. 1 Show as CBS Leads 35-Day Viewership; ABC\u2019s \u2018Abbott Elementary\u2019 Is Tops With Adults 18-49",
-      "link": "https://variety.com/2026/tv/news/fall-tv-ratings-marshals-cbs-abbott-elementary-streaming-1236969660/",
-      "source": "Variety",
-      "timestamp": "2026-12-09T18:00:00+00:00",
-      "score": 15,
-      "summary": "The 35-day multiplatform ratings are in for the first month of the 2026-2027 TV season, and broadcast has a good story to tell \u2014 especially CBS. According to Nielsen data from the Sept. 13 to Oct. 18 time frame, the Eye network boasts 11 of the top 20 series (and five of the t...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Falls",
-        "Show",
-        "CBS",
-        "Leads",
-        "Day",
-        "Viewership",
-        "ABCs",
-        "Abbott",
-        "Elementary",
-        "Tops",
-        "Adults"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+43%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Marshals\u2019 & \u2018Tracker\u2019 Lead Fall L+35 Multi-Platform Viewership: Amy Reisenbach On CBS Placing 11 Series In Top 20 & How Remaining Shows Did",
-      "link": "https://deadline.com/2026/12/marshals-tracker-cbs-fall-l-35-multi-platform-viewership-1237244731/",
-      "source": "Deadline",
-      "timestamp": "2026-12-09T18:00:00+00:00",
-      "score": 17,
-      "summary": "A day after Skydance co-CEO Ynon Kreiz called CBS \u201cthe crown jewel of broadcast television in the world\u201d at the UBS conference, the network is looking to justify the praise with strong viewership numbers. CBS has released Top 20 combined rankings (broadcast and streaming) for ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Tracker",
-        "Lead",
-        "Fall",
-        "MultiPlatform",
-        "Viewership",
-        "Amy",
-        "Reisenbach",
-        "CBS",
-        "Placing",
-        "Series",
-        "Top",
-        "How",
-        "Remaining",
-        "Shows",
-        "Did"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+43%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Spider-Man: Brand New Day\u2019 Team Spent a Year Figuring Out How to Beat the Hulk",
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/spider-man-loki-spear-fight-hulk-brand-new-day-1236772260/",
-      "source": "THR",
-      "timestamp": "2026-12-09T17:45:00+00:00",
-      "score": 12,
-      "summary": "Marvel VFX supervisor Jerome Chen on how the \u2018Brand New Day\u2019 team cracked the film\u2019s biggest challenges.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Brand",
-        "New",
-        "Day",
-        "Team",
-        "Spent",
-        "Year",
-        "Figuring",
-        "Out",
-        "How",
-        "Beat",
-        "Hulk"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Leonardo DiCaprio\u2019s Appian Way Signs Expansive First-Look Film and TV Deal at Paramount",
-      "link": "https://variety.com/2026/film/news/leonardo-dicaprio-appian-way-paramount-deal-film-tv-1236970123/",
-      "source": "Variety",
-      "timestamp": "2026-12-09T17:31:40+00:00",
-      "score": 14,
-      "summary": "Appian Way, the premium film and TV production company founded by Oscar winner Leonardo DiCaprio, is moving to the Paramount Pictures lot. Specifically, to the former offices of Hollywood kingpin Robert Evans \u2013 as DiCaprio and Appian Way leader Jennifer Davisson have inked an ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "DiCaprios",
-        "Appian",
-        "Way",
-        "Signs",
-        "Expansive",
-        "FirstLook",
-        "Film",
-        "Deal",
-        "Paramount"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
+    {
+      "title": "From Oprah Winfrey to Jennifer Lopez, the Stars Aligned for a B Celebration at Chateau Marmont",
+      "link": "https://www.vogue.com/slideshow/brunello-cucinelli-dinner-chateau-marmont",
+      "source": "Vogue",
+      "timestamp": "2026-12-10T19:07:05+00:00",
+      "score": 12,
+      "summary": "A star-studded dinner, hosted by sisters Carolina and Camilla Cucinelli to toast Brunello Cucinelli\u2019s new Rodeo Drive boutique, welcomed Eva Longoria, Noah Wyle, Joshua Jackson, Paul Anthony Kelly, Ava DuVernay, Mindy Kaling, Quinta Brunson, Matt Bomer, Bianca Balti, Kiernan S...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Lifestyle",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Oprah",
+        "Winfrey",
+        "Jennifer",
+        "Lopez",
+        "Stars",
+        "Aligned",
+        "Celebration",
+        "Chateau",
+        "Marmont"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Vogue"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "The Virgil Abloh Foundation and Nike Celebrated the Opening of Virgil Abloh: The Codes at The Shed",
       "link": "https://www.vogue.com/slideshow/virgil-abloh-the-codes-exhibition-opening-night-the-shed-new-york",
@@ -50318,45 +50350,81 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "CrisisWatch": [
     {
-      "title": "Everything You Need to Know About Exosome Skincare",
-      "link": "https://www.vogue.com/article/exosome-skincare-serums",
-      "source": "Vogue",
-      "timestamp": "2026-12-03T19:12:16+00:00",
-      "score": 12,
-      "summary": "Experts explain how exosomes skin care works, and how they can be incorporated topically into your routine to make skin look healthier, smoother, and brighter.",
+      "title": "M 1.0 - 3 km NNW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476476",
+      "source": "USGS",
+      "timestamp": "2026-12-10T19:10:03.099000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-10 19:08:27 UTC2026-12-10 19:08:27 UTC at epicenterLocation38.803\u00b0N 122.773\u00b0WDepth1.09 km (0.68 mi)",
       "country": "US",
       "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "You",
-        "Need",
-        "Know",
-        "About",
-        "Exosome",
-        "Skincare"
+        "NNW",
+        "Geysers"
       ],
-      "severity_score": 0,
+      "severity_score": 3,
       "alert_level": "low",
-      "mode": "normal",
+      "mode": "strategic",
       "language": "en",
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
       "source_count": 5,
       "sources_reporting": [
-        "Vogue"
+        "USGS"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+56%",
       "heat_level": "LOW"
-    }
-  ],
-  "CrisisWatch": [
+    },
+    {
+      "title": "oPt: WFP Palestine Emergency Response External Situation Report #101, 10 December (Reporting period: 1-30 November 2026)",
+      "link": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-101-10-december-reporting-period-1-30-november-2026",
+      "source": "ReliefWeb",
+      "timestamp": "2026-12-10T19:05:38+00:00",
+      "score": 15,
+      "summary": "Country: occupied Palestinian territory Source: World Food Programme Please refer to the attached file. HIGHLIGHTS Winter is compounding Gaza\u2019s already fragile food security situation. Heavy rains and flooding are now destroyingshelters and household food stocks, disrupting fo...",
+      "country": "UN",
+      "region": "Global",
+      "source_type": "International Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WFP",
+        "Palestine",
+        "Emergency",
+        "Response",
+        "External",
+        "Situation",
+        "Report",
+        "December",
+        "Reporting",
+        "November"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ReliefWeb"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 3.1 - 74 km N of San Antonio, Puerto Rico",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541253",
@@ -56850,75 +56918,6 @@
         "ReliefWeb"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "World: WHO El Nino Data Pack (09 December 2026)",
-      "link": "https://reliefweb.int/report/world/who-el-nino-data-pack-09-december-2026",
-      "source": "ReliefWeb",
-      "timestamp": "2026-12-09T16:22:46+00:00",
-      "score": 15,
-      "summary": "Country: World Source: World Health Organization Please refer to the attached file. The WHO El Ni\u00f1o Data Pack is a living resource that brings together the latest climate forecasts, reported impacts, public health risks, regional health needs and priorities, and relevant techn...",
-      "country": "UN",
-      "region": "Global",
-      "source_type": "International Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
-      "entities": [
-        "WHO",
-        "Nino",
-        "Data",
-        "Pack",
-        "December"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "ReliefWeb"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.8 - 6 km WNW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475946",
-      "source": "USGS",
-      "timestamp": "2026-12-09T16:10:52.569000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-09 16:09:17 UTC2026-12-09 16:09:17 UTC at epicenterLocation38.798\u00b0N 122.815\u00b0WDepth3.40 km (2.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WNW",
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
       "heat_level": "LOW"
     }
   ]
