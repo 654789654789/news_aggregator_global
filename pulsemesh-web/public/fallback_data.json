@@ -1,6 +1,41 @@
 {
   "Politics": [
     {
+      "title": "Trump holds up Saudi nuclear deal over Israel: WSJ",
+      "link": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
+      "source": "The Hill",
+      "timestamp": "2026-12-11T23:05:07+00:00",
+      "score": 14,
+      "summary": "President Trump is reportedly sticking to his demand for Saudi Arabia to establish diplomatic relations with Israel before it can access U.S. civil nuclear technology as part of an energy deal. A senior U.S. official told the Wall Street Journal on Friday the president has yet...",
+      "country": "Israel",
+      "region": "Middle East",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Saudi",
+        "Israel",
+        "WSJ"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
       "link": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
       "source": "NYT",
@@ -297,7 +332,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.3,
+      "trend_score": 9.2,
       "source_count": 11,
       "sources_reporting": [
         "AP",
@@ -6570,22 +6605,28 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Delhi professor arrested after wife found dead seven months into marriage",
-      "link": "https://www.thehindu.com/news/cities/Delhi/delhi-professor-arrested-after-wife-found-dead-seven-months-into-marriage/article71802869.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-11T11:50:38+05:30",
-      "score": 10,
-      "summary": "The woman\u2019s father alleges dowry harassment, claims husband and his family pressured her to bring \u20b92 crore from parental home",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "Verge",
+      "timestamp": "2026-12-11T18:13:05-05:00",
+      "score": 15,
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with A...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "SynthID",
+        "Detector",
+        "CPA"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -6593,15 +6634,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "The Hindu"
+        "Verge"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Discord is ditching Electron for a new Rust-based client",
       "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
@@ -13037,23 +13076,26 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-08T15:41:08+00:00",
-      "score": 14,
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
+      "title": "Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-11T23:09:13+00:00",
+      "score": 12,
+      "summary": "Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally Reuters",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Aggregator",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Build"
+        "Canada",
+        "Toronto"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13062,19 +13104,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 17,
+      "source_count": 2,
       "sources_reporting": [
-        "AP",
-        "Guardian",
-        "Reuters",
-        "TechCrunch",
-        "Verge"
+        "Google News"
       ],
-      "trend_accel": "+68%",
-      "heat_level": "SURGING"
-    }
-  ],
-  "World": [
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Live: Heavyweight icons face off in long-awaited boxing showdown",
       "link": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448",
@@ -19691,38 +19727,6 @@
         "NYT"
       ],
       "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
-      "link": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
-      "source": "France24",
-      "timestamp": "2026-12-10T22:35:10+00:00",
-      "score": 12,
-      "summary": "Fran\u00e7ois Picard is pleased to welcome Howard French, Professor, Graduate School of Journalism, Columbia University, Author of \"The Second Emancipation: Nkrumah, Pan-Africanism and Global Blackness at High Tide\". When Ghana gained independence from Britain in 1957, the event wa...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Blackness",
-        "Black"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "France24"
-      ],
-      "trend_accel": "+46%",
       "heat_level": "LOW"
     }
   ],
@@ -32478,6 +32482,142 @@
   ],
   "Sports": [
     {
+      "title": "Sources: Alabama targeting longtime Kiffin assistant Weis Jr. for OC vacancy",
+      "link": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
+      "source": "ESPN",
+      "timestamp": "2026-12-11T18:05:14-05:00",
+      "score": 12,
+      "summary": "Alabama is targeting LSU's Charlie Weis Jr. for its offensive coordinator job, and a deal is expected to come together in the near future, sources told ESPN.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Alabama",
+        "Kiffin",
+        "Weis"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Crimson Tide re-sign starting QB Russell, WR Brooks for '27 season",
+      "link": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
+      "source": "ESPN",
+      "timestamp": "2026-12-11T18:05:13-05:00",
+      "score": 15,
+      "summary": "Alabama QB Keelon Russell, who threw for 2,696 yards and 22 TDs in his first season as a starter, has re-signed for 2027 along with leading WR Lotzeir Brooks.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Tide",
+        "Russell",
+        "Brooks"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Lions sign TE LaPorta to 4-year, $76M extension, ending contract tension",
+      "link": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+      "source": "ESPN",
+      "timestamp": "2026-12-11T18:05:13-05:00",
+      "score": 15,
+      "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "LaPorta"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Tyson Fury vs. Anthony Joshua LIVE: Latest updates, results, analysis",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR05CMFFQdnRuVDdJeWVhbkNMWHY1QUNYZ1NkV1VTWTB5M3lDbEU2ZUs1SXlGMTgzbV84cUZsTS0wWWdTaE5waVFSUXlrcFhiMnZVUm9TV194SkY5bUlOcVhxX25ldXpibEp5Q1doUW1MVDJvRFlnRXFFcWcxNnFJQVZ0NDg3Z2hZUWh4MVRFMkt3RWJaeUh2Mg?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-11T23:04:00+00:00",
+      "score": 12,
+      "summary": "Tyson Fury vs. Anthony Joshua LIVE: Latest updates, results, analysis ESPNTyson Fury vs. Anthony Joshua odds, prediction, time: Boxing picks for Dec. 11 fight card via top expert CBS SportsWatch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here NetflixFury vs. Joshua: ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Fury",
+        "Anthony",
+        "Joshua",
+        "LIVE",
+        "Latest"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 8.3,
+      "source_count": 14,
+      "sources_reporting": [
+        "AP",
+        "Bloomberg",
+        "ESPN",
+        "Google News",
+        "PBS"
+      ],
+      "trend_accel": "+71%",
+      "heat_level": "SURGING"
+    },
+    {
       "title": "Littler opens Worlds defence with dominant win over Kist",
       "link": "https://www.skysports.com/darts/news/12040/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist",
       "source": "Sky Sports",
@@ -32929,8 +33069,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 7.1,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 12,
       "sources_reporting": [
         "BBC",
@@ -50690,6 +50830,105 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 0.8 - 23 km SE of Chickaloon, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yneaxz",
+      "source": "USGS",
+      "timestamp": "2026-12-11T23:15:54.399000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 23:14:51 UTC2026-12-11 23:14:51 UTC at epicenterLocation61.653\u00b0N 148.142\u00b0WDepth11.90 km (7.39 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Chickaloon",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.0 - 6 km WSW of Palomar Observatory, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589008",
+      "source": "USGS",
+      "timestamp": "2026-12-11T23:12:38.934000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 23:09:08 UTC2026-12-11 23:09:08 UTC at epicenterLocation33.333\u00b0N 116.918\u00b0WDepth24.79 km (15.40 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WSW",
+        "Palomar",
+        "Observatory"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.1 - 4 km SSW of Big Lake, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndurl",
+      "source": "USGS",
+      "timestamp": "2026-12-11T23:08:44.035000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 23:07:38 UTC2026-12-11 23:07:38 UTC at epicenterLocation61.481\u00b0N 149.973\u00b0WDepth57.40 km (35.67 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "SSW",
+        "Big",
+        "Lake",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 0.9 - 72 km NW of Ninilchik, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndgql",
       "source": "USGS",
@@ -57142,104 +57381,6 @@
         "USGS"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 40 km W of Port Lions, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylfoip",
-      "source": "USGS",
-      "timestamp": "2026-12-10T22:02:04.284000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-10 22:00:54 UTC2026-12-10 22:00:54 UTC at epicenterLocation57.853\u00b0N 153.571\u00b0WDepth31.60 km (19.64 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Port",
-        "Lions",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 4.6 - 19 km ENE of Caraballeda, Venezuela",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
-      "source": "USGS",
-      "timestamp": "2026-12-10T22:00:06.040000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-10 21:21:23 UTC2026-12-10 21:21:23 UTC at epicenterLocation10.697\u00b0N 66.695\u00b0WDepth10.00 km (6.21 mi)",
-      "country": "Venezuela",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ENE",
-        "Caraballeda",
-        "Venezuela"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.6 - 17 km NE of San Lucas, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476546",
-      "source": "USGS",
-      "timestamp": "2026-12-10T21:51:39.379000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-10 21:50:01 UTC2026-12-10 21:50:01 UTC at epicenterLocation36.221\u00b0N 120.869\u00b0WDepth2.00 km (1.24 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "San",
-        "Lucas"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
