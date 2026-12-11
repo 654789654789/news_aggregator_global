@@ -1,6 +1,38 @@
 {
   "Politics": [
     {
+      "title": "1 killed in Milwaukee Islamic center shooting, another victim injured",
+      "link": "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/",
+      "source": "The Hill",
+      "timestamp": "2026-12-11T22:20:42+00:00",
+      "score": 15,
+      "summary": "One other person was injured.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Milwaukee",
+        "Islamic"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
       "link": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
       "source": "PBS",
@@ -6560,24 +6592,26 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Geminid meteor shower: Best camping and stargazing spots near Visakhapatnam",
-      "link": "https://www.thehindu.com/life-and-style/travel/geminid-meteor-shower-best-camping-and-stargazing-spots-near-visakhapatnam/article71798332.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-11T11:23:21+05:30",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "source": "Ars",
+      "timestamp": "2026-12-11T22:24:07+00:00",
       "score": 12,
-      "summary": "With the Geminid meteor shower set to peak on December 13 and 14, adventure groups around Visakhapatnam are organising overnight camping trips for a celestial spectacle",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Best",
-        "Visakhapatnam"
+        "Electron",
+        "Rustbased"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6586,15 +6620,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "The Hindu"
+        "Ars"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More - Game Informer",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0l4WjAzSS0wbFhRa1J6VENkOHJJZ3VOUXNESENIcktqeENWS19WOE94VTg1RWd6YjItWU1XNktjdW1lS0lRVE9LZHg3d191SWVKQ3gxSXhYcXNJN3BHMjllOHFSLTRmRGt6alNSc0dhYUVrOTdNbmxtbURweGd6MFhNZFN6ZERqZnFFUXV5TEQ2OVZiMDNRYlZPdTkzT1gweEw0MUxOVUhibTB3VjVvUDZTZjJkVnBhQS1PN3hn?oc=5",
@@ -8113,7 +8145,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.1,
+      "trend_score": 8.0,
       "source_count": 15,
       "sources_reporting": [
         "Google News",
@@ -13033,41 +13065,6 @@
       ],
       "trend_accel": "+68%",
       "heat_level": "SURGING"
-    },
-    {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-08T15:01:22+00:00",
-      "score": 14,
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "New",
-        "York",
-        "Times",
-        "SpaceXAI",
-        "Grok"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "TechCrunch"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
     }
   ],
   "World": [
@@ -13753,7 +13750,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.1,
+      "trend_score": 11.0,
       "source_count": 16,
       "sources_reporting": [
         "AP",
@@ -19739,6 +19736,71 @@
     }
   ],
   "Business": [
+    {
+      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-11T22:29:18+00:00",
+      "score": 12,
+      "summary": "Nvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Huang",
+        "Nvidia"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-11T22:23:00+00:00",
+      "score": 17,
+      "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Financial Publication",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Financials",
+        "Wall",
+        "Street"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "MarketWatch"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
       "link": "https://www.livemint.com/market/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30000s-11797026274759.html",
@@ -26315,76 +26377,41 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
-      "link": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-10T13:34:15+00:00",
-      "score": 14,
-      "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Thursday",
-        "Broadcom",
-        "Adobe",
-        "Target"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-10T18:58:31+05:30",
-      "score": 15,
-      "summary": "Nifty prediction for tomorrow, December 11: Experts have warned of more profit-booking in the coming sessions. Nifty has immediate support in the range of 25,600 to 25,500, and resistance is seen in 25,900 to 26,000 zone.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Experts",
-        "RSI",
-        "Check"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
+    {
+      "title": "There's a cat overpopulation crisis in America. Housing feral cats in barns could help",
+      "link": "https://phys.org/news/2026-12-cat-overpopulation-crisis-america-housing.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-11T17:20:04-05:00",
+      "score": 12,
+      "summary": "Just over an hour outside New York City, visitors to a farm can see Larry, Moe and Curly, the resident pigs, along with donkeys Franklin and Regina and many chickens.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "America",
+        "Housing"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Next-generation ALMA Band 6 receiver achieves first light",
       "link": "https://phys.org/news/2026-12-generation-alma-band.html",
@@ -31180,7 +31207,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.1,
+      "trend_score": 8.0,
       "source_count": 11,
       "sources_reporting": [
         "BBC",
@@ -32459,35 +32486,6 @@
         "Phys.org"
       ],
       "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Unlocking a decade of data from fusion energy experiments with machine learning",
-      "link": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-09T17:40:06-05:00",
-      "score": 10,
-      "summary": "A new machine learning system for fusion energy research significantly speeds up the analysis of important plasma measurements that could hold the key to moving fusion from an experimental stage to devices that can generate electricity for the power grid. The machine learning ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ],
@@ -37590,6 +37588,80 @@
   ],
   "Entertainment": [
     {
+      "title": "Milo Ventimiglia Calls Late Hayden Panettiere a \"Beautiful Soul\"",
+      "link": "https://www.eonline.com/news/1435117/hayden-panettiere-dead-milo-ventimiglia-pays-tribute-to-magnetic-ex?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-11T22:23:54+00:00",
+      "score": 12,
+      "summary": "Milo Ventimiglia is remembering the everyday heroics of Hayden Panettiere. Months after the actress' accidental death at 36, the Gilmore Girls alum broke his silence on the tragedy, sharing what...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ventimiglia",
+        "Calls",
+        "Late",
+        "Hayden",
+        "Panettiere",
+        "Beautiful",
+        "Soul"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Alexander Cooper Has Died. He Set the Template for Today\u2019s Manhattan.",
+      "link": "https://www.nytimes.com/2026/12/11/arts/design/alex-cooper-dead.html",
+      "source": "NYT",
+      "timestamp": "2026-12-11T22:17:26+00:00",
+      "score": 12,
+      "summary": "One critic said he \u201cmight be the most influential architect in New York\u201d because he was responsible for so many major developments. He was 90.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Cooper",
+        "Has",
+        "Died",
+        "Set",
+        "Template",
+        "Todays",
+        "Manhattan"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Charlie Cox Says Potential Daredevil Recasting \u201cDoesn\u2019t Worry Me\u201d",
       "link": "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
       "source": "Deadline",
@@ -39303,14 +39375,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
+      "trending": true,
+      "trend_score": 10.5,
+      "source_count": 14,
       "sources_reporting": [
-        "THR"
+        "AP",
+        "BBC",
+        "Deadline",
+        "Reuters",
+        "THR",
+        "Variety"
       ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
+      "trend_accel": "+80%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
@@ -44605,15 +44682,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 8,
+      "trending": true,
+      "trend_score": 10.6,
+      "source_count": 18,
       "sources_reporting": [
+        "AP",
+        "Deadline",
+        "Guardian",
+        "Reuters",
         "THR",
         "Variety"
       ],
-      "trend_accel": "+63%",
-      "heat_level": "HOT"
+      "trend_accel": "+82%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "\u2018The Murder of JonBenet Ramsey\u2019 Cast Guide: Who\u2019s Who in Netflix\u2019s True Crime Series",
@@ -45197,8 +45278,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.7,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 16,
       "sources_reporting": [
         "BBC",
@@ -45415,29 +45496,33 @@
       ],
       "trend_accel": "+55%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Lifestyle": [
     {
-      "title": "Don McLean, Singer and Writer of \u2018American Pie\u2019 and \u2018Vincent,\u2019 Dies at 81",
-      "link": "https://variety.com/2026/music/news/don-mclean-dead-american-pie-1236971742/",
-      "source": "Variety",
-      "timestamp": "2026-12-10T21:23:55+00:00",
+      "title": "43 Gifts for Wives Who Hope You've Been Listening",
+      "link": "https://www.gq.com/story/gifts-for-wives",
+      "source": "GQ",
+      "timestamp": "2026-12-11T22:19:20+00:00",
       "score": 15,
-      "summary": "Don McLean, the singer-songwriter best known for hits like \u201cAmerican Pie\u201d and \u201cVincent,\u201d has died. He was 81. McLean died of cardiac arrest brought on by complications of heart disease on Thursday at Desert Regional Medical Center in Palm Springs, California. \u201cIt is with sadne...",
+      "summary": "Remember that thing she mentioned three months ago? Neither do we.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Entertainment",
+      "source_type": "Lifestyle",
       "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Bio-Security"
+      ],
       "entities": [
-        "McLean",
-        "Singer",
-        "Writer",
-        "American",
-        "Pie",
-        "Vincent",
-        "Dies"
+        "Gifts",
+        "Wives",
+        "Who",
+        "Hope",
+        "Youve",
+        "Been",
+        "Listening"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -45446,57 +45531,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 8,
+      "source_count": 3,
       "sources_reporting": [
-        "THR",
-        "Variety"
+        "GQ"
       ],
-      "trend_accel": "+66%",
-      "heat_level": "HOT"
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
     },
-    {
-      "title": "Don McLean, \u2018American Pie\u2019 Singer-Songwriter, Dead at 81",
-      "link": "https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/",
-      "source": "Rolling Stone",
-      "timestamp": "2026-12-10T21:23:32+00:00",
-      "score": 15,
-      "summary": "Singer who documented American life after \"The Day the Music Died\" dies of cardiac arrest",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "McLean",
-        "American",
-        "Pie",
-        "SingerSongwriter",
-        "Dead"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": true,
-      "trend_score": 10.7,
-      "source_count": 19,
-      "sources_reporting": [
-        "Deadline",
-        "Guardian",
-        "NHK",
-        "NPR",
-        "NYT",
-        "Rolling Stone",
-        "Variety"
-      ],
-      "trend_accel": "+83%",
-      "heat_level": "CRITICAL"
-    }
-  ],
-  "Lifestyle": [
     {
       "title": "The Best of Lanc\u00f4me, From Cult Classics to Modern Marvels",
       "link": "https://www.vogue.com/article/best-lancome-products",
@@ -50643,6 +50684,103 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.5 - 14 km NE of Milford, Utah",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167566",
+      "source": "USGS",
+      "timestamp": "2026-12-11T22:28:26.530000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 22:09:53 UTC2026-12-11 22:09:53 UTC at epicenterLocation38.489\u00b0N 112.898\u00b0WDepth3.87 km (2.40 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Milford",
+        "Utah"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 0.8 - 47 km W of Plain City, Utah",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167561",
+      "source": "USGS",
+      "timestamp": "2026-12-11T22:22:57.730000+00:00",
+      "score": 17,
+      "summary": "Time2026-12-11 21:53:01 UTC2026-12-11 21:53:01 UTC at epicenterLocation41.336\u00b0N 112.651\u00b0WDepth1.58 km (0.98 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Plain",
+        "City",
+        "Utah"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.4 - 55 km N of Karluk, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncals",
+      "source": "USGS",
+      "timestamp": "2026-12-11T22:17:34.078000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 22:14:19 UTC2026-12-11 22:14:19 UTC at epicenterLocation58.065\u00b0N 154.527\u00b0WDepth5.00 km (3.11 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Karluk",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.1 - 58 km N of Karluk, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncals",
@@ -57093,102 +57231,6 @@
         "USGS"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.8 - 22 km ENE of Denali Park, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yldvkv",
-      "source": "USGS",
-      "timestamp": "2026-12-10T21:14:03.962000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-10 21:09:52 UTC2026-12-10 21:09:52 UTC at epicenterLocation63.780\u00b0N 148.481\u00b0WDepth91.20 km (56.67 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ENE",
-        "Denali",
-        "Park",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.2 - 23 km S of Bodfish, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588504",
-      "source": "USGS",
-      "timestamp": "2026-12-10T21:02:09.157000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-10 20:58:48 UTC2026-12-10 20:58:48 UTC at epicenterLocation35.379\u00b0N 118.459\u00b0WDepth6.84 km (4.25 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bodfish"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.6 - 24 km S of Bodfish, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588504",
-      "source": "USGS",
-      "timestamp": "2026-12-10T21:01:27.174000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-10 20:58:48 UTC2026-12-10 20:58:48 UTC at epicenterLocation35.378\u00b0N 118.448\u00b0WDepth7.67 km (4.77 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bodfish"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
       "heat_level": "LOW"
     }
   ]
