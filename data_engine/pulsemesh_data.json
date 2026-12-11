@@ -1,6 +1,42 @@
 {
   "Politics": [
     {
+      "title": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
+      "link": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
+      "source": "PBS",
+      "timestamp": "2026-12-10T19:23:08-05:00",
+      "score": 12,
+      "summary": "Russia is preparing more destabilization operations in Europe and is building up its military presence in the Kaliningrad exclave between Poland and Lithuania, Ukrainian President Volodymyr Zelenskyy said Thursday, citing Ukrainian military intelligence reports.",
+      "country": "Russia",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military",
+        "Geopolitics"
+      ],
+      "entities": [
+        "Russia",
+        "Poland",
+        "Lithuania"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "PBS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Florida carries out last scheduled execution of year, state's 50th under outgoing Gov. DeSantis",
       "link": "https://www.pbs.org/newshour/nation/florida-carries-out-last-scheduled-execution-of-year-states-50th-under-outgoing-gov-desantis",
       "source": "PBS",
@@ -6520,44 +6556,46 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
-      "link": "https://www.thehindu.com/news/national/punjab/former-punjab-aap-minister-laljit-bhullar-death/article71798779.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-10T13:24:53+05:30",
-      "score": 12,
-      "summary": "The AAP MLA reportedly took his own life in a jail in Amritsar; he was arrested on March 23 in a suicide abetment case",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "source": "Verge",
+      "timestamp": "2026-12-10T19:30:00-05:00",
+      "score": 17,
+      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That\u2019s right, it\u2019s The Game Awards. Geoff Keighley\u2019s annual extravaganza is ostensibly a place to celebrate the last year in games...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Punjab",
-        "Minister",
-        "Laljit",
-        "Bhullar",
-        "State"
+        "Game",
+        "Awards",
+        "All"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
+      "trending": true,
+      "trend_score": 8.4,
+      "source_count": 15,
       "sources_reporting": [
-        "The Hindu"
+        "AP",
+        "Google News",
+        "Guardian",
+        "Reuters",
+        "Verge"
       ],
-      "trend_accel": "+60%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+69%",
+      "heat_level": "SURGING"
+    },
     {
       "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee",
       "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
@@ -6621,14 +6659,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
+      "trending": true,
+      "trend_score": 8.4,
+      "source_count": 15,
       "sources_reporting": [
-        "Google News"
+        "Google News",
+        "Guardian",
+        "PBS",
+        "Reuters",
+        "Verge"
       ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
+      "trend_accel": "+68%",
+      "heat_level": "SURGING"
     },
     {
       "title": "StrictlyVC\u2019s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
@@ -7368,8 +7410,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 7.7,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 9,
       "sources_reporting": [
         "AP",
@@ -9292,8 +9334,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -12963,24 +13005,26 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "The Light Phone is getting its own kind of app store",
-      "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
-      "source": "Verge",
-      "timestamp": "2026-12-07T11:00:00-05:00",
+      "title": "Parole denied for Gold Coast teenager's murderer",
+      "link": "https://www.abc.net.au/news/2026-12-11/parole-for-jack-beasley-murderer-suspended/107488148",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-11T00:23:32+00:00",
       "score": 12,
-      "summary": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio stream...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "summary": "The man, who cannot be named and was convicted of murdering Jack Beasley in Surfers Paradise in 2019, was found to pose an \"unacceptable risk to community safety\".",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Light",
-        "Phone"
+        "Gold",
+        "Coast"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -12991,13 +13035,74 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "Verge"
+        "ABC Australia"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+45%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "US House backs resolution seeking to end Iran war",
+      "link": "https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-11T00:16:39+00:00",
+      "score": 12,
+      "summary": "The US House of Representatives has narrowly backed a resolution aiming to stop the Iran war unless hostilities are authorised by Congress.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "House",
+        "Iran"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Delimitation bill clears 14-state hurdle, Keralam votes against",
+      "link": "https://timesofindia.indiatimes.com/india/delimitation-bill-clears-14-state-hurdle-keralam-votes-against/articleshow/136639337.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-11T05:46:20+05:30",
+      "score": 17,
+      "summary": "Odisha, Bengal, Uttarakhand & Gujarat pass resolution",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Keralam"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Thousands hit the surf to honour Bondi Beach terror attack victims",
       "link": "https://www.abc.net.au/news/2026-12-11/nsw-bondi-terror-attack-paddle-out-bondi/107488384",
@@ -13219,7 +13324,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.0,
+      "trend_score": 10.9,
       "source_count": 21,
       "sources_reporting": [
         "Al Jazeera",
@@ -13231,7 +13336,7 @@
         "PBS",
         "Times of India"
       ],
-      "trend_accel": "+88%",
+      "trend_accel": "+87%",
       "heat_level": "CRITICAL"
     },
     {
@@ -19562,25 +19667,66 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Breaking: Albanese confirms M Resources as Whyalla preferred bidder",
-      "link": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-10T00:49:45+00:00",
-      "score": 12,
-      "summary": "Prime Minister Anthony Albanese has confirmed M Resources as the preferred bidder for the Whyalla steelworks.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "title": "Deutsche Asset Management Fund Hunts Overlooked AI Trade Names",
+      "link": "https://www.livemint.com/market/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names-11796948835431.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-11T05:57:15+05:30",
+      "score": 14,
+      "summary": "A Deutsche Asset Management fund manager is scouting lesser-known corners of the AI trade for emerging opportunities in his 2027 playbook, while staying alert to the risks of high interest rates.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Albanese",
-        "Resources",
-        "Whyalla"
+        "Asset",
+        "Management",
+        "Fund",
+        "Hunts",
+        "Overlooked",
+        "Trade",
+        "Names"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Livemint"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-11T00:22:24+00:00",
+      "score": 12,
+      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "House",
+        "Lisa",
+        "Cook"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19589,77 +19735,13 @@
       "breaking": true,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "ABC Australia"
+        "CNBC"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+43%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Israel's likely coalition government is already facing threats from political rival Netanyahu",
-      "link": "https://www.cbc.ca/news/world/eisenkot-netanyahu-confidence-vote-analysis-9.7454990?cmp=rss",
-      "source": "CBC News",
-      "timestamp": "2026-12-09T19:38:45-05:00",
-      "score": 12,
-      "summary": "A proposed Israeli minority government will face a confidence vote in the country's parliament Thursday and is already dealing with threats from outgoing Prime Minister Benjamin Netanyahu. Last-minute deals have made it likely the vote will pass, but also underline the potenti...",
-      "country": "Israel",
-      "region": "Middle East",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Netanyahu"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CBC News"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Cisco president on what AI will do to big, old companies",
-      "link": "https://timesofindia.indiatimes.com/technology/tech-news/cisco-president-jeetu-patel-on-what-ai-will-do-to-big-old-companies-in-two-years-there-will-be-no-such-thing-as-a-/articleshow/136607959.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-10T06:08:32+05:30",
-      "score": 14,
-      "summary": "Jeetu Patel, Cisco's president, predicts the extinction of legacy firms within two years courtesy of rapid advancements in AI. Cisco seeks to unify its operations and software offerings through innovative AI solutions. This transformation has led to significant changes in work...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Times of India"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Business": [
     {
       "title": "GameStop\u2019s stock drops 13% after the company floats more than double its share count",
       "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
@@ -26163,58 +26245,25 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "US Fed rate hike meeting outcome announced after FOMC deliberations; decision for 25 bps - What Kevin Warsh said",
-      "link": "https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-meeting-outcome-announced-after-fomc-deliberations-decision-for-25-bps-what-kevin-warsh-said-11796837991597.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-10T00:47:34+05:30",
-      "score": 17,
-      "summary": "US Fed meeting outcome: The US Federal Reserve on Wednesday increased its benchmark interest rate by 25 basis points, in line with market expectations, while indicating that at least two additional rate hikes could follow in 2027",
+      "title": "Mistakes in DNA repair and copying may explain a widespread mutation pattern",
+      "link": "https://phys.org/news/2026-12-dna-widespread-mutation-pattern.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-10T19:20:07-05:00",
+      "score": 14,
+      "summary": "Mutations in our DNA can have many effects, including leading to hereditary diseases and the formation and acceleration of cancers. When mutations result from damage to DNA, they give rise to distinctive signatures\u2014or patterns\u2014that give researchers clues about their origins.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Fed",
-        "FOMC",
-        "What",
-        "Kevin",
-        "Warsh"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "US Fed rate hike impact: US stocks remain under pressure after widely expected 25-bps rate hike",
-      "link": "https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-impact-us-stocks-remain-under-pressure-after-widely-expected-25-bps-rate-hike-11796837060781.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-10T00:43:00+05:30",
-      "score": 17,
-      "summary": "US stocks remained lower after the Federal Reserve raised interest rates by 25 basis points to 4%-4.5%, citing persistent inflation and resilient economic data.&nbsp;",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Fed"
+        "DNA"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26225,13 +26274,11 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "Livemint"
+        "Phys.org"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+45%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "Wildfires could finally come with a forecast",
       "link": "https://phys.org/news/2026-12-wildfires.html",
@@ -32306,37 +32353,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Oil spills: Just because contaminants disappear doesn't mean their toxicity does",
-      "link": "https://phys.org/news/2026-12-oil-contaminants-doesnt-toxicity.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-08T21:00:02-05:00",
-      "score": 12,
-      "summary": "As oil production and transport continue to expand in Canada, it's increasingly important to understand the environmental consequences in the event of infrastructure failures or oil spills. Given the sheer molecular complexity of oil, studying its behavior and its toxicity in ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Just"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -37469,6 +37485,89 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "\u2018Artificial\u2019 Composer Damon Albarn & Director Luca Guadagnino On Depicting The \u201cDeepest Hallucinatory Recesses Of Man In His Cave\u201d Through Music",
+      "link": "https://deadline.com/2026/12/artificial-damon-albarn-interview-1237247495/",
+      "source": "Deadline",
+      "timestamp": "2026-12-11T00:22:51+00:00",
+      "score": 12,
+      "summary": "For Damon Albarn, the idea of artificial intelligence conjures something ancient. The musician looked to humanity\u2019s earliest attempts to make sense of the world, and the fears that came with them, when developing the music for Luca Guadagnino\u2019s Artificial. The result is a larg...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Composer",
+        "Damon",
+        "Albarn",
+        "Director",
+        "Luca",
+        "Guadagnino",
+        "Depicting",
+        "Deepest",
+        "Hallucinatory",
+        "Recesses",
+        "Man",
+        "His",
+        "Cave",
+        "Through",
+        "Music"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Dwyane Wade\u2019s Son Zaire Charged With Attempted Murder",
+      "link": "https://www.eonline.com/news/1438758/dwyane-wades-son-zaire-wade-charged-with-attempted-murder?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-11T00:22:42+00:00",
+      "score": 14,
+      "summary": "Zaire Wade is facing serious charges in connection to his June arrest. The 24-year-old son of Dwyane Wade and his ex-wife Siohvaughn Funches pleaded not guilty to one count of attempted murder\u2014as...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Wades",
+        "Son",
+        "Zaire",
+        "Charged",
+        "Attempted",
+        "Murder"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
     {
       "title": "\u2018Tenzing\u2019: Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest",
       "link": "https://deadline.com/2026/12/tenzing-script-luke-davies-read-the-screenplay-1237247006/",
@@ -45424,95 +45523,6 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "John Leguizamo Slams Elon Musk as an \u2018Unlearned Man\u2019 for Attacking \u2018The Odyssey\u2019 Casting: That He \u2018Comments on Art Is Pretty Crazy\u2019",
-      "link": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577/",
-      "source": "Variety",
-      "timestamp": "2026-12-09T22:11:11+00:00",
-      "score": 12,
-      "summary": "John Leguizamo slammed Elon Musk as \u201can unlearned man\u201d in an IndieWire digital cover story as part of the actor\u2019s continued press tour for \u201cThe Odyssey,\u201d which has already earned him best supporting actor nominations from the Golden Globes and Critics\u2019 Choice Awards this seaso...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Leguizamo",
-        "Slams",
-        "Elon",
-        "Musk",
-        "Unlearned",
-        "Man",
-        "Attacking",
-        "Odyssey",
-        "Casting",
-        "That",
-        "Comments",
-        "Art",
-        "Pretty",
-        "Crazy"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Dune: Part Three\u2019 Review: Colossal Spectacle Enthralls in Denis Villeneuve\u2019s Trilogy Closer, Even When the Story Ices Us Out",
-      "link": "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/",
-      "source": "Variety",
-      "timestamp": "2026-12-09T22:00:00+00:00",
-      "score": 12,
-      "summary": "\u201cDune: Part Two\u201d ended not on a cliffhanger, exactly, but on a note of baleful pause: Paul Atreides, long-prophesied messiah of the Fremen people, defeats the Padishah Emperor of the Known Universe, pledges to marry Irulan, daughter of said emperor, for political gain, and tri...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Part",
-        "Three",
-        "Review",
-        "Colossal",
-        "Spectacle",
-        "Enthralls",
-        "Denis",
-        "Villeneuves",
-        "Trilogy",
-        "Closer",
-        "Even",
-        "When",
-        "Story",
-        "Ices",
-        "Out"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -50481,6 +50491,105 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 2.1 - 67 km ENE of Pedro Bay, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylkmib",
+      "source": "USGS",
+      "timestamp": "2026-12-11T00:30:44.281000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 00:28:36 UTC2026-12-11 00:28:36 UTC at epicenterLocation60.100\u00b0N 153.064\u00b0WDepth126.80 km (78.79 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Pedro",
+        "Bay",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.1 - 67 km ENE of Ugashik, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylkkdh",
+      "source": "USGS",
+      "timestamp": "2026-12-11T00:28:54.722000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 00:26:05 UTC2026-12-11 00:26:05 UTC at epicenterLocation57.759\u00b0N 156.356\u00b0WDepth9.10 km (5.65 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Ugashik",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.7 - 24 km SW of Alamo, Nevada",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928107",
+      "source": "USGS",
+      "timestamp": "2026-12-11T00:16:30.813000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-11 00:12:50 UTC2026-12-11 00:12:50 UTC at epicenterLocation37.215\u00b0N 115.366\u00b0WDepth9.39 km (5.83 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Alamo",
+        "Nevada"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.5 - 22 km SW of Alamo, Nevada",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928105",
@@ -56965,104 +57074,6 @@
         "USGS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.6 - 14 km NNE of Boulder City, Nevada",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928024",
-      "source": "USGS",
-      "timestamp": "2026-12-09T22:38:51.602000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-09 22:36:20 UTC2026-12-09 22:36:20 UTC at epicenterLocation36.097\u00b0N 114.765\u00b0WDepth3.73 km (2.32 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNE",
-        "Boulder",
-        "City",
-        "Nevada"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.6 - 67 km WNW of Tyonek, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yjklub",
-      "source": "USGS",
-      "timestamp": "2026-12-09T22:31:34.434000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-09 22:28:42 UTC2026-12-09 22:28:42 UTC at epicenterLocation61.298\u00b0N 152.298\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WNW",
-        "Tyonek",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.3 - 5 km NW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476081",
-      "source": "USGS",
-      "timestamp": "2026-12-09T22:24:28.120000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-09 22:22:51 UTC2026-12-09 22:22:51 UTC at epicenterLocation38.804\u00b0N 122.806\u00b0WDepth1.75 km (1.09 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
       "heat_level": "LOW"
     }
   ]
