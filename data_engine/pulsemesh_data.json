@@ -1,6 +1,37 @@
 {
   "Politics": [
     {
+      "title": "Decentralising the ECI, a case for electoral federalism",
+      "link": "https://www.thehindu.com/opinion/lead/decentralising-the-eci-a-case-for-electoral-federalism/article71805304.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-12T00:26:14+05:30",
+      "score": 12,
+      "summary": "A federal approach to elections could improve transparency and accountability",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ECI"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
       "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
       "source": "NYT",
@@ -6552,22 +6583,27 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Trump signs bill to update federal boxing rules",
-      "link": "https://thehill.com/policy/sports-gaming/6273473-trump-signs-boxing-law/",
-      "source": "The Hill",
-      "timestamp": "2026-12-10T23:26:38+00:00",
-      "score": 10,
-      "summary": "President Trump signed the Muhammad Ali American Boxing Revival Act into law Thursday, updating federal boxing regulations and introducing new protections for fighters. The bill establishes the Unified Boxing Organizations that would \u201coffer league-style systems with unified ru...",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "Verge",
+      "timestamp": "2026-12-11T14:00:00-05:00",
+      "score": 17,
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra ca...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "GPT",
+        "Astra"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -6575,15 +6611,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "The Hill"
+        "Verge"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
       "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
@@ -13011,21 +13045,25 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-08T11:00:00+00:00",
-      "score": 14,
-      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-11T18:56:18+00:00",
+      "score": 12,
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Military"
+      ],
       "entities": [],
       "severity_score": 0,
       "alert_level": "low",
@@ -13034,15 +13072,123 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "TechCrunch"
+        "BBC"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine\u2019s Capital",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "source": "NYT",
+      "timestamp": "2026-12-11T18:52:52+00:00",
+      "score": 14,
+      "summary": "The unusual sabotage attack raised questions of new tactics on Russia\u2019s part to strike at Ukraine.",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Bomb",
+        "Attack",
+        "First",
+        "Kyiv",
+        "Unnerves",
+        "Ukraines",
+        "Capital"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
+      "link": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+      "source": "France24",
+      "timestamp": "2026-12-11T18:48:29+00:00",
+      "score": 17,
+      "summary": "France have learned their group-stage opponents for the 2027 FIFA Women\u2019s World Cup in Brazil, following Friday\u2019s draw. Coach Laurent Bonadei\u2019s side will face Iceland, Jamaica and Cameroon in the tournament\u2019s opening round.",
+      "country": "France",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Womens",
+        "World",
+        "Cup",
+        "Frace",
+        "Iceland",
+        "Jamaica",
+        "Cameroon"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "France24"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-11T18:47:24+00:00",
+      "score": 17,
+      "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military",
+        "Geopolitics"
+      ],
+      "entities": [
+        "Ukraine"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "BBC"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
       "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
@@ -14604,7 +14750,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.1,
+      "trend_score": 11.0,
       "source_count": 20,
       "sources_reporting": [
         "BBC",
@@ -19612,132 +19758,43 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Company drops appeal to work near Cape York Aboriginal cultural heritage sites",
-      "link": "https://www.abc.net.au/news/2026-12-11/cape-york-company-abandons-bid-work-near-aboriginal-sites/107421244",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-10T19:34:29+00:00",
-      "score": 12,
-      "summary": "A mining company with links to a former LNP figure abandons its appeal to conduct mining operations near Aboriginal cultural heritage sites on Cape York, the ABC has confirmed.",
-      "country": "Australia",
-      "region": "Oceania",
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-11T18:52:51+00:00",
+      "score": 14,
+      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "country": "Iran",
+      "region": "Middle East",
       "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Cape",
-        "York",
-        "Aboriginal"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Thousands of elderly stranded in hospital as doctors struggle to stay afloat",
-      "link": "https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-10T19:25:16+00:00",
-      "score": 10,
-      "summary": "The number of older Australians left languishing in public hospitals around the country has increased to almost 4,000, and doctors warn they are struggling to stay afloat.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "High Country radio station broadcasts Neo-Nazi messages",
-      "link": "https://www.abc.net.au/news/2026-12-11/ovens-valley-radio-station-neo-nazi-messaging/107443844",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-10T19:24:39+00:00",
-      "score": 12,
-      "summary": "A pirate radio station transmitting in Victoria's High Country has been broadcasting offensive and racist content, including racist and Neo-Nazi messaging and discussion justifying killing police officers.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Country",
-        "NeoNazi"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "India-Canada ties, a new normal and opportunity",
-      "link": "https://www.thehindu.com/opinion/lead/india-canada-ties-a-new-normal-and-opportunity/article71800996.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-11T00:52:53+05:30",
-      "score": 10,
-      "summary": "Trade, technology and security cooperation can help rebuild trust between the two countries",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Iran",
+        "Tehran"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": false,
+      "breaking": true,
       "trending": false,
       "trend_score": 0.0,
       "source_count": 5,
       "sources_reporting": [
-        "The Hindu"
+        "CNBC"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Wheat sinks to contract lows on fund selling, corn and soy also down",
       "link": "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html",
@@ -26342,25 +26399,25 @@
       ],
       "trend_accel": "+58%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "timestamp": "2026-12-10T11:06:00+00:00",
-      "score": 17,
-      "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+      "title": "Survey finds high levels of ammonia, phosphates and nitrates across streams in Cambridge",
+      "link": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-11T14:00:10-05:00",
+      "score": 12,
+      "summary": "Alarming levels of ammonia, phosphates and nitrates have been detected in Cambridge's precious chalk streams this fall. Analysis by Anglia Ruskin University (ARU) found ammonia levels at one Cambridge location reached more than 40 times the recommended threshold for chalk stre...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Financial Publication",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Anthropic",
-        "Nvidiabacked",
-        "Nscale"
+        "Cambridge"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26369,15 +26426,73 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Conducting DNA 'crash tests' reveals new transcriptional mechanisms",
+      "link": "https://phys.org/news/2026-12-dna-reveals-transcriptional-mechanisms.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-11T14:00:06-05:00",
+      "score": 12,
+      "summary": "A strand of DNA is like an incredibly busy and somewhat chaotic highway crowded with molecular machines that constantly collide with the genomic equivalent of roadblocks and traffic signs, as well as with each other.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "DNA"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "MarketWatch"
+        "Phys.org"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
+    {
+      "title": "Wild worms reveal how collective behavior evolves",
+      "link": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-11T14:00:03-05:00",
+      "score": 10,
+      "summary": "Many animals gather into groups: European starlings form huge flocks in the sky, while army ants march by the thousands across the forest floor. But within each species, not all animals group the same way. The question then becomes: How did these differences come about? In oth...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Jordan Peterson linked casual sex to dark personality traits\u2014psychologists assess the claim",
       "link": "https://phys.org/news/2026-12-jordan-peterson-linked-casual-sex.html",
@@ -32386,98 +32501,6 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Photosynthetic protein factories share striking family likeness",
-      "link": "https://phys.org/news/2026-12-photosynthetic-protein-factories-family.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-09T15:40:07-05:00",
-      "score": 10,
-      "summary": "Researchers have made new discoveries about the molecular machinery powering photosynthesis, highlighting a surprisingly deep similarity between plants and bacteria.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Pollinators increase the yield of nearly 90% of crops, study finds",
-      "link": "https://phys.org/news/2026-12-pollinators-yield-crops.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-09T15:30:06-05:00",
-      "score": 13,
-      "summary": "Agriculture's reliance on animal pollinators may be significantly greater than previously estimated, according to a new study led by a team including Penn State researchers.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Researchers take wild yeast beer from small batches to brewery tanks",
-      "link": "https://phys.org/news/2026-12-wild-yeast-beer-small-batches.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-09T15:20:11-05:00",
-      "score": 10,
-      "summary": "Wild yeasts provide beers with a wide variety of fruity and floral flavors. But fermentation is hit or miss without the addition of standard brewing yeast, which can overwhelm delicate notes from the wild strains. Now, a team reporting in the Journal of Proteome Research has i...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 14,
-      "sources_reporting": [
-        "Guardian",
-        "NHK",
-        "Phys.org",
-        "Reuters"
-      ],
-      "trend_accel": "+64%",
-      "heat_level": "HOT"
     }
   ],
   "Sports": [
@@ -37513,6 +37536,163 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "AnnaSophia Robb & Jonah Hauer-King To Topline Netflix Rom-Com \u2018Accidentally In Love\u2019",
+      "link": "https://deadline.com/2026/12/annasophia-robb-jonah-hauer-king-accidentally-in-love-1237247518/",
+      "source": "Deadline",
+      "timestamp": "2026-12-11T19:00:00+00:00",
+      "score": 12,
+      "summary": "EXCLUSIVE: AnnaSophia Robb (I Play Rocky) and Jonah Hauer-King (A House of Dynamite) are set to lead Accidentally in Love, a new romantic comedy produced for Netflix by Matt Kaplan of Ace Entertainment/Unwell Productions. Henry Rowley (Robin Hood) will also star. In the film, ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Robb",
+        "Jonah",
+        "HauerKing",
+        "Topline",
+        "Netflix",
+        "RomCom",
+        "Accidentally",
+        "Love"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "\u2018Tender Loving Care\u2019 Review: A Great Mike Leigh Joint",
+      "link": "https://www.nytimes.com/2026/12/10/movies/tender-loving-care-review.html",
+      "source": "NYT",
+      "timestamp": "2026-12-11T18:58:05+00:00",
+      "score": 12,
+      "summary": "This might be the filmmaker\u2019s last movie. It\u2019s one of the best of the year.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Loving",
+        "Care",
+        "Review",
+        "Great",
+        "Mike",
+        "Leigh",
+        "Joint"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Travis Kelce Reacts to Taylor Swift\u2019s Star-Studded Crew at Chiefs Game",
+      "link": "https://www.eonline.com/news/1438772/travis-kelce-reacts-to-taylor-swift-max-strus-viral-chiefs-suite-photo?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-11T18:53:42+00:00",
+      "score": 12,
+      "summary": "Travis Kelce knows how it feels to be on Taylor Swift\u2019s A-Team. That\u2019s why the Kansas City Chiefs tight end had the best reaction to his wife hanging with an epic group of fellow celebrities in a...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Kelce",
+        "Reacts",
+        "Taylor",
+        "Swifts",
+        "StarStudded",
+        "Crew",
+        "Chiefs",
+        "Game"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Mark Ruffalo, Marisa Tomei, Mo Amer and Michael Ealy to Perform \u2018The People Speak\u2019 at Center at West Park Benefit (EXCLUSIVE)",
+      "link": "https://variety.com/2026/legit/columns/mark-ruffalo-marisa-tomei-the-people-speak-center-at-west-park-benefit-1236972633/",
+      "source": "Variety",
+      "timestamp": "2026-12-11T18:52:42+00:00",
+      "score": 12,
+      "summary": "Mark Ruffalo has signed on to lead a cast featuring Marisa Tomei, Mo Amer and Michael Ealy in \u201cThe People Speak,\u201d a one-night-only performance on Jan. 15 that benefits New York City\u2019s The Center at West Park. Inspired by historian Howard Zinn\u2019s bestselling book \u201cA People\u2019s His...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ruffalo",
+        "Marisa",
+        "Tomei",
+        "Amer",
+        "Michael",
+        "Ealy",
+        "Perform",
+        "People",
+        "Speak",
+        "Center",
+        "West",
+        "Park",
+        "Benefit",
+        "EXCLUSIVE"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "\u2018Percy Jackson & The Olympians\u2019 Season 3 Ending Explained: All Signs Point To A Certain Mythological Maze",
       "link": "https://deadline.com/2026/12/percy-jackson-the-olympians-season-3-ending-explained-recap-1237247111/",
@@ -45271,33 +45451,32 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Lifestyle": [
     {
-      "title": "\u2018Wild Horse Nine\u2019 Cinematographer Ben Davis Breaks Down the Film\u2019s Intimate and Emotional Ending",
-      "link": "https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/",
-      "source": "Variety",
-      "timestamp": "2026-12-10T18:45:40+00:00",
+      "title": "Kate Middleton and Princess Charlotte Coordinate in Festive Coats With a Nod to Princess Diana",
+      "link": "https://www.vogue.com/article/kate-middleton-princess-charlotte-christmas-coats-12-11-2026",
+      "source": "Vogue",
+      "timestamp": "2026-12-11T18:53:53+00:00",
       "score": 12,
-      "summary": "SPOILER ALERT: This story discusses major plot points, including the ending for \u201cWild Horse Nine,\u201d currently playing in theaters. Martin McDonagh\u2019s \u201cWild Horse Nine\u201d is a film about isolation and regret. Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) a...",
+      "summary": "At her annual Westminster Abbey carol service, the Princess of Wales wore a bespoke Emilia Wickstead tartan coat dress that recalled a late-\u201980s Princess Diana favorite.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Entertainment",
+      "source_type": "Lifestyle",
       "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Horse",
-        "Nine",
-        "Cinematographer",
-        "Ben",
-        "Davis",
-        "Breaks",
-        "Down",
-        "Films",
-        "Intimate",
-        "Emotional",
-        "Ending"
+        "Middleton",
+        "Princess",
+        "Charlotte",
+        "Coordinate",
+        "Festive",
+        "Coats",
+        "Nod",
+        "Diana"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -45308,136 +45487,11 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Variety"
+        "Vogue"
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
     },
-    {
-      "title": "James Gray Made a Classical Film in \u2018Paper Tiger.\u2019 In 2026, That Feels Radical",
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/",
-      "source": "THR",
-      "timestamp": "2026-12-10T18:30:00+00:00",
-      "score": 15,
-      "summary": "The unfiltered filmmaker goes deep on his Oscar underdog, \"frustrating\" conversations around box office and AI, and running his first full-fledged campaign.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Gray",
-        "Made",
-        "Classical",
-        "Film",
-        "Paper",
-        "Tiger",
-        "That",
-        "Feels",
-        "Radical"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "James Cameron Inks Film, TV Deal with Skydance, Where He Will Direct Two Tentpole Movies",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
-      "source": "THR",
-      "timestamp": "2026-12-10T18:24:26+00:00",
-      "score": 14,
-      "summary": "His next original properties will bow at Skydance.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Cameron",
-        "Inks",
-        "Film",
-        "Deal",
-        "Skydance",
-        "Where",
-        "Will",
-        "Direct",
-        "Two",
-        "Tentpole",
-        "Movies"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Lena Dunham Exits Broadway\u2019s \u201910 Things I Hate About You\u2019 Musical As Book Writer Citing Schedule Conflicts",
-      "link": "https://deadline.com/2026/12/lena-dunham-broadways-10-things-i-hate-about-you-1237246865/",
-      "source": "Deadline",
-      "timestamp": "2026-12-10T18:21:37+00:00",
-      "score": 15,
-      "summary": "Lena Dunham will no longer be writing the book for the upcoming Broadway musical adaptation of 10 Things I Hate About You, producers announced today, citing scheduling conflicts. Dunham, described in the announcement as \u201cone of the driving forces\u201d behind the creation of the pr...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Dunham",
-        "Exits",
-        "Broadways",
-        "Things",
-        "Hate",
-        "About",
-        "You",
-        "Musical",
-        "Book",
-        "Writer",
-        "Citing",
-        "Schedule",
-        "Conflicts"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Lifestyle": [
     {
       "title": "The Fast and the Hydrated: In Milan, S.Pellegrino and Ferrari Refill a Classic",
       "link": "https://www.gq.com/story/spellegrino-ferrari-bottle-launch-december-2026",
