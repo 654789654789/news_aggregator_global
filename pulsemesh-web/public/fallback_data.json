@@ -1,6 +1,37 @@
 {
   "Politics": [
     {
+      "title": "Students showcase talent, entrepreneurial skills in FETE 2K26",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/students-showcase-talent-entrepreneurial-skills-in-fete-2k26/article71808615.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-12T23:17:33+05:30",
+      "score": 15,
+      "summary": "Strategic intelligence signal ingested from The Hindu.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "FETE"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Madras HC rejects two elections petitions related to Tiruvallur and Villupuram constituencies",
       "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-hc-rejects-two-elections-petitions-related-to-tiruvallur-and-villupuram-constituencies/article71808283.ece",
       "source": "The Hindu",
@@ -6544,24 +6575,25 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Kelsey Grammer tells struggling Americans to get second job; out of touch!",
-      "link": "https://thehill.com/opinion/lindseys-lens/6275371-trump-administration-affordability-record/",
-      "source": "The Hill",
-      "timestamp": "2026-12-11T18:19:42+00:00",
-      "score": 12,
-      "summary": "Kelsey Grammer is a vocal supporter of President Trump. So, tell me, Kelsey, what is the Trump administration proposing to make life more affordable for the people you're telling to get a second job?",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-12T18:00:00+00:00",
+      "score": 14,
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Grammer",
-        "Americans"
+        "Anthropic"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6570,15 +6602,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 2,
       "sources_reporting": [
-        "The Hill"
+        "TechCrunch"
       ],
-      "trend_accel": "+43%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
@@ -12999,28 +13029,24 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-      "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "source": "Verge",
-      "timestamp": "2026-12-08T12:36:25-05:00",
-      "score": 14,
-      "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
+      "title": "Iran supreme leader declines leading religious rank",
+      "link": "https://www.thehindu.com/news/international/iran-supreme-leader-declines-leading-religious-rank/article71808813.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-12T23:18:45+05:30",
+      "score": 10,
+      "summary": "In Shia Islam a Marja is a senior religious scholar who serves as a source of authority and guidance for ordinary believers",
+      "country": "Iran",
+      "region": "Middle East",
+      "source_type": "Newspaper",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Cenat",
-        "Amazon",
-        "Twitch",
-        "Prime",
-        "Video"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -13028,15 +13054,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 4,
       "sources_reporting": [
-        "Verge"
+        "The Hindu"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Serbia: Massive blasts at explosives factory, hundreds wounded",
       "link": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded",
@@ -19607,37 +19631,6 @@
         "PBS"
       ],
       "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Fight against Haitian gangs causes hundreds to flee their homes",
-      "link": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
-      "source": "France24",
-      "timestamp": "2026-12-11T15:36:19+00:00",
-      "score": 14,
-      "summary": "Hundreds of residents of a municipality near Haiti's capital Port-au-Prince have fled in recent days as security forces go on the offensive against gangs that have long controlled the area, according to UN agencies and residents. Locals said gangs have terrorized Carrefour, cu...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Haitian"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "France24"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ],
@@ -37773,25 +37766,32 @@
       ],
       "trend_accel": "+43%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Entertainment": [
     {
-      "title": "Cameron earns Dundee United victory at Aberdeen",
-      "link": "https://www.skysports.com/football/aberdeen-vs-dundee-united/report/558429",
-      "source": "Sky Sports",
-      "timestamp": "2026-12-05T17:50:00+00:00",
-      "score": 12,
-      "summary": "Lyall Cameron scored a superb stoppage-time winner as Dundee United came from behind to beat Aberdeen 2-1 at Pittodrie.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Sports Publication",
+      "title": "UFC 335 Livestream: Here\u2019s How to Watch Oliveira vs. Lopes Online for Free",
+      "link": "https://variety.com/2026/shopping/news/how-to-watch-ufc-335-oliveira-vs-lopes-live-online-free-1236969897/",
+      "source": "Variety",
+      "timestamp": "2026-12-12T18:00:00+00:00",
+      "score": 15,
+      "summary": "After Ciryl Gane defeated Josh Hokit in an TKO in an unanimous decision to retain the heavyweight title during UFC 334 in late November, the Ultimate Fighting Championship travels from New York City to Las Vegas for UFC 335 on Saturday, Dec. 12. For the main event, Charles Oli...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
       "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Dundee",
-        "United",
-        "Aberdeen"
+        "Livestream",
+        "Heres",
+        "How",
+        "Watch",
+        "Oliveira",
+        "Lopes",
+        "Online",
+        "Free"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -37800,15 +37800,55 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 4,
       "sources_reporting": [
-        "Sky Sports"
+        "Variety"
       ],
-      "trend_accel": "+45%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
-    }
-  ],
-  "Entertainment": [
+    },
+    {
+      "title": "Cannes Winner \u2018The Dreamed Adventure\u2019 Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
+      "link": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/",
+      "source": "Variety",
+      "timestamp": "2026-12-12T17:51:29+00:00",
+      "score": 14,
+      "summary": "Valeska Grisebach\u2019s \u201cThe Dreamed Adventure,\u201d winner of the Jury Prize at Cannes in May, took best picture and best scriptwriter at the 8th Hainan Island International Film Festival\u2019s Golden Coconut Awards, handed out at an open-air seaside ceremony on Dec. 12. Danish actress T...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Winner",
+        "Dreamed",
+        "Adventure",
+        "Tops",
+        "Hainan",
+        "Island",
+        "Festival",
+        "Trine",
+        "Dyrholm",
+        "Takes",
+        "Acting",
+        "Prize"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Al Leong Dies: \u2018Lethal Weapon\u2019 And \u2018Die Hard\u2019 Villain, Bill & Ted\u2019s Twinkie-Loving Pal Was 74",
       "link": "https://deadline.com/2026/12/al-leong-dead-1237248926/",
@@ -45676,82 +45716,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Fallout\u2019 Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027",
-      "link": "https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/",
-      "source": "Variety",
-      "timestamp": "2026-12-11T01:51:05+00:00",
-      "score": 15,
-      "summary": "Amazon Prime Video has revealed a first-look teaser for \u201cFallout\u201d Season 3. The teaser, which can be seen below, debuted during The Game Awards in Los Angeles on Thursday. It was also revealed that the third season of the series is due to hit Prime Video in summer 2027. Based ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Season",
-        "Teaser",
-        "Debuts",
-        "Game",
-        "Awards",
-        "Series",
-        "Return",
-        "Summer"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018The Office\u2019 Cast Reunites on Stage for First Time in 13 Years at NBC100",
-      "link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
-      "source": "Variety",
-      "timestamp": "2026-12-11T01:43:13+00:00",
-      "score": 15,
-      "summary": "For one night only, \u201cDunder Mifflin\u201d is back in business. The cast of \u201cThe Office\u201d reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the three-hour, live TV special celebrating NBC\u2019s 100-year anniversary. Jenna Fischer, Angela Kinsey a...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Office",
-        "Cast",
-        "Reunites",
-        "Stage",
-        "First",
-        "Time",
-        "Years",
-        "NBC"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -50955,6 +50919,38 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 0.8 - 5 km NNW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477381",
+      "source": "USGS",
+      "timestamp": "2026-12-12T17:51:45.938000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-12 17:50:09 UTC2026-12-12 17:50:09 UTC at epicenterLocation38.819\u00b0N 122.790\u00b0WDepth0.93 km (0.58 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "NNW",
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+58%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.4 - 8 km NNW of Minto, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoovly",
@@ -57449,39 +57445,6 @@
         "GDACS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.7 - 8 km NNW of Minto, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymhisw",
-      "source": "USGS",
-      "timestamp": "2026-12-11T11:57:35.099000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-11 11:54:09 UTC2026-12-11 11:54:09 UTC at epicenterLocation65.220\u00b0N 149.399\u00b0WDepth10.60 km (6.59 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Minto",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
       "heat_level": "LOW"
     }
   ]
