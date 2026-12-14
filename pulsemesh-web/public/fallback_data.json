@@ -13076,6 +13076,109 @@
   ],
   "World": [
     {
+      "title": "Breaking: At least 37 people killed by magnitude-5.8 earthquake in China",
+      "link": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-14T03:05:40+00:00",
+      "score": 15,
+      "summary": "A rescue team of more than 900 people has been mobilised to help unblock roads and pull trapped residents from rubble in China's northwest.",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics",
+        "Seismic"
+      ],
+      "entities": [
+        "China"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "At least 39 people dead in earthquake in China: state media",
+      "link": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-14T08:35:24+05:30",
+      "score": 15,
+      "summary": "The tremor caused buildings to collapse and left people trapped, says state news agency Xinhua",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics",
+        "Seismic"
+      ],
+      "entities": [
+        "China"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 10,
+      "sources_reporting": [
+        "BBC",
+        "The Hindu"
+      ],
+      "trend_accel": "+61%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 39",
+      "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+      "source": "Al Jazeera",
+      "timestamp": "2026-12-14T03:02:15+00:00",
+      "score": 15,
+      "summary": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Newswire",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics",
+        "Seismic"
+      ],
+      "entities": [
+        "China"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Al Jazeera"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Woman with alleged links to Islamic State group released on $1m bail",
       "link": "https://www.abc.net.au/news/2026-12-14/nsw-janai-samarra-safar-islamic-state-bail-granted/107496680",
       "source": "ABC Australia",
@@ -13193,14 +13296,20 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 11.5,
+      "source_count": 14,
       "sources_reporting": [
-        "BBC"
+        "Al Jazeera",
+        "BBC",
+        "CBC News",
+        "Guardian",
+        "PBS",
+        "Reuters",
+        "The Hindu"
       ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
+      "trend_accel": "+86%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Police seize nearly $50,000 from alleged illegal gambling ring in Toorak",
@@ -13321,14 +13430,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
+      "trending": true,
+      "trend_score": 11.5,
+      "source_count": 12,
       "sources_reporting": [
-        "BBC"
+        "BBC",
+        "CBC News",
+        "Guardian",
+        "NHK",
+        "NPR",
+        "The Hindu"
       ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
+      "trend_accel": "+90%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Forty Indian coal miners feared trapped after mine explosion",
@@ -14710,8 +14824,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.9,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 16,
       "sources_reporting": [
         "BBC",
@@ -15718,8 +15832,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.7,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 13,
       "sources_reporting": [
         "AP",
@@ -19462,26 +19576,25 @@
       ],
       "trend_accel": "+43%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Serbia\u2019s arms industry for years sold to Ukraine\u2019s military, an audit shows.",
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
-      "source": "NYT",
-      "timestamp": "2026-12-12T17:06:36+00:00",
-      "score": 14,
-      "summary": "Strategic intelligence signal ingested from NYT.",
-      "country": "Ukraine",
-      "region": "Europe",
-      "source_type": "Newspaper",
-      "trust_score": 9,
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-14T03:13:05+00:00",
+      "score": 15,
+      "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+      "country": "Vietnam",
+      "region": "Southeast Asia",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Military",
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Ukraines"
+        "USVietnam"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19492,26 +19605,29 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "NYT"
+        "CNBC"
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
     },
     {
-      "title": "Iran shuts down schools, offices as energy shortage bites",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-12-12T17:02:40+00:00",
-      "score": 10,
-      "summary": "Authorities in Iran closed schools and government offices for the second time in a week.",
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-14T03:10:30+00:00",
+      "score": 14,
+      "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
       "country": "Iran",
       "region": "Middle East",
-      "source_type": "Newswire",
+      "source_type": "Broadcaster",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Trump",
+        "Iran"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -19519,31 +19635,32 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 5,
       "sources_reporting": [
-        "Al Jazeera"
+        "CNBC"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+50%",
       "heat_level": "LOW"
     },
     {
-      "title": "Pakistan: 8 soldiers killed as militants ambush military convoy in Balochistan",
-      "link": "https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-12T22:31:19+05:30",
+      "title": "Patanjali Foods share buyback: Board to consider buyback proposal on December 16 \u2014 What should investors know",
+      "link": "https://www.livemint.com/market/stock-market-news/patanjali-foods-share-buyback-board-to-consider-buyback-proposal-on-december-16-what-should-investors-know-11797215941899.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-14T08:31:39+05:30",
       "score": 15,
-      "summary": "Strategic intelligence signal ingested from Times of India.",
-      "country": "Pakistan",
+      "summary": "Patanjali Foods share buyback: Patanjali Foods said in an exchange filing on Sunday evening that its board will meet on Wednesday, December 16, to consider a proposal for a share buyback.",
+      "country": "India",
       "region": "South Asia",
       "source_type": "Newspaper",
-      "trust_score": 7,
+      "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Balochistan"
+        "Foods",
+        "Board",
+        "December",
+        "What"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19552,15 +19669,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 4,
       "sources_reporting": [
-        "Times of India"
+        "Livemint"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Buyback after demerger: Company announces first-ever share repurchase of  \u20b9181 crore at  \u20b9220 apiece",
       "link": "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-company-announces-first-ever-share-repurchase-of-rs-181-crore-at-rs-220-apiece-11797216088548.html",
@@ -26114,108 +26229,6 @@
         "CNBC"
       ],
       "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-11-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796949395038.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-11T06:39:53+05:30",
-      "score": 17,
-      "summary": "Indian markets are expected to open lower as weak global cues weigh on sentiment. Asian and US stocks fell amid worries about AI financing costs, persistent inflation and further US rate hikes. The Nifty\u2019s key support is 25,600\u201325,500, with resistance at 25,900\u201326,000.",
-      "country": "Taiwan",
-      "region": "East Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "DecSensex",
-        "Nifty",
-        "NASDAQ",
-        "GIFT",
-        "Kospi",
-        "Nikkei",
-        "Taiwan"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Raja Venkatraman recommends three stocks for 11 December",
-      "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-11-december-11796950466263.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-11T06:36:04+05:30",
-      "score": 17,
-      "summary": "Market expert Raja Venkatraman shares his top stock picks for 11 December. Here\u2019s his technical outlook and trade strategy.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Venkatraman",
-        "December"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-      "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-11T00:56:16+00:00",
-      "score": 17,
-      "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "CEO"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+50%",
       "heat_level": "LOW"
     }
   ],
@@ -37815,6 +37828,46 @@
   ],
   "Entertainment": [
     {
+      "title": "Denis Villeneuve Reveals The \u201cMost Important Decision\u201d He\u2019ll Make For His Bond Movie",
+      "link": "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
+      "source": "Deadline",
+      "timestamp": "2026-12-14T03:06:30+00:00",
+      "score": 12,
+      "summary": "Director Denis Villeneuve is not unfamiliar with guiding a massive film franchise. After all, he oversaw the reinvigoration of one such series with Blade Runner 2049 and his Dune trilogy has succeeded wildly \u2014 to the tune of $1B and counting. But his next challenge is from, to...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Villeneuve",
+        "Reveals",
+        "Most",
+        "Important",
+        "Decision",
+        "Hell",
+        "Make",
+        "His",
+        "Bond",
+        "Movie"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Joe Carnahan Used AI to Help Him Write \u2018Bad Boys 5\u2019 in Less Than a Month",
       "link": "https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/",
       "source": "THR",
@@ -39311,7 +39364,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.7,
+      "trend_score": 11.6,
       "source_count": 20,
       "sources_reporting": [
         "AP",
@@ -45849,46 +45902,6 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "J.K. Rowling Will Not Attend \u2018Harry Potter\u2019 Series World Premiere in London",
-      "link": "https://variety.com/2026/tv/global/jk-rowling-harry-potter-premiere-london-1236972496/",
-      "source": "Variety",
-      "timestamp": "2026-12-11T16:50:20+00:00",
-      "score": 12,
-      "summary": "J.K. Rowling will not be in attendance at the world premiere of HBO\u2019s \u201cHarry Potter\u201d series in London next week. The controversial author quote-tweeted a post on X Friday from her agent Neil Blair about preparations for the London premiere on Dec. 16, saying: \u201cSending all invo...",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Rowling",
-        "Will",
-        "Not",
-        "Attend",
-        "Harry",
-        "Potter",
-        "Series",
-        "World",
-        "Premiere",
-        "London"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -51092,6 +51105,103 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 2.3 - 9 km W of Alberto Oviedo Mota, B.C., MX",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589840",
+      "source": "USGS",
+      "timestamp": "2026-12-14T03:14:24.120000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-14 03:03:47 UTC2026-12-14 03:03:47 UTC at epicenterLocation32.230\u00b0N 115.266\u00b0WDepth13.48 km (8.38 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Alberto",
+        "Oviedo",
+        "Mota"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.9 - 86 km ESE of Chiniak, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
+      "source": "USGS",
+      "timestamp": "2026-12-14T03:03:44.669000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-14 03:00:27 UTC2026-12-14 03:00:27 UTC at epicenterLocation57.209\u00b0N 151.060\u00b0WDepth13.00 km (8.08 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ESE",
+        "Chiniak",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 0.9 - 8 km NW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478001",
+      "source": "USGS",
+      "timestamp": "2026-12-14T03:02:53.406000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-14 03:01:16 UTC2026-12-14 03:01:16 UTC at epicenterLocation38.829\u00b0N 122.819\u00b0WDepth1.86 km (1.16 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.3 - 6 km SE of Leilani Estates, Hawaii",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084412",
@@ -57545,105 +57655,6 @@
         "USGS"
       ],
       "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.9 - 26 km N of Four Mile Road, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoxwjn",
-      "source": "USGS",
-      "timestamp": "2026-12-12T22:12:44.172000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-12 22:08:58 UTC2026-12-12 22:08:58 UTC at epicenterLocation64.836\u00b0N 149.164\u00b0WDepth1.00 km (0.62 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Four",
-        "Mile",
-        "Road",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 5.3 - south of the Fiji Islands",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
-      "source": "USGS",
-      "timestamp": "2026-12-12T22:03:24.040000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-12 21:52:03 UTC2026-12-12 21:52:03 UTC at epicenterLocation25.313\u00b0S 179.795\u00b0EDepth513.85 km (319.29 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Fiji",
-        "Islands"
-      ],
-      "severity_score": 7,
-      "alert_level": "high",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.9 - 14 km NNW of Lee Vining, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477451",
-      "source": "USGS",
-      "timestamp": "2026-12-12T21:59:09.698000+00:00",
-      "score": 15,
-      "summary": "DYFI? - IIITime2026-12-12 21:49:02 UTC2026-12-12 21:49:02 UTC at epicenterLocation38.063\u00b0N 119.204\u00b0WDepth10.82 km (6.72 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Lee",
-        "Vining"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
       "heat_level": "LOW"
     }
   ]
