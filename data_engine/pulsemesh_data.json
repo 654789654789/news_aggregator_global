@@ -1,6 +1,47 @@
 {
   "Politics": [
     {
+      "title": "Jose E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died",
+      "link": "https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html",
+      "source": "NYT",
+      "timestamp": "2026-12-14T21:20:49+00:00",
+      "score": 12,
+      "summary": "The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Bio-Security"
+      ],
+      "entities": [
+        "Serrano",
+        "Lawmaker",
+        "Who",
+        "Represented",
+        "South",
+        "Bronx",
+        "Decades",
+        "Has",
+        "Died"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
       "link": "https://www.pbs.org/newshour/world/colombia-seeks-to-extradite-suspects-to-u-s-over-alleged-plot-to-kill-president",
       "source": "PBS",
@@ -6549,30 +6590,28 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-      "link": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-      "source": "NYT",
-      "timestamp": "2026-12-13T21:51:33+00:00",
+      "title": "Apple\u2019s messy compliance with Russia sanctions hits developers who left country",
+      "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "source": "Ars",
+      "timestamp": "2026-12-14T21:18:21+00:00",
       "score": 12,
-      "summary": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "country": "Russia",
+      "region": "Europe",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Geopolitics",
+        "Bio-Security"
+      ],
       "entities": [
-        "Set",
-        "Leave",
-        "Leadership",
-        "Suggests",
-        "Could",
-        "Also",
-        "Depart",
-        "Congress"
+        "Russia"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6581,15 +6620,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "NYT"
+        "Ars"
       ],
-      "trend_accel": "+52%",
+      "trend_accel": "+43%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
       "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
@@ -13083,22 +13120,28 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "source": "Ars",
-      "timestamp": "2026-12-09T17:57:19+00:00",
-      "score": 13,
-      "summary": "Microfilm offers analog backup against risk of cyber attacks, digital data loss.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
+      "link": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
+      "source": "France24",
+      "timestamp": "2026-12-14T21:19:27+00:00",
+      "score": 12,
+      "summary": "In tonight's edition, the head of Rwanda's mines board is hit by EU sanctions \u200bover the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. And the Kivu Fashio...",
+      "country": "France",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Rwandan",
+        "CEO",
+        "DRC"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -13108,13 +13151,43 @@
       "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "Ars"
+        "France24"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Federal judge throws out charges against James Comey related to alleged leak of classified information",
+      "link": "https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339?cmp=rss",
+      "source": "CBC News",
+      "timestamp": "2026-12-14T16:18:27-05:00",
+      "score": 14,
+      "summary": "A federal judge has rejected the U.S. Justice Department's attempt to prosecute former FBI director James Comey over an alleged leak of classified information in 2016, potentially dooming the latest case against a longtime antagonist of President Donald Trump.",
+      "country": "Canada",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "James",
+        "Comey"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "CBC News"
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "NSW prospects take over AFLW draft as Swans and Giants cash in",
       "link": "https://www.abc.net.au/news/2026-12-15/nsw-prospects-take-over-the-aflw-draft/107500044",
@@ -15817,13 +15890,12 @@
       "breaking": false,
       "trending": true,
       "trend_score": 11.5,
-      "source_count": 19,
+      "source_count": 18,
       "sources_reporting": [
         "ABC Australia",
         "AP",
         "BBC",
         "BBC",
-        "CBC News",
         "France24",
         "Guardian",
         "NYT",
@@ -19702,69 +19774,6 @@
         "Al Jazeera"
       ],
       "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Tszyu cleared of brain damage as boxing world split on his future",
-      "link": "https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-13T21:53:26+00:00",
-      "score": 12,
-      "summary": "Tim Tszyu has been cleared of serious brain damage as the boxing world remains divided over whether Australia's fallen superstar should fight on.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Eisenkot says new Israeli government will launch inquiry into Oct. 7 security failures",
-      "link": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055?cmp=rss",
-      "source": "CBC News",
-      "timestamp": "2026-12-13T16:26:02-05:00",
-      "score": 17,
-      "summary": "Israeli Prime Minister Gadi Eisenkot says his new government will launch a long-sought inquiry this week into the security failures that preceded the Hamas-led attack on Oct. 7, 2023, the deadliest day in Israel's history.",
-      "country": "Canada",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Israeli",
-        "Oct"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "CBC News"
-      ],
-      "trend_accel": "+46%",
       "heat_level": "LOW"
     }
   ],
@@ -26388,6 +26397,99 @@
   ],
   "Science": [
     {
+      "title": "Chemical diversity may matter more than biodiversity for healthy ecosystems\u2014new study",
+      "link": "https://phys.org/news/2026-12-chemical-diversity-biodiversity-healthy-ecosystems.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-14T16:20:08-05:00",
+      "score": 10,
+      "summary": "Overwhelming scientific evidence shows that a richer variety of life, termed biodiversity, benefits nature and society. But our new study published in Science Advances suggests that another, less visible form of diversity may be as important and could even determine how much b...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
+      "link": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-14T16:20:02-05:00",
+      "score": 10,
+      "summary": "Modern photonic chips manipulate light in much the same way that electronic circuits manipulate electricity. But once manufactured, many of their properties are fixed, and tuning them often requires a constant electrical or heat input. As integrated photonic circuit technology...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Trump Administration Halts Disaster Aid to Minnesota",
+      "link": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+      "source": "NYT",
+      "timestamp": "2026-12-14T21:17:59+00:00",
+      "score": 14,
+      "summary": "The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal programs.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Administration",
+        "Halts",
+        "Disaster",
+        "Aid",
+        "Minnesota"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Rapidly growing African cities face mounting challenge from unmanaged waste",
       "link": "https://phys.org/news/2026-12-rapidly-african-cities-mounting-unmanaged.html",
       "source": "Phys.org",
@@ -32413,100 +32515,6 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "New robot tech finds platypus DNA in waterways",
-      "link": "https://phys.org/news/2026-12-robot-tech-platypus-dna-waterways.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-10T16:20:01-05:00",
-      "score": 14,
-      "summary": "A rapid, portable test developed by University of the Sunshine Coast researchers has found platypus genes at almost 100 freshwater sites in one council area, in a new process that could speed up environmental decision-making across Australia.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "DNA"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Deep-space first: Hera asteroid mission learns to fly itself",
-      "link": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-10T16:00:13-05:00",
-      "score": 12,
-      "summary": "In a first for any European deep-space mission, the European Space Agency's Hera asteroid spacecraft fired its thrusters to change its course with no supervision from ground control on Earth, using its own cameras to compute and perform the maneuver.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Hera"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Geese on grass: Diet clues emerge from GPS-equipped backpacks",
-      "link": "https://phys.org/news/2026-12-geese-grass-diet-clues-emerge.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-10T16:00:11-05:00",
-      "score": 12,
-      "summary": "Atlantic brant spend their winters on the Mid-Atlantic coast. The small sea geese hang out on golf courses, baseball fields and parks, eating turfgrass to complement their marine plant diet.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Diet",
-        "GPSequipped"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -37969,6 +37977,169 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Jaime Ray Newman\u2019s Wild Ride to \u2018The Hunting Wives\u2019",
+      "link": "https://www.hollywoodreporter.com/tv/tv-features/jaime-ray-newman-the-hunting-wives-interview-1236776135/",
+      "source": "THR",
+      "timestamp": "2026-12-14T21:30:08+00:00",
+      "score": 14,
+      "summary": "After two decades in the business, the actress has finally landed herself a hit TV show: \"Stay on the ride and you'll carve out a career for yourself. Even if it takes 90 years like June Squibb.\"",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ray",
+        "Newmans",
+        "Wild",
+        "Ride",
+        "Hunting",
+        "Wives"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Idris Elba\u2019s Psychological Thriller \u2018Bola,\u2019 Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+      "source": "Variety",
+      "timestamp": "2026-12-14T21:30:00+00:00",
+      "score": 12,
+      "summary": "Idris Elba\u2019s latest directorial effort, the psychological thriller \u201cBola,\u201d is coming to theaters next February courtesy of Apple Original Films. \u201cBola\u201d will make its global launch on Feb. 26, 2027, debuting in select U.K. theaters and on Apple TV, following a limited U.S. thea...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Elbas",
+        "Psychological",
+        "Thriller",
+        "Bola",
+        "CoStarring",
+        "Wunmi",
+        "Mosaku",
+        "Charlie",
+        "Cox",
+        "Set",
+        "February",
+        "Release",
+        "Apple",
+        "Original",
+        "Films",
+        "EXCLUSIVE"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "\u2018Star Trek\u2019 Captain Alex Kurtzman Leaving CBS Studios After 15 Years",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/star-trek-alex-kurtzman-leaving-cbs-studios-1236776312/",
+      "source": "THR",
+      "timestamp": "2026-12-14T21:25:16+00:00",
+      "score": 17,
+      "summary": "Kurtzman has guided the sci-fi franchise in the streaming era.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Trek",
+        "Captain",
+        "Alex",
+        "Kurtzman",
+        "Leaving",
+        "CBS",
+        "Studios",
+        "After",
+        "Years"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 7,
+      "sources_reporting": [
+        "Deadline",
+        "THR"
+      ],
+      "trend_accel": "+64%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Gerry Cardinale and RedBird Have Been Snapping Up Millions More Skydance Shares in the Open Market",
+      "link": "https://www.hollywoodreporter.com/business/business-news/gerry-cardinale-redbird-buying-more-skydance-stock-1236776176/",
+      "source": "THR",
+      "timestamp": "2026-12-14T21:19:08+00:00",
+      "score": 14,
+      "summary": "The investor and his firm have quietly acquired nearly $30 million in Skydance shares over the past month, filings show, on top of the billions they have already poured into the David Ellison-led company.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Cardinale",
+        "RedBird",
+        "Have",
+        "Been",
+        "Snapping",
+        "Millions",
+        "More",
+        "Skydance",
+        "Shares",
+        "Open",
+        "Market"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Alex Okuliar Named Skydance\u2019s Head of Litigation",
       "link": "https://www.hollywoodreporter.com/business/business-news/alex-okuliar-named-skydances-head-litigation-1236776278/",
@@ -45833,182 +46004,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Tracy Marander, Kurt Cobain Girlfriend Who Took \u2018Bleach\u2019 Cover Photo, Dies After Cancer Battle",
-      "link": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
-      "source": "Rolling Stone",
-      "timestamp": "2026-12-12T23:58:12+00:00",
-      "score": 14,
-      "summary": "\"Tracy is the unsung hero of Nirvana,\" Courtney Love says of Cobain's ex that inspired \"About a Girl.\" She was 61",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
-      "entities": [
-        "Marander",
-        "Kurt",
-        "Cobain",
-        "Girlfriend",
-        "Who",
-        "Took",
-        "Bleach",
-        "Cover",
-        "Photo",
-        "Dies",
-        "After",
-        "Cancer",
-        "Battle"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Rolling Stone"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Harry Potter\u2019 Actor Arabella Stanton Says Emma Watson \u2018Hasn\u2019t Reached Out\u2019 Yet, but Hopes to \u2018Chat About Hermione\u2019 in the Future: \u2018It Would Be Great\u2019",
-      "link": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
-      "source": "Variety",
-      "timestamp": "2026-12-12T23:56:12+00:00",
-      "score": 12,
-      "summary": "Arabella Stanton, who will soon hit the screen as Hermione Granger in HBO\u2019s \u201cHarry Potter\u201d series, recently revealed she\u2019s yet to hear from her predecessor Emma Watson. \u201cEmma hasn\u2019t reached out to me yet, but I hope I\u2019ll meet her in the future and we can have a chat about Herm...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Potter",
-        "Actor",
-        "Arabella",
-        "Stanton",
-        "Says",
-        "Emma",
-        "Watson",
-        "Hasnt",
-        "Reached",
-        "Out",
-        "Yet",
-        "Hopes",
-        "Chat",
-        "About",
-        "Hermione",
-        "Future",
-        "Would",
-        "Great"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Zosia Mamet Debuts New Romance Weeks After Evan Jonigkeit Divorce News",
-      "link": "https://www.eonline.com/news/1438796/zosia-mamet-debuts-arthur-white-romance-amid-evan-jonigkeit-divorce?cmpid=rss-syndicate-genericrss-us-top_stories",
-      "source": "E! News",
-      "timestamp": "2026-12-12T23:24:22+00:00",
-      "score": 12,
-      "summary": "Zosia Mamet has entered a new chapter in her love life. Three weeks after it was reported the Girls actress separated from her husband of 10 years Evan Jonigkeit, she revealed a new romance,...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Mamet",
-        "Debuts",
-        "New",
-        "Romance",
-        "Weeks",
-        "After",
-        "Evan",
-        "Jonigkeit",
-        "Divorce",
-        "News"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "E! News"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Al Leong, Who Fatally Exited \u2018Die Hard\u2019 and Other Action Films, Has Died",
-      "link": "https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html",
-      "source": "NYT",
-      "timestamp": "2026-12-12T23:11:02+00:00",
-      "score": 12,
-      "summary": "With slick martial arts moves, he went down swinging in \u201cDie Hard,\u201d \u201cLethal Weapon\u201d and other blockbusters. He was 74.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
-      "entities": [
-        "Leong",
-        "Who",
-        "Fatally",
-        "Exited",
-        "Die",
-        "Hard",
-        "Other",
-        "Action",
-        "Films",
-        "Has",
-        "Died"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -51133,49 +51128,74 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "CrisisWatch": [
     {
-      "title": "Jean-Michel Basquiat\u2019s Sisters Remember the Man Behind the Legend Ahead of a New Netflix Documentary",
-      "link": "https://www.vogue.com/article/jean-michel-basquiat-netflix",
-      "source": "Vogue",
-      "timestamp": "2026-12-07T21:27:00+00:00",
-      "score": 12,
-      "summary": "A new film, co-produced by the late artist\u2019s sisters, provides a fresh perspective on Jean-Michel Basquiat: the brother, the son, the boy from Brooklyn.",
+      "title": "M 2.0 - 26 km N of Fishhook, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysooti",
+      "source": "USGS",
+      "timestamp": "2026-12-14T21:30:34.596000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-14 21:28:53 UTC2026-12-14 21:28:53 UTC at epicenterLocation61.978\u00b0N 149.305\u00b0WDepth43.80 km (27.22 mi)",
       "country": "US",
       "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Basquiats",
-        "Sisters",
-        "Remember",
-        "Man",
-        "Behind",
-        "Legend",
-        "Ahead",
-        "New",
-        "Netflix",
-        "Documentary"
+        "Fishhook",
+        "Alaska"
       ],
-      "severity_score": 0,
+      "severity_score": 3,
       "alert_level": "low",
-      "mode": "normal",
+      "mode": "strategic",
       "language": "en",
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "Vogue"
+        "USGS"
       ],
-      "trend_accel": "+43%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "CrisisWatch": [
+    },
+    {
+      "title": "M 2.9 - 22 km N of Pilot Point, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysofpz",
+      "source": "USGS",
+      "timestamp": "2026-12-14T21:22:44.523000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-14 21:18:19 UTC2026-12-14 21:18:19 UTC at epicenterLocation57.768\u00b0N 157.550\u00b0WDepth178.80 km (111.10 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Pilot",
+        "Point",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Green forest fire notification in Nigeria",
       "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034476",
@@ -57719,73 +57739,6 @@
         "ReliefWeb"
       ],
       "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.0 - 20 km SE of P\u0101hala, Hawaii",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084272",
-      "source": "USGS",
-      "timestamp": "2026-12-13T18:37:47.990000+00:00",
-      "score": 17,
-      "summary": "Time2026-12-13 18:34:20 UTC2026-12-13 18:34:20 UTC at epicenterLocation19.052\u00b0N 155.361\u00b0WDepth34.06 km (21.16 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Phala",
-        "Hawaii"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 5.1 - 144 km ESE of Kimbe, Papua New Guinea",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
-      "source": "USGS",
-      "timestamp": "2026-12-13T18:33:41.040000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-13 18:15:12 UTC2026-12-13 18:15:12 UTC at epicenterLocation6.188\u00b0S 151.280\u00b0EDepth10.00 km (6.21 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ESE",
-        "Kimbe",
-        "Papua",
-        "New",
-        "Guinea"
-      ],
-      "severity_score": 7,
-      "alert_level": "high",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
       "heat_level": "LOW"
     }
   ]
