@@ -1,6 +1,39 @@
 {
   "Politics": [
     {
+      "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+      "link": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+      "source": "The Hill",
+      "timestamp": "2026-12-14T20:03:56+00:00",
+      "score": 14,
+      "summary": "Sen. Josh Hawley (R-Mo.) is introducing legislation Monday blocking China\u2019s access to U.S. AI technology as bipartisan concerns mount over allegations of advanced computer chip smuggling into China. It comes amid an extramarital affair scandal involving Nvidia CEO Jensen Huang...",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Chinese"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Live updates: G20 leaders push back against Putin, tell him to end war against Ukraine",
       "link": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
       "source": "The Hill",
@@ -6571,23 +6604,25 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Trump to meet with Eisenkot next week",
-      "link": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
-      "source": "The Hill",
-      "timestamp": "2026-12-13T20:19:23+00:00",
+      "title": "Two of NASA\u2019s next three private astronaut missions have no ride to space",
+      "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "source": "Ars",
+      "timestamp": "2026-12-14T20:12:41+00:00",
       "score": 12,
-      "summary": "President Trump and new Israeli Prime Minister Gadi Eisenkot are set to meet next week, according to a White House official. The official told The Hill\u2019s sister network NewsNation that the meeting between the two will happen at Trump\u2019s Mar-a-Lago resort. Last week, the Knesset...",
+      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Eisenkot"
+        "NASAs"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6596,15 +6631,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 4,
       "sources_reporting": [
-        "The Hill"
+        "Ars"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
       "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
@@ -13091,31 +13124,60 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
+    }
+  ],
+  "World": [
+    {
+      "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+      "link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+      "source": "France24",
+      "timestamp": "2026-12-14T20:14:38+00:00",
+      "score": 12,
+      "summary": "Strategic intelligence signal ingested from France24.",
+      "country": "Israel",
+      "region": "Middle East",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Zineb",
+        "Bentahila",
+        "Israel"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "France24"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
     },
     {
-      "title": "Polymarket Claims Free Speech Protections in \u2018Hail Mary\u2019 Effort to Avoid Ban",
-      "link": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-      "source": "Wired",
-      "timestamp": "2026-12-09T17:25:52+00:00",
-      "score": 14,
-      "summary": "The prediction market has launched a First Amendment legal challenge to Utah\u2019s attempted ban, claiming that it\u2019s a free speech issue for traders.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Tim Tszyu resists retirement calls after fourth knockout loss",
+      "link": "https://www.abc.net.au/news/2026-12-15/tim-tszyu-resists-retirement-calls-after-knockout-loss/107499976",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-14T20:10:12+00:00",
+      "score": 12,
+      "summary": "A defiant Tim Tszyu is vowing to box on, ignoring pleas to hang up the gloves after a fourth brutal world-title beat-down in the past two-and-a-half years.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Claims",
-        "Free",
-        "Speech",
-        "Protections",
-        "Hail",
-        "Mary",
-        "Effort",
-        "Avoid",
-        "Ban"
+        "Tszyu"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13126,13 +13188,74 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Wired"
+        "ABC Australia"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Colombia hit by fresh wave of violence, 19 killed as guerrillas retaliate against president",
+      "link": "https://timesofindia.indiatimes.com/world/us/colombia-hit-by-fresh-wave-of-violence-19-killed-as-guerrillas-retaliate-against-president/articleshow/136739590.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-15T01:38:53+05:30",
+      "score": 15,
+      "summary": "Strategic intelligence signal ingested from Times of India.",
+      "country": "Colombia",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+      "link": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+      "source": "France24",
+      "timestamp": "2026-12-14T20:07:37+00:00",
+      "score": 17,
+      "summary": "President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest ...",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Russian",
+        "Ukraine"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "France24"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Cruz Hewitt granted wildcard to first Australian Open main draw",
       "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946",
@@ -19659,135 +19782,6 @@
         "ABC Australia"
       ],
       "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
-      "link": "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york",
-      "source": "PBS",
-      "timestamp": "2026-12-13T14:58:35-05:00",
-      "score": 15,
-      "summary": "The pope said that he would create the cardinals at a special ceremony known as a consistory on Feb. 22. He made the announcement \"with joy\" at the end of his weekly Sunday noon blessing.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Leo",
-        "XIV",
-        "New",
-        "York"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 16,
-      "sources_reporting": [
-        "BBC",
-        "Bloomberg",
-        "France24",
-        "Guardian",
-        "NYT",
-        "PBS",
-        "The Hindu"
-      ],
-      "trend_accel": "+81%",
-      "heat_level": "CRITICAL"
-    },
-    {
-      "title": "CSIRO reveals tick-induced meat allergy hotspots",
-      "link": "https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-13T19:55:27+00:00",
-      "score": 10,
-      "summary": "Research has flagged parts of NSW and Queensland as hotspots for mammalian meat allergy, which causes severe or potentially life-threatening reactions to meat products.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Sweltering days ahead for Queensland as heatwave conditions continue",
-      "link": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-13T19:48:45+00:00",
-      "score": 12,
-      "summary": "Queenslanders are being warned \"hot and sticky\" conditions will likely persist across parts of the state until Wednesday.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Queensland"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "As inflation hits, country towns urge tourists to keep visiting",
-      "link": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-13T19:39:04+00:00",
-      "score": 12,
-      "summary": "Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+50%",
       "heat_level": "LOW"
     }
   ],
@@ -38095,6 +38089,91 @@
   ],
   "Entertainment": [
     {
+      "title": "\u2018The Odyssey\u2019: Read The Screenplay By Christopher Nolan That Brings Homer\u2019s Timeless Epic To Life",
+      "link": "https://deadline.com/2026/12/the-odyssey-read-christopher-nolan-screenplay-1237249507/",
+      "source": "Deadline",
+      "timestamp": "2026-12-14T20:15:00+00:00",
+      "score": 12,
+      "summary": "Deadline\u2019s Read the Screenplay series spotlighting the year\u2019s most talked-about scripts continues with Universal Pictures\u2019 The Odyssey, from writer-director Christopher Nolan, adapted from Homer\u2019s ancient Greek epic poem. Nolan\u2019s adaptation of the timeless epic, released July ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Odyssey",
+        "Read",
+        "Screenplay",
+        "Christopher",
+        "Nolan",
+        "That",
+        "Brings",
+        "Homers",
+        "Timeless",
+        "Epic",
+        "Life"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Gris Jordana Talks Shooting \u2018La Bola Negra\u2019 On 35mm, The Challenges Of Creating Three Distinct Visual Worlds & Collaborating With Los Javis",
+      "link": "https://deadline.com/2026/12/gris-jordana-la-bola-negra-los-javis-penelope-cruz-1237242798/",
+      "source": "Deadline",
+      "timestamp": "2026-12-14T20:10:35+00:00",
+      "score": 15,
+      "summary": "Spanish cinematographer Gris Jordana knew she was signing up for something ambitious when filmmakers Javier Calvo and Javier Ambrossi, collectively known as Los Javis, first told her about La Bola Negra. The trio were still working together on acclaimed Spanish miniseries La M...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Jordana",
+        "Talks",
+        "Shooting",
+        "Bola",
+        "Negra",
+        "Challenges",
+        "Creating",
+        "Three",
+        "Distinct",
+        "Visual",
+        "Worlds",
+        "Collaborating",
+        "Los",
+        "Javis"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "\u2018High Potential\u2019 Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars",
       "link": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/",
       "source": "Variety",
@@ -46075,86 +46154,6 @@
       ],
       "trend_accel": "+79%",
       "heat_level": "CRITICAL"
-    },
-    {
-      "title": "UFC 335 Livestream: Here\u2019s How to Watch Oliveira vs. Lopes Online for Free",
-      "link": "https://variety.com/2026/shopping/news/how-to-watch-ufc-335-oliveira-vs-lopes-live-online-free-1236969897/",
-      "source": "Variety",
-      "timestamp": "2026-12-12T18:00:00+00:00",
-      "score": 15,
-      "summary": "After Ciryl Gane defeated Josh Hokit in an TKO in an unanimous decision to retain the heavyweight title during UFC 334 in late November, the Ultimate Fighting Championship travels from New York City to Las Vegas for UFC 335 on Saturday, Dec. 12. For the main event, Charles Oli...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Livestream",
-        "Heres",
-        "How",
-        "Watch",
-        "Oliveira",
-        "Lopes",
-        "Online",
-        "Free"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Cannes Winner \u2018The Dreamed Adventure\u2019 Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
-      "link": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/",
-      "source": "Variety",
-      "timestamp": "2026-12-12T17:51:29+00:00",
-      "score": 14,
-      "summary": "Valeska Grisebach\u2019s \u201cThe Dreamed Adventure,\u201d winner of the Jury Prize at Cannes in May, took best picture and best scriptwriter at the 8th Hainan Island International Film Festival\u2019s Golden Coconut Awards, handed out at an open-air seaside ceremony on Dec. 12. Danish actress T...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Winner",
-        "Dreamed",
-        "Adventure",
-        "Tops",
-        "Hainan",
-        "Island",
-        "Festival",
-        "Trine",
-        "Dyrholm",
-        "Takes",
-        "Acting",
-        "Prize"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+43%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -46642,7 +46641,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.2,
+      "trend_score": 8.1,
       "source_count": 17,
       "sources_reporting": [
         "AP",
@@ -46651,7 +46650,7 @@
         "PBS",
         "Vogue"
       ],
-      "trend_accel": "+71%",
+      "trend_accel": "+70%",
       "heat_level": "SURGING"
     },
     {
@@ -51467,6 +51466,37 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.0 - 7 km NW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478251",
+      "source": "USGS",
+      "timestamp": "2026-12-14T20:12:00.453000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-14 20:10:23 UTC2026-12-14 20:10:23 UTC at epicenterLocation38.822\u00b0N 122.811\u00b0WDepth2.82 km (1.75 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 3.2 - 102 km N of San Antonio, Puerto Rico",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541588",
@@ -58047,39 +58077,6 @@
         "USGS"
       ],
       "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.8 - 91 km NNW of Karluk, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqkigt",
-      "source": "USGS",
-      "timestamp": "2026-12-13T17:26:25.084000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-13 17:22:13 UTC2026-12-13 17:22:13 UTC at epicenterLocation58.352\u00b0N 154.942\u00b0WDepth114.70 km (71.27 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Karluk",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
       "heat_level": "LOW"
     }
   ]
