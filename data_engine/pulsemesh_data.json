@@ -3289,7 +3289,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.5,
+      "trend_score": 9.4,
       "source_count": 14,
       "sources_reporting": [
         "Bloomberg",
@@ -6635,6 +6635,35 @@
   ],
   "Tech": [
     {
+      "title": "Oracle thumbs its nose at AI bears, says its \u2018fully funded\u2019 through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-15T00:46:47+00:00",
+      "score": 17,
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "TechCrunch"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "The Internet Turned on Chipotle\u2019s New \u2018Teflon\u2019 Grill. Lots of Fast Food Chains Use It",
       "link": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
       "source": "Wired",
@@ -7496,7 +7525,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.9,
+      "trend_score": 8.8,
       "source_count": 10,
       "sources_reporting": [
         "AP",
@@ -7564,7 +7593,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.9,
+      "trend_score": 8.8,
       "source_count": 14,
       "sources_reporting": [
         "Bloomberg",
@@ -13134,41 +13163,43 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "source": "Verge",
-      "timestamp": "2026-12-09T13:20:18-05:00",
-      "score": 12,
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "European leaders confront Putin over Ukraine war at G20 summit",
+      "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+      "source": "France24",
+      "timestamp": "2026-12-15T00:55:58+00:00",
+      "score": 17,
+      "summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow\u2019s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv mus...",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Geopolitics"
+      ],
       "entities": [
-        "Princes",
-        "Cloudflare"
+        "Putin",
+        "Ukraine"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": false,
+      "breaking": true,
       "trending": false,
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "Verge"
+        "France24"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5",
@@ -19778,40 +19809,40 @@
       ],
       "trend_accel": "+90%",
       "heat_level": "CRITICAL"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Forty Indian coal miners feared trapped after mine explosion",
-      "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-12-14T02:15:28+00:00",
-      "score": 12,
-      "summary": "Officials say rescue operations under way after Sunday evening blast in West Bengal; local media report two deaths",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newswire",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "title": "'I got a \u00a325 dessert for \u00a32.87' - how to save on Christmas dinner with yellow sticker items",
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-15T00:55:35+00:00",
+      "score": 15,
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Indian"
+        "Christmas"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": true,
+      "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 4,
       "sources_reporting": [
-        "Al Jazeera"
+        "BBC"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
       "link": "https://www.livemint.com/market/hong-kong-conglomerate-stocks-may-lose-steam-after-stellar-rally-11797294301067.html",
@@ -26384,41 +26415,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield",
-      "link": "https://www.livemint.com/market/stock-market-news/gail-dividend-2026-up-16-in-3-months-maharatna-psu-stock-to-consider-payout-on-16-december-check-record-date-yield-11797052375828.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-12T11:34:52+05:30",
-      "score": 17,
-      "summary": "GAIL\u2019s board will consider an interim dividend for FY27 at its December 16 meeting. Shareholders on the register on the December 22 record date may qualify if the dividend is approved. GAIL has paid \u20b95.50 per share over the past year.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Dividend",
-        "Maharatna",
-        "PSU",
-        "December",
-        "Check"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
@@ -28328,7 +28324,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.1,
+      "trend_score": 7.0,
       "source_count": 13,
       "sources_reporting": [
         "AP",
@@ -51143,6 +51139,72 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 1.6 - 6 km N of Lake Henshaw, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590264",
+      "source": "USGS",
+      "timestamp": "2026-12-15T00:58:31.130000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-15 00:48:18 UTC2026-12-15 00:48:18 UTC at epicenterLocation33.298\u00b0N 116.771\u00b0WDepth9.40 km (5.84 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Lake",
+        "Henshaw"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Green forest fire notification in Chad, Central African Republic",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034474",
+      "source": "GDACS",
+      "timestamp": "2026-12-15T00:46:58+00:00",
+      "score": 12,
+      "summary": "On 06/12/2026, a forest fire started in Chad, Central African Republic, until 14/12/2026.",
+      "country": "EU",
+      "region": "Europe",
+      "source_type": "International Monitoring",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Chad",
+        "Central",
+        "African",
+        "Republic"
+      ],
+      "severity_score": 4,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "GDACS"
+      ],
+      "trend_accel": "+62%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 1.0 - 83 km ENE of Port Alsworth, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuufp",
       "source": "USGS",
@@ -57669,71 +57731,6 @@
         "USGS"
       ],
       "trend_accel": "+61%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.6 - 28 km ENE of Skwentna, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtkuk",
-      "source": "USGS",
-      "timestamp": "2026-12-13T21:56:05.333000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-13 21:54:57 UTC2026-12-13 21:54:57 UTC at epicenterLocation62.065\u00b0N 150.877\u00b0WDepth68.60 km (42.63 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ENE",
-        "Skwentna",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.8 - 21 km N of Yucca Valley, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589760",
-      "source": "USGS",
-      "timestamp": "2026-12-13T21:55:30.026000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-13 21:52:08 UTC2026-12-13 21:52:08 UTC at epicenterLocation34.305\u00b0N 116.454\u00b0WDepth6.31 km (3.92 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Yucca",
-        "Valley"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
       "heat_level": "LOW"
     }
   ]
