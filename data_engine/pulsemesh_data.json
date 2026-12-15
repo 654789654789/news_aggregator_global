@@ -7235,7 +7235,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.4,
+      "trend_score": 8.3,
       "source_count": 14,
       "sources_reporting": [
         "NHK",
@@ -7244,7 +7244,7 @@
         "TechCrunch",
         "Wired"
       ],
-      "trend_accel": "+72%",
+      "trend_accel": "+71%",
       "heat_level": "SURGING"
     },
     {
@@ -13160,6 +13160,38 @@
     }
   ],
   "World": [
+    {
+      "title": "Breaking: TAFE NSW latest cyber security victim with information accessed",
+      "link": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-15T05:01:35+00:00",
+      "score": 12,
+      "summary": "TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "TAFE",
+        "NSW"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Family waits for answers 14 years after Victorian teen vanishes in bush",
       "link": "https://www.abc.net.au/news/2026-12-15/coroners-court-16-year-old-boy-donny-govan-vanish-victorian-bush/107500564",
@@ -19734,22 +19766,36 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "In the age of AI, handwriting is more important than ever before - here's why",
-      "link": "https://timesofindia.indiatimes.com/science/in-science-of-writing-why-the-pen-still-outperforms-the-keyboard-and-ai/articleshow/136716322.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-14T11:01:48+05:30",
+      "title": "Abakkus Flexi Cap Fund portfolio changes: Tata Motors, Dixon Technologies, Groww added; Urban Company exited in November",
+      "link": "https://www.livemint.com/market/stock-market-news/abakkus-flexi-cap-fund-portfolio-changes-tata-motors-dixon-technologies-groww-added-urban-company-exited-in-november-11797308921267.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-15T10:42:41+05:30",
       "score": 14,
-      "summary": "Strategic intelligence signal ingested from Times of India.",
+      "summary": "Sunil Singhania-backed Abakkus Flexi Cap Fund increased holdings in Tata Motors, Dixon Technologies and Groww in November 2026. The fund also added several stocks, reduced exposure to select companies and completely exited Urban Company.",
       "country": "India",
       "region": "South Asia",
       "source_type": "Newspaper",
-      "trust_score": 7,
+      "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Flexi",
+        "Cap",
+        "Fund",
+        "Tata",
+        "Motors",
+        "Dixon",
+        "Technologies",
+        "Groww",
+        "Urban",
+        "Company",
+        "November"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -19757,15 +19803,76 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 4,
       "sources_reporting": [
-        "Times of India"
+        "Livemint"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
+    {
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-15T05:03:54+00:00",
+      "score": 17,
+      "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "India",
+        "Here"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "India-US trade deal may remove uncertainty in markets, lift FPI sentiment",
+      "link": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-may-remove-uncertainty-pave-th-eway-for-fii-inflows-11797308282286.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-15T10:33:52+05:30",
+      "score": 14,
+      "summary": "Indiam stock markets have already factored in the possibility of a deal, and investors will now focus on which sectors stand to gain and which could lose,",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "FPI"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Livemint"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
     {
       "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
       "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
@@ -23518,7 +23625,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.1,
+      "trend_score": 11.0,
       "source_count": 12,
       "sources_reporting": [
         "BBC",
@@ -26286,110 +26393,6 @@
         "CNBC"
       ],
       "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "The Warning Signs Flashing Red About America\u2019s Unprecedented Bet on AI",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-12T11:19:43+00:00",
-      "score": 14,
-      "summary": "The Warning Signs Flashing Red About America\u2019s Unprecedented Bet on AI WSJThe market is starting to separate the AI winners from the losers CNNNvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing CNBCNscale Pauses Work on Anthropic Data Cente...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Warning",
-        "Signs",
-        "Flashing",
-        "Red",
-        "About",
-        "Americas",
-        "Unprecedented",
-        "Bet"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "A pro-business mayor is shaking up France\u2019s presidential race",
-      "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-12T11:17:34+00:00",
-      "score": 12,
-      "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Frances"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
-      "link": "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-12T15:40:04+05:30",
-      "score": 15,
-      "summary": "BofA Securities double downgraded PI Industries to Underperform and cut its target price 37% to \u20b91,520, citing weaker farmer economics, Chinese competition, pricing pressure and delayed agrochemical recovery. The brokerage sees further earnings risks, while shares have fallen ...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "YTD",
-        "BofA",
-        "Securities",
-        "Industries",
-        "Check"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+48%",
       "heat_level": "LOW"
     }
   ],
@@ -35292,7 +35295,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.5,
+      "trend_score": 7.4,
       "source_count": 12,
       "sources_reporting": [
         "BBC",
@@ -37953,6 +37956,82 @@
   ],
   "Entertainment": [
     {
+      "title": "Marvel Pays Tribute To Patrick Stewart Ahead Of \u2018Avengers: Doomsday\u2019 Movie Release",
+      "link": "https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
+      "source": "Deadline",
+      "timestamp": "2026-12-15T05:07:06+00:00",
+      "score": 12,
+      "summary": "Marvel released a video honoring the late Patrick Stewart ahead of the release of Avengers: Doomsday. During the world premiere of the superhero movie, a tribute video for Stewart was shared on social media to honor the late actor who played Charles Xavier (Professor X) across...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Pays",
+        "Tribute",
+        "Patrick",
+        "Stewart",
+        "Ahead",
+        "Avengers",
+        "Doomsday",
+        "Movie",
+        "Release"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Zendaya Reveals the \u201cOngoing Battle\u201d Between Her and Tom Holland",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872/",
+      "source": "THR",
+      "timestamp": "2026-12-15T05:03:37+00:00",
+      "score": 12,
+      "summary": "And it has to do with their costumes, 'Spider-Man' and 'Dune,' specifically.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Reveals",
+        "Ongoing",
+        "Battle",
+        "Between",
+        "Her",
+        "Tom",
+        "Holland"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Hoda Kotb Reveals Misprint in Holiday Card With Daughters Haley & Hope",
       "link": "https://www.eonline.com/news/1438836/hoda-kotb-kids-haley-hopes-christmas-card-misprinted-with-lambert-name?cmpid=rss-syndicate-genericrss-us-top_stories",
       "source": "E! News",
@@ -39905,15 +39984,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 7,
+      "trending": true,
+      "trend_score": 10.8,
+      "source_count": 18,
       "sources_reporting": [
         "Deadline",
-        "THR"
+        "Guardian",
+        "NHK",
+        "NPR",
+        "THR",
+        "Variety"
       ],
-      "trend_accel": "+64%",
-      "heat_level": "HOT"
+      "trend_accel": "+84%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Gerry Cardinale and RedBird Have Been Snapping Up Millions More Skydance Shares in the Open Market",
@@ -43963,8 +44046,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 11.2,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 14,
       "sources_reporting": [
         "E! News",
@@ -45852,88 +45935,6 @@
       ],
       "trend_accel": "+67%",
       "heat_level": "HOT"
-    },
-    {
-      "title": "Jean Smart On Being \u201cThe Outsider\u201d On \u2018The Family Stone\u2019 Sequel Set: \u201cA Big Fat Love Fest\u201d",
-      "link": "https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/",
-      "source": "Deadline",
-      "timestamp": "2026-12-13T18:22:27+00:00",
-      "score": 12,
-      "summary": "More than 20 years later, the cast of The Family Stone has welcomed a new member into their onscreen brood. Discussing her role in the upcoming sequel The Families Stone, Jean Smart praised her co-stars as \u201call exceptional performers and people,\u201d noting the experience has been...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Smart",
-        "Being",
-        "Outsider",
-        "Family",
-        "Stone",
-        "Sequel",
-        "Set",
-        "Big",
-        "Fat",
-        "Love",
-        "Fest"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Deen Castronovo, Journey Drummer, Dies at 62",
-      "link": "https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/",
-      "source": "THR",
-      "timestamp": "2026-12-13T17:33:58+00:00",
-      "score": 15,
-      "summary": "Castronovo served as the rock band's drummer across two stints, from 1998 to 2015 and 2021 to November 2026.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Castronovo",
-        "Journey",
-        "Drummer",
-        "Dies"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 18,
-      "sources_reporting": [
-        "Bloomberg",
-        "Deadline",
-        "E! News",
-        "NHK",
-        "NYT",
-        "PBS",
-        "THR",
-        "Variety"
-      ],
-      "trend_accel": "+82%",
-      "heat_level": "CRITICAL"
     }
   ],
   "Lifestyle": [
@@ -50954,6 +50955,69 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 4.3 - 27 km N of Murghob, Tajikistan",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m",
+      "source": "USGS",
+      "timestamp": "2026-12-15T05:13:49.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-15 04:55:38 UTC2026-12-15 04:55:38 UTC at epicenterLocation38.414\u00b0N 73.914\u00b0EDepth142.53 km (88.56 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Murghob",
+        "Tajikistan"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Green forest fire notification in Ghana",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034473",
+      "source": "GDACS",
+      "timestamp": "2026-12-15T05:01:53+00:00",
+      "score": 12,
+      "summary": "On 07/12/2026, a forest fire started in Ghana, until 14/12/2026.",
+      "country": "EU",
+      "region": "Europe",
+      "source_type": "International Monitoring",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Ghana"
+      ],
+      "severity_score": 4,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "GDACS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.4 - 3 km SSW of Salcha, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytdhvw",
@@ -57495,72 +57559,6 @@
         "USGS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
-      "source": "USGS",
-      "timestamp": "2026-12-14T01:23:54.581000+00:00",
-      "score": 15,
-      "summary": "DYFI? - IVTime2026-12-14 01:00:38 UTC2026-12-14 01:00:38 UTC at epicenterLocation33.857\u00b0N 118.490\u00b0WDepth9.64 km (5.99 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WSW",
-        "Manhattan",
-        "Beach"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.2 - 1 km NNW of Redwood Valley, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477961",
-      "source": "USGS",
-      "timestamp": "2026-12-14T01:18:28.249000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-14 01:16:52 UTC2026-12-14 01:16:52 UTC at epicenterLocation39.271\u00b0N 123.207\u00b0WDepth6.19 km (3.85 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Redwood",
-        "Valley"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+62%",
       "heat_level": "LOW"
     }
   ]
