@@ -6788,7 +6788,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.7,
+      "trend_score": 8.6,
       "source_count": 15,
       "sources_reporting": [
         "BBC",
@@ -13193,6 +13193,37 @@
     }
   ],
   "World": [
+    {
+      "title": "German states back commission to assess possible AfD ban",
+      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-18T12:44:35+00:00",
+      "score": 12,
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "country": "Germany",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "AfD"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "BBC"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Uranium investor Yellow Cake in advanced talks over $1.87 billion takeover",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
@@ -19681,26 +19712,25 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-17T10:58:14+00:00",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-18T12:41:17+00:00",
       "score": 14,
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "country": "Ukraine",
-      "region": "Europe",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "country": "US",
+      "region": "Americas",
       "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Ukraine",
-        "Zelensky"
+        "Whats"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19709,15 +19739,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "BBC"
+        "CNBC"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+59%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
       "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
@@ -26248,30 +26276,59 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Top stocks to watch today: Jio Financial, Hindalco, Maruti Suzuki shares in focus on Thursday, Dec 17 | Full list here",
-      "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-hindalco-maruti-suzuki-shares-in-focus-on-thursday-dec-17-full-list-here-11797471172790.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-17T07:24:36+05:30",
-      "score": 17,
-      "summary": "Top stocks to watch today, Thursday, 17 December 2026: Jio Financial Services, Hindalco, Maruti Suzuki India, Patanajali Foods, PNB Bank among shares in focus on Thursday.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "title": "A hidden food shortage may limit young lobster survival",
+      "link": "https://phys.org/news/2026-12-hidden-food-shortage-limit-young.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-18T07:40:02-05:00",
+      "score": 10,
+      "summary": "With more than 90% of U.S. lobster landings coming from the Gulf of Maine, the species is a vital cultural and economic resource for Maine and Atlantic Canada. The long-term health of American lobster populations is a growing priority for scientists, industry stakeholders and ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 6.6,
+      "source_count": 16,
+      "sources_reporting": [
+        "Bloomberg",
+        "Guardian",
+        "NPR",
+        "Phys.org"
+      ],
+      "trend_accel": "+60%",
+      "heat_level": "HOT"
+    },
+    {
+      "title": "Eight people die as floods hit Tanzanian capital",
+      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-18T12:34:50+00:00",
+      "score": 12,
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Climatic"
+      ],
       "entities": [
-        "Jio",
-        "Financial",
-        "Hindalco",
-        "Maruti",
-        "Suzuki",
-        "Thursday",
-        "Dec",
-        "Full"
+        "Tanzanian"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26282,13 +26339,11 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "Livemint"
+        "BBC"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "Beyond investment: How a community approach can improve education for children under 3",
       "link": "https://phys.org/news/2026-12-investment-community-approach-children.html",
@@ -26583,8 +26638,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 6.6,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 11,
       "sources_reporting": [
         "BBC",
@@ -32294,68 +32349,6 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Artistic agency and acoustics: Studying musical coordination in irregular settings",
-      "link": "https://phys.org/news/2026-12-artistic-agency-acoustics-musical-irregular.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-16T09:10:01-05:00",
-      "score": 12,
-      "summary": "Picture an orchestra playing on stage. In front of a large crowd, the hundreds of musicians don't exchange a single word with one another as their performance reverberates through the concert hall. Instead, they coordinate their performance through silent cues: a conductor's g...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Studying"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Underwater recorders help track giant Amazonian fish",
-      "link": "https://phys.org/news/2026-12-underwater-track-giant-amazonian-fish.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-16T09:00:01-05:00",
-      "score": 12,
-      "summary": "Pirarucu, among the world's largest freshwater fish, may grow up to 10 feet (3 meters) long, yet tracking them in lakes and flooded forests in the Amazon has remained a challenge.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Amazonian"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -34098,7 +34091,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.7,
+      "trend_score": 7.6,
       "source_count": 14,
       "sources_reporting": [
         "Bloomberg",
@@ -38826,6 +38819,51 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "\u2018You Can See Everything\u2019s\u2019 Elizabeth Holmes Files Motion to Vacate Conviction: \u2018I Believe to This Day Our Inventions Worked\u2019",
+      "link": "https://variety.com/2026/politics/global/elizabeth-holmes-files-motion-vacate-conviction-1236978720/",
+      "source": "Variety",
+      "timestamp": "2026-12-18T12:39:54+00:00",
+      "score": 12,
+      "summary": "Elizabeth Holmes, the star of buzzy documentary \u201cYou Can See Everything,\u201d has filed a motion to vacate her conviction for fraud. Holmes was found guilty of eight counts of fraud in 2022 after her biotech company Theranos was exposed as a con. The case centered around claims it...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Can",
+        "See",
+        "Everythings",
+        "Elizabeth",
+        "Holmes",
+        "Files",
+        "Motion",
+        "Vacate",
+        "Conviction",
+        "Believe",
+        "This",
+        "Day",
+        "Our",
+        "Inventions",
+        "Worked"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in \u2018The Popinjay Cavalier\u2019 Rehearsal Footage (EXCLUSIVE)",
       "link": "https://variety.com/2026/theater/global/quentin-tarantino-sacha-baron-cohen-popinjay-cavalier-1236978702/",
@@ -46793,31 +46831,32 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Lifestyle": [
     {
-      "title": "Daddy Yankee Pays Tribute to His Family in \u2018Rosa Live\u2019 Music Video",
-      "link": "https://www.rollingstone.com/music/music-news/daddy-yankee-rosa-live-music-video-family-la-postal-1235677931/",
-      "source": "Rolling Stone",
-      "timestamp": "2026-12-17T08:22:11+00:00",
+      "title": "Justin Timberlake\u2019s Sexual Abuse Revelation, and What It Means to Survivors Like Me",
+      "link": "https://www.gq.com/story/justin-timberlake-sexual-abuse-revelation",
+      "source": "GQ",
+      "timestamp": "2026-12-18T12:38:50+00:00",
       "score": 12,
-      "summary": "The musician's mother, father, and sister all make appearances in the Marlon Pe\u00f1a-directed clip",
+      "summary": "Watching the singer's documentary, in which he reveals, for the first time, the abuse he suffered as a young boy, I recognized his confusion, and the internal wrestling match with doubts and self-accusations.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Entertainment",
+      "source_type": "Lifestyle",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Yankee",
-        "Pays",
-        "Tribute",
-        "His",
-        "Family",
-        "Rosa",
-        "Live",
-        "Music",
-        "Video"
+        "Timberlakes",
+        "Sexual",
+        "Abuse",
+        "Revelation",
+        "What",
+        "Means",
+        "Survivors",
+        "Like"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -46828,13 +46867,11 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Rolling Stone"
+        "GQ"
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Lifestyle": [
+    },
     {
       "title": "16 Best Leather Jackets for Men 2027, According to GQ Editors",
       "link": "https://www.gq.com/story/the-best-leather-jackets-for-men",
@@ -51607,6 +51644,102 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 4.3 - 32 km SSE of La Libertad, El Salvador",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724",
+      "source": "USGS",
+      "timestamp": "2026-12-18T12:41:48.040000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-18 12:23:23 UTC2026-12-18 12:23:23 UTC at epicenterLocation13.200\u00b0N 89.256\u00b0WDepth66.51 km (41.33 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "SSE",
+        "Libertad",
+        "Salvador"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.5 - 4 km SSE of Mentone, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591792",
+      "source": "USGS",
+      "timestamp": "2026-12-18T12:35:36.460000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-18 12:24:23 UTC2026-12-18 12:24:23 UTC at epicenterLocation34.036\u00b0N 117.116\u00b0WDepth9.79 km (6.08 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "SSE",
+        "Mentone"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Green forest fire notification in Nigeria",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034555",
+      "source": "GDACS",
+      "timestamp": "2026-12-18T12:35:23+00:00",
+      "score": 12,
+      "summary": "On 04/12/2026, a forest fire started in Nigeria, until 16/12/2026.",
+      "country": "Nigeria",
+      "region": "Africa",
+      "source_type": "International Monitoring",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Nigeria"
+      ],
+      "severity_score": 4,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "GDACS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "WFP Ecuador Country Brief December 2026",
       "link": "https://reliefweb.int/report/ecuador/wfp-ecuador-country-brief-december-2026",
@@ -58141,106 +58274,6 @@
         "ReliefWeb"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Angola Steps Up the Fight Against Tuberculosis",
-      "link": "https://reliefweb.int/report/angola/angola-steps-fight-against-tuberculosis",
-      "source": "ReliefWeb",
-      "timestamp": "2026-12-17T08:17:30+00:00",
-      "score": 14,
-      "summary": "Country: Angola Source: World Health Organization Angola plans to intensify the fight against tuberculosis by expanding early diagnosis, adopting shorter treatment regimens, and strengthening community-based follow-up to reduce treatment dropout rates and improve cure rates. T...",
-      "country": "UN",
-      "region": "Global",
-      "source_type": "International Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Steps",
-        "Fight",
-        "Against",
-        "Tuberculosis"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "ReliefWeb"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.9 - 59 km SSE of King Salmon, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxcdnx",
-      "source": "USGS",
-      "timestamp": "2026-12-17T08:17:12.565000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-17 08:14:20 UTC2026-12-17 08:14:20 UTC at epicenterLocation58.232\u00b0N 156.132\u00b0WDepth18.80 km (11.68 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSE",
-        "King",
-        "Salmon",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.2 - 11 km ESE of Livermore, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479461",
-      "source": "USGS",
-      "timestamp": "2026-12-17T08:09:19.795000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-17 08:07:43 UTC2026-12-17 08:07:43 UTC at epicenterLocation37.634\u00b0N 121.655\u00b0WDepth9.36 km (5.82 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ESE",
-        "Livermore"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ]
