@@ -1,6 +1,38 @@
 {
   "Politics": [
     {
+      "title": "USS George HW Bush deployment extended for third time",
+      "link": "https://thehill.com/policy/defense/6289634-navy-carrier-middle-east-extension/",
+      "source": "The Hill",
+      "timestamp": "2026-12-17T23:50:06+00:00",
+      "score": 12,
+      "summary": "Despite the USS George H.W. Bush aircraft carrier already hitting nine months at sea, the Navy has extended its deployment for a third time, keeping thousands of sailors in the Middle East through the holidays, according to a letter sent to families. \u201cWe have received official...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "George",
+        "Bush"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Trump Faces a Festivus of Republican Grievances",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html",
       "source": "NYT",
@@ -643,7 +675,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.8,
+      "trend_score": 10.7,
       "source_count": 12,
       "sources_reporting": [
         "Google News",
@@ -654,7 +686,7 @@
         "Reuters",
         "The Hill"
       ],
-      "trend_accel": "+82%",
+      "trend_accel": "+81%",
       "heat_level": "CRITICAL"
     },
     {
@@ -1346,14 +1378,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 10.5,
+      "source_count": 18,
       "sources_reporting": [
-        "NYT"
+        "Google News",
+        "Guardian",
+        "NHK",
+        "NYT",
+        "PBS",
+        "The Hill"
       ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
+      "trend_accel": "+81%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "\u2018BioMicroFrontiers 2026\u2019  begins at SPMVV, Tirupati",
@@ -6629,53 +6666,43 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Trump\u2019s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-      "source": "NYT",
-      "timestamp": "2026-12-17T06:38:15+00:00",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon\u2019s third-party deliveries",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "Verge",
+      "timestamp": "2026-12-17T18:52:44-05:00",
       "score": 12,
-      "summary": "The president\u2019s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, webs...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Veto",
-        "Epstein",
-        "Files",
-        "Bill",
-        "Draws",
-        "Immediate",
-        "Bipartisan",
-        "Condemnation"
+        "Delivery",
+        "Protection",
+        "Act",
+        "Amazons"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 10.6,
-      "source_count": 12,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
       "sources_reporting": [
-        "BBC",
-        "Bloomberg",
-        "Google News",
-        "NPR",
-        "NYT",
-        "Reuters",
-        "The Hill"
+        "Verge"
       ],
-      "trend_accel": "+81%",
-      "heat_level": "CRITICAL"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "The Gear That\u2019s Helping Me Become a Minimalist Traveler",
       "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
@@ -13176,35 +13203,6 @@
       ],
       "trend_accel": "+69%",
       "heat_level": "SURGING"
-    },
-    {
-      "title": "The best apps to make new friends right now",
-      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-13T20:00:00+00:00",
-      "score": 10,
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "TechCrunch"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
     }
   ],
   "World": [
@@ -15381,7 +15379,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.2,
+      "trend_score": 11.1,
       "source_count": 19,
       "sources_reporting": [
         "BBC",
@@ -15393,7 +15391,7 @@
         "PBS",
         "The Hindu"
       ],
-      "trend_accel": "+89%",
+      "trend_accel": "+88%",
       "heat_level": "CRITICAL"
     },
     {
@@ -19757,6 +19755,37 @@
     }
   ],
   "Business": [
+    {
+      "title": "Friday's big stock stories: What\u2019s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-17T23:53:32+00:00",
+      "score": 14,
+      "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech-driven rally lifted the major averages on Thursday.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Whats"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
       "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
@@ -26267,30 +26296,25 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
-      "link": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
-      "source": "NYT",
-      "timestamp": "2026-12-16T18:42:59+00:00",
+      "title": "Scientists measure the changing aroma of Christmas trees",
+      "link": "https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-17T19:00:06-05:00",
       "score": 12,
-      "summary": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter\u2019s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
+      "summary": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, wit...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Science Publication",
       "trust_score": 9,
-      "source_bias": "Moderate",
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Prosecutors",
-        "Narrow",
-        "Investigation",
-        "Into",
-        "Dodgers",
-        "Owner",
-        "Mark",
-        "Walter"
+        "Christmas"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26299,15 +26323,44 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "NYT"
+        "Phys.org"
       ],
-      "trend_accel": "+54%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
+    {
+      "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+      "link": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-17T19:00:04-05:00",
+      "score": 10,
+      "summary": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moistur...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Climatic"
+      ],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Glowing DNA spools speed the search for drugs targeting two enzymes linked to pancreatic cancer",
       "link": "https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
@@ -32322,22 +32375,28 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Sports": [
     {
-      "title": "Using computational materials science to engineer higher-burnup fuels",
-      "link": "https://phys.org/news/2026-12-materials-science-higher-burnup-fuels.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-15T20:40:05-05:00",
-      "score": 10,
-      "summary": "What if nuclear fuels were more efficient? That would prevent harmful byproducts from building up during plant operations. Increased burnup rates would mean less fissile waste\u2014only around 6% of fuel rods actually get used\u2014and potentially decrease the costs of nuclear energy pr...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
+      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+      "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+      "source": "Sky Sports",
+      "timestamp": "2026-12-17T23:52:00+00:00",
+      "score": 12,
+      "summary": "The top stories and transfer rumours from Friday's newspapers...",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Man",
+        "Utd",
+        "Ausilio"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -32347,26 +32406,31 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Phys.org"
+        "Sky Sports"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
     },
     {
-      "title": "Australia faces longer fire seasons and heavier downpours as climate warms, report finds",
-      "link": "https://phys.org/news/2026-12-australia-longer-seasons-heavier-downpours.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-15T20:30:01-05:00",
-      "score": 10,
-      "summary": "Australia's climate will only become more extreme, according to the latest State of the Climate report.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
+      "title": "Texas Tech QB Castellanos files suit vs. NCAA, seeks to regain CFP eligibility",
+      "link": "https://www.espn.com/college-football/story/_/id/50811492/texas-tech-qb-thomas-castellanos-files-civil-suit-vs-ncaa",
+      "source": "ESPN",
+      "timestamp": "2026-12-17T18:48:58-05:00",
+      "score": 14,
+      "summary": "Texas Tech QB Thomas Castellanos filed a lawsuit in Texas against the NCAA in an effort to regain his eligibility in time for Saturday's CFP game vs. Miami.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Tech",
+        "Castellanos",
+        "NCAA",
+        "CFP"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -32374,15 +32438,75 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 5,
       "sources_reporting": [
-        "Phys.org"
+        "ESPN"
       ],
-      "trend_accel": "+52%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Sports": [
+    },
+    {
+      "title": "Raptors lose Kawhi for at least 2 months after knee procedure",
+      "link": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
+      "source": "ESPN",
+      "timestamp": "2026-12-17T18:47:41-05:00",
+      "score": 15,
+      "summary": "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Kawhi"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+      "link": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+      "source": "ESPN",
+      "timestamp": "2026-12-17T18:47:40-05:00",
+      "score": 17,
+      "summary": "No movement was made toward a deal to end the MLB lockout as the league and players' union held their final talks of the year.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "MLB"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Price stunned by Smith in huge first-round shock at Worlds",
       "link": "https://www.skysports.com/darts/news/12040/13624996/world-darts-championship-gerwyn-price-stunned-by-raymond-smith-in-first-round-as-stephen-bunting-defeats-motomu-sakai",
@@ -38667,6 +38791,89 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "\u2018The Gilded Age\u2019 Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO",
+      "link": "https://deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696/",
+      "source": "Deadline",
+      "timestamp": "2026-12-17T23:50:09+00:00",
+      "score": 15,
+      "summary": "The Gilded Age is destined to end its hot fourth season with a bang as the finale is all but certain to set another viewership record. The HBO period drama set the stage for that by logging another series high for the penultimate episode, \u201cVive la R\u00e9volution!\u201d With multiple st...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Gilded",
+        "Age",
+        "Hits",
+        "Another",
+        "Series",
+        "High",
+        "Viewership",
+        "Ahead",
+        "Season",
+        "Finale",
+        "HBO"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Watch Elton John Bring Out Lola Young for Surprise \u2018Don\u2019t Go Breaking My Heart\u2019 Duet in London",
+      "link": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
+      "source": "Rolling Stone",
+      "timestamp": "2026-12-17T23:47:11+00:00",
+      "score": 12,
+      "summary": "The Rocket Man, an early champion of the \u201cMessy\u201d singer, welcomed Young onstage during his Spotify Billion Club concert",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Elton",
+        "John",
+        "Bring",
+        "Out",
+        "Lola",
+        "Young",
+        "Surprise",
+        "Dont",
+        "Breaking",
+        "Heart",
+        "Duet",
+        "London"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Rolling Stone"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
     {
       "title": "\u2018Dune 3\u2019 Cast Guide: All the New and Returning Characters on Arrakis",
       "link": "https://variety.com/lists/dune-3-cast-part-three/",
@@ -46581,84 +46788,6 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Donald Kaufman Has Died. He Created Paint Colors You Couldn\u2019t Pin Down.",
-      "link": "https://www.nytimes.com/2026/12/16/arts/design/donald-kaufman-dead.html",
-      "source": "NYT",
-      "timestamp": "2026-12-16T22:06:00+00:00",
-      "score": 14,
-      "summary": "While painting houses to survive as an artist, he was irked by the quality of commercial paint, so he mixed his own and fell into a new career. He was 90.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Kaufman",
-        "Has",
-        "Died",
-        "Created",
-        "Paint",
-        "Colors",
-        "You",
-        "Couldnt",
-        "Pin",
-        "Down"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Khloe Kardashian Reveals Kris Jenner's Christmas Eve Party Ultimatum",
-      "link": "https://www.eonline.com/news/1438885/why-kris-jenner-stopped-paying-for-kardashians-christmas-eve-party?cmpid=rss-syndicate-genericrss-us-top_stories",
-      "source": "E! News",
-      "timestamp": "2026-12-16T22:06:00+00:00",
-      "score": 12,
-      "summary": "Kris Jenner might raise billionaires, but she\u2019s not made of money. Ahead of the Kardashian family\u2019s annual Christmas Eve bash, Khloe Kardashian revealed why the matriarch stopped forking over...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Kardashian",
-        "Reveals",
-        "Kris",
-        "Jenners",
-        "Christmas",
-        "Eve",
-        "Party",
-        "Ultimatum"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "E! News"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -51230,6 +51359,70 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.9 - 11 km WNW of Parkfield, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479951",
+      "source": "USGS",
+      "timestamp": "2026-12-18T00:01:35.829000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-17 23:59:57 UTC2026-12-17 23:59:57 UTC at epicenterLocation35.955\u00b0N 120.537\u00b0WDepth8.74 km (5.43 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Parkfield"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.0 - 2 km S of Loma Linda, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591648",
+      "source": "USGS",
+      "timestamp": "2026-12-17T23:57:06.165000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-17 23:53:40 UTC2026-12-17 23:53:40 UTC at epicenterLocation34.034\u00b0N 117.259\u00b0WDepth4.78 km (2.97 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Loma",
+        "Linda"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.2 - 67 km ENE of Tonopah, Nevada",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928351",
@@ -57817,71 +58010,6 @@
         "USGS"
       ],
       "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.3 - 7 km SSW of Funny River, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywfygl",
-      "source": "USGS",
-      "timestamp": "2026-12-16T21:09:55.702000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-16 21:08:29 UTC2026-12-16 21:08:29 UTC at epicenterLocation60.442\u00b0N 150.842\u00b0WDepth17.10 km (10.63 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSW",
-        "Funny",
-        "River",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.5 - 10 km NW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479206",
-      "source": "USGS",
-      "timestamp": "2026-12-16T20:51:08.060000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-16 20:49:31 UTC2026-12-16 20:49:31 UTC at epicenterLocation38.842\u00b0N 122.836\u00b0WDepth1.30 km (0.81 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
       "heat_level": "LOW"
     }
   ]
