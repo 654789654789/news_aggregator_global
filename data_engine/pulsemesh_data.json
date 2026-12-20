@@ -1798,7 +1798,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.2,
+      "trend_score": 11.1,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -1808,7 +1808,7 @@
         "Reuters",
         "The Hill"
       ],
-      "trend_accel": "+89%",
+      "trend_accel": "+88%",
       "heat_level": "CRITICAL"
     },
     {
@@ -13094,6 +13094,42 @@
   ],
   "World": [
     {
+      "title": "A Deadly Virus Nears a Megacity",
+      "link": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+      "source": "NYT",
+      "timestamp": "2026-12-20T20:22:25+00:00",
+      "score": 12,
+      "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Bio-Security"
+      ],
+      "entities": [
+        "Deadly",
+        "Virus",
+        "Nears",
+        "Megacity"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Live: ASX set to gain as Wall Street rally rolls on",
       "link": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
       "source": "ABC Australia",
@@ -15541,7 +15577,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.3,
+      "trend_score": 11.2,
       "source_count": 16,
       "sources_reporting": [
         "ABC Australia",
@@ -19584,23 +19620,25 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-      "link": "https://www.thehindu.com/news/international/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping/article71835267.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-19T19:03:00+05:30",
+      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-20T20:24:42+00:00",
       "score": 12,
-      "summary": "The country has \u200cbeen on high alert ever since scenes of street violence on October 17 shocked the nation, sparking a debate \u200cabout police shortcomings and a lack of foresight",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Newspaper",
+      "summary": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Christmas"
+        "Starship"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19611,13 +19649,11 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "The Hindu"
+        "CNBC"
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
@@ -26217,24 +26253,25 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
-      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-17T21:23:28+00:00",
-      "score": 12,
-      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-20T15:30:01-05:00",
+      "score": 14,
+      "summary": "Every year, astronomers use observatories in space to discover hundreds of exoplanets\u2014planets outside our solar system. But on Dec. 2, 2026, something special happened.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Council",
-        "Amazons"
+        "Gaia"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26243,15 +26280,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "CNBC"
+        "Phys.org"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "Marine invertebrates offer clues to fertility and aging",
       "link": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
@@ -32342,39 +32377,6 @@
         "Phys.org"
       ],
       "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Runoff from eight-day Boyle Heights warehouse fire drove a brief bacterial surge in LA River",
-      "link": "https://phys.org/news/2026-12-runoff-day-boyle-heights-warehouse.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T09:40:05-05:00",
-      "score": 12,
-      "summary": "In mid-June, when a fire broke out in a Lineage refrigerated food-storage warehouse in the Boyle Heights neighborhood of Los Angeles, the smoke and rancid smell of rotting food were top of mind for many Angelenos. But over the course of the eight-day fire, citizen scientists t...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Boyle",
-        "Heights",
-        "River"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -39113,6 +39115,127 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "\u2018Avengers: Doomsday\u2019 Box Office: All the Records Smashed in Opening Weekend",
+      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+      "source": "Variety",
+      "timestamp": "2026-12-20T20:22:12+00:00",
+      "score": 12,
+      "summary": "Marvel is once again flexing its box office dominance. \u201cAvengers: Doomsday\u201d has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for \u201cAvengers: Doo...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Doomsday",
+        "Box",
+        "Office",
+        "All",
+        "Records",
+        "Smashed",
+        "Opening",
+        "Weekend"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Denis Villeneuve Says He Doesn\u2019t \u201cJudge Filmmakers\u201d Using AI, But Didn\u2019t Use Technology in \u2018Dune\u2019 Films",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
+      "source": "THR",
+      "timestamp": "2026-12-20T20:18:16+00:00",
+      "score": 14,
+      "summary": "\"As long as it is a tool, an extension of human creativity, that\u2019s OK. But if it replaces human creativity, then there\u2019s a problem,\" the filmmaker said.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Villeneuve",
+        "Says",
+        "Doesnt",
+        "Judge",
+        "Filmmakers",
+        "Using",
+        "But",
+        "Didnt",
+        "Use",
+        "Technology",
+        "Dune",
+        "Films"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Timoth\u00e9e Chalamet\u2019s Anti-AI \u2018SNL\u2019 Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is \u2018100% Correct\u2019",
+      "link": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
+      "source": "Variety",
+      "timestamp": "2026-12-20T20:17:19+00:00",
+      "score": 17,
+      "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timoth\u00e9e Chalamet\u2019s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final \u201cSaturday Night Live\u201d episode of the y...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Chalamets",
+        "AntiAI",
+        "SNL",
+        "Speech",
+        "Praised",
+        "Elizabeth",
+        "Warren",
+        "Chuck",
+        "Schumer",
+        "More",
+        "Correct"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Annie Potts Asks Why California Govt \u201cNot Helping Out More\u201d Amid Production Exodus, Points To \u2018Young Sheldon\u2019 Workers \u201cDriving Ubers\u201d",
       "link": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/",
@@ -47082,123 +47205,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Watermelon Pictures Takes North America For Naveen Chaubal\u2019s Iraqi-American Cross-Culture Doc \u2018Pinball\u2019",
-      "link": "https://deadline.com/2026/12/watermelon-pictures-north-america-naveen-chaubal-pinball-1237253387/",
-      "source": "Deadline",
-      "timestamp": "2026-12-18T15:15:00+00:00",
-      "score": 12,
-      "summary": "EXCLUSIVE: Watermelon Pictures has acquired North American rights to Pinball, the award-winning feature documentary from director Naveen Chaubal and producer Bryn Silverman. The intimate coming-of-age portrait follows a young Iraqi refugee navigating the complexities of adulth...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Pictures",
-        "Takes",
-        "North",
-        "America",
-        "Naveen",
-        "Chaubals",
-        "IraqiAmerican",
-        "CrossCulture",
-        "Doc",
-        "Pinball"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "NBA Star Fred VanVleet Launching \u201cHouse Money\u201d Creative and Entertainment Agency",
-      "link": "https://www.hollywoodreporter.com/business/business-news/nba-star-fred-vanvleet-house-money-brand-content-agency-1236780029/",
-      "source": "THR",
-      "timestamp": "2026-12-18T15:08:16+00:00",
-      "score": 14,
-      "summary": "VanVleet, who is also president of the NBA Players Association, will develop content with athletes, entertainers, and brands.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Star",
-        "Fred",
-        "VanVleet",
-        "Launching",
-        "House",
-        "Money",
-        "Creative",
-        "Entertainment",
-        "Agency"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Sex Pistols Cancel London Concerts Following Steve Jones\u2019 Hospitalization",
-      "link": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/",
-      "source": "Rolling Stone",
-      "timestamp": "2026-12-18T15:05:15+00:00",
-      "score": 12,
-      "summary": "Guitarist's \"doctor has told him to rest for seven to 10 days, which means that he will now not be able to perform\"",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Pistols",
-        "Cancel",
-        "London",
-        "Concerts",
-        "Following",
-        "Steve",
-        "Jones",
-        "Hospitalization"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Rolling Stone"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -51400,6 +51406,104 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 2.6 - 79 km WNW of Kalaoa, Hawaii",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087227",
+      "source": "USGS",
+      "timestamp": "2026-12-20T20:30:05.350000+00:00",
+      "score": 17,
+      "summary": "Time2026-12-20 20:26:09 UTC2026-12-20 20:26:09 UTC at epicenterLocation19.964\u00b0N 156.698\u00b0WDepth1.12 km (0.70 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Kalaoa",
+        "Hawaii"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Green forest fire notification in Nigeria",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034679",
+      "source": "GDACS",
+      "timestamp": "2026-12-20T20:22:01+00:00",
+      "score": 12,
+      "summary": "On 12/12/2026, a forest fire started in Nigeria, until 20/12/2026.",
+      "country": "Nigeria",
+      "region": "Africa",
+      "source_type": "International Monitoring",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Nigeria"
+      ],
+      "severity_score": 4,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "GDACS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Green forest fire notification in Central African Republic, Sudan",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
+      "source": "GDACS",
+      "timestamp": "2026-12-20T20:21:03+00:00",
+      "score": 12,
+      "summary": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 19/12/2026.",
+      "country": "EU",
+      "region": "Europe",
+      "source_type": "International Monitoring",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Central",
+        "African",
+        "Republic",
+        "Sudan"
+      ],
+      "severity_score": 4,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "GDACS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 0.7 - 82 km NNW of Karluk, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdofud",
@@ -57778,103 +57882,6 @@
         "WSW",
         "Manhattan",
         "Beach"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 4.4 - 271 km ESE of Attu Station, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7au",
-      "source": "USGS",
-      "timestamp": "2026-12-19T17:30:03.040000+00:00",
-      "score": 15,
-      "summary": "ShakeMap - IIITime2026-12-19 17:08:49 UTC2026-12-19 17:08:49 UTC at epicenterLocation51.640\u00b0N 176.649\u00b0EDepth10.00 km (6.21 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ESE",
-        "Attu",
-        "Station",
-        "Alaska"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.7 - 10 km ENE of Cayucos, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480686",
-      "source": "USGS",
-      "timestamp": "2026-12-19T17:27:59.287000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-19 17:26:23 UTC2026-12-19 17:26:23 UTC at epicenterLocation35.484\u00b0N 120.790\u00b0WDepth7.56 km (4.70 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ENE",
-        "Cayucos"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.8 - 6 km S of Pearblossom, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592384",
-      "source": "USGS",
-      "timestamp": "2026-12-19T17:25:32.109000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-19 17:22:08 UTC2026-12-19 17:22:08 UTC at epicenterLocation34.452\u00b0N 117.922\u00b0WDepth8.23 km (5.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Pearblossom"
       ],
       "severity_score": 3,
       "alert_level": "low",
