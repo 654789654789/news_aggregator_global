@@ -34026,7 +34026,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.9,
+      "trend_score": 7.8,
       "source_count": 10,
       "sources_reporting": [
         "AP",
@@ -51400,6 +51400,39 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 2.1 - 59 km NNE of Petersville, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdvjwa",
+      "source": "USGS",
+      "timestamp": "2026-12-20T23:52:32.273000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-20 23:49:14 UTC2026-12-20 23:49:14 UTC at epicenterLocation62.984\u00b0N 150.272\u00b0WDepth7.70 km (4.78 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "NNE",
+        "Petersville",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 2.3 - 16 km SE of Waimea, Hawaii",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087277",
       "source": "USGS",
@@ -57867,38 +57900,6 @@
         "USGS"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.2 - 11 km SW of Morongo Valley, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592456",
-      "source": "USGS",
-      "timestamp": "2026-12-19T20:31:26.849000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-19 20:29:21 UTC2026-12-19 20:29:21 UTC at epicenterLocation33.973\u00b0N 116.658\u00b0WDepth9.90 km (6.15 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Morongo",
-        "Valley"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
       "heat_level": "LOW"
     }
   ]
