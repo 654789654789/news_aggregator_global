@@ -4449,7 +4449,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.9,
+      "trend_score": 10.8,
       "source_count": 14,
       "sources_reporting": [
         "AP",
@@ -13090,6 +13090,38 @@
   ],
   "World": [
     {
+      "title": "'This is a Test match': Ponting slams fielder for wearing training cap",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/this-is-a-test-match-ricky-ponting-slams-substitute-fielder-for-wearing-training-cap/articleshow/136907888.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-21T07:06:57+05:30",
+      "score": 14,
+      "summary": "First, Ricky Ponting questioned Australia's decision to send a reserve fielder onto the ground instead of a member of the playing squad. He then took aim at substitute fielder Hanno Jacobs for taking the field wearing a training cap.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Test",
+        "Ponting"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+42%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Alleged mistreatment of Tasmanian racing animals referred for investigation",
       "link": "https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436",
       "source": "ABC Australia",
@@ -14383,14 +14415,20 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
+      "trending": true,
+      "trend_score": 10.9,
+      "source_count": 16,
       "sources_reporting": [
+        "ABC Australia",
+        "AP",
+        "BBC",
+        "NHK",
+        "NPR",
+        "NYT",
         "PBS"
       ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
+      "trend_accel": "+80%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
@@ -16367,8 +16405,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 11.2,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "ABC Australia",
@@ -19553,29 +19591,24 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
-      "link": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-19T22:22:57+05:30",
-      "score": 17,
-      "summary": "The President\u2019s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
-      "country": "Russia",
-      "region": "Europe",
-      "source_type": "Newspaper",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-21T01:35:58+00:00",
+      "score": 14,
+      "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "President",
-        "Russia",
-        "Black",
-        "Sea"
-      ],
+      "topic_tags": [],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -19583,20 +19616,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 12,
+      "source_count": 5,
       "sources_reporting": [
-        "ABC Australia",
-        "BBC",
-        "Bloomberg",
-        "Reuters",
-        "The Hindu",
-        "Times of India"
+        "CNBC"
       ],
-      "trend_accel": "+89%",
-      "heat_level": "CRITICAL"
-    }
-  ],
-  "Business": [
+      "trend_accel": "+58%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Soybeans rise for 4th session on Brazilian weather, demand",
       "link": "https://www.livemint.com/market/soybeans-rise-for-4th-session-on-brazilian-weather-demand-11797816445941.html",
@@ -26208,37 +26234,6 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-17T23:20:27+00:00",
-      "score": 17,
-      "summary": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound CNBCStock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally Yahoo FinanceTech Futures Fall On Micron After Nvidia Leads Another Big Rally Investor's Business DailyWall Stree...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Nasdaq"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
@@ -28871,7 +28866,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 7.1,
+      "trend_score": 7.0,
       "source_count": 10,
       "sources_reporting": [
         "AP",
