@@ -1,6 +1,40 @@
 {
   "Politics": [
     {
+      "title": "Slotkin accuses Trump of sidestepping congressional oversight on $6 billion arms sale to Israel",
+      "link": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales/",
+      "source": "The Hill",
+      "timestamp": "2026-12-21T21:21:52+00:00",
+      "score": 15,
+      "summary": "Sen. Elissa Slotkin (D-Mich.) went after President Trump for a reported $6 billion in arms sales to Israel, saying \u201cno President should be bypassing Congress to arm another government.\u201d \u201cI oppose President Trump\u2019s decision to steamroll Congress\u2019s oversight role by sending $6 b...",
+      "country": "Israel",
+      "region": "Middle East",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Trump",
+        "Israel"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "White House says proposed health insurance rule could cut small business premiums by 16 percent",
       "link": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/",
       "source": "The Hill",
@@ -6546,27 +6580,25 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Scott says he\u2019s unsure Lutnick gave \u2018the whole truth\u2019 in Senate Banking testimony",
-      "link": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/",
-      "source": "The Hill",
-      "timestamp": "2026-12-20T19:01:07+00:00",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-21T21:31:09+00:00",
       "score": 12,
-      "summary": "Senate Banking Committee Chair Tim Scott (R-S.C.) said Sunday that he was unsure Commerce Secretary Howard Lutnick offered \u201cthe whole truth\u201d in his recent hearing before the committee. \u201cDid you think Secretary Lutnick was being truthful, senator?\u201d NBC News\u2019s Kristen Welker ask...",
+      "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along w...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Lutnick",
-        "Senate",
-        "Banking"
+        "Auto"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6575,15 +6607,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "The Hill"
+        "TechCrunch"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+50%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
       "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
@@ -13041,26 +13071,27 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Soundcore\u2019s excellent Liberty 5 Pro are matching their Black Friday low",
-      "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-      "source": "Verge",
-      "timestamp": "2026-12-15T14:04:36-05:00",
-      "score": 15,
-      "summary": "If you\u2019re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, an...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
+      "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+      "link": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-22T02:57:56+05:30",
+      "score": 12,
+      "summary": "On Saturday, the UNSC recommended senior UN official Catherine Pollard as interim-SG for two months afterafter another inconclusive meeting on the issue taken up by UNSC members on the sidelines of G-20",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Liberty",
-        "Pro",
-        "Black",
-        "Friday"
+        "Council",
+        "Catherine",
+        "Pollard"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13069,15 +13100,109 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 4,
       "sources_reporting": [
-        "Verge"
+        "The Hindu"
       ],
-      "trend_accel": "+52%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Woman blocks parking space leased for 99 years; court orders $18,629 in fees",
+      "link": "https://timesofindia.indiatimes.com/world/us/an-ohio-condo-buyer-blocked-a-neighbours-parking-space-held-under-a-99-year-lease-signed-in-1979-and-an-appeals-court-has-upheld-the-lease-which-runs-to-2078-and-ordered-her-to-pay-18629-in-fees/articleshow/136914618.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-22T02:57:00+05:30",
+      "score": 13,
+      "summary": "An Ohio woman who blocked her neighbour from using a parking space has lost her legal battle after an appeals court upheld a 99-year lease signed in 1979. The agreement gives the neighbour's trust rights to the space until 2078. The court also upheld an order requiring the con...",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "South Africa border plans take shape",
+      "link": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+      "source": "France24",
+      "timestamp": "2026-12-21T21:20:22+00:00",
+      "score": 12,
+      "summary": "In tonight's edition, Pretoria unveils where the first border facilities for processing refugees will be. Also, the final countdown to the elections comes as Nigeria observes public holidays for Christmas and for the New Year. And it's extra everything in Lagos, as the annual ...",
+      "country": "South Africa",
+      "region": "Africa",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Africa"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "France24"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+      "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+      "source": "France24",
+      "timestamp": "2026-12-21T21:18:17+00:00",
+      "score": 12,
+      "summary": "Strategic intelligence signal ingested from France24.",
+      "country": "France",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Council",
+        "Guyanas",
+        "Catherine",
+        "Pollard"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "France24"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Green run-out 'changed the momentum' leading to famous NZ win",
       "link": "https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536",
@@ -19447,147 +19572,6 @@
         "BBC"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "'We must remain in control': Mohan Bhagwat flags AI risks, calls for responsible use",
-      "link": "https://timesofindia.indiatimes.com/india/we-must-remain-in-control-mohan-bhagwat-flags-ai-risks-calls-for-responsible-use/articleshow/136900793.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-20T22:31:26+05:30",
-      "score": 14,
-      "summary": "Strategic intelligence signal ingested from Times of India.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Mohan",
-        "Bhagwat"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Times of India"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-20T22:27:46+05:30",
-      "score": 12,
-      "summary": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Senate",
-        "Nvidia"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "source": "NYT",
-      "timestamp": "2026-12-20T16:54:43+00:00",
-      "score": 14,
-      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "country": "Ukraine",
-      "region": "Europe",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military",
-        "Geopolitics"
-      ],
-      "entities": [
-        "Launches",
-        "Fresh",
-        "Strikes",
-        "Key",
-        "Crimean",
-        "Bridge"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 11,
-      "sources_reporting": [
-        "BBC",
-        "BBC",
-        "NPR",
-        "NYT",
-        "Reuters",
-        "The Hindu"
-      ],
-      "trend_accel": "+83%",
-      "heat_level": "CRITICAL"
-    },
-    {
-      "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges \u2018massacre\u2019",
-      "link": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-20T22:21:04+05:30",
-      "score": 15,
-      "summary": "Strategic intelligence signal ingested from The Hindu.",
-      "country": "Bangladesh",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
-      "entities": [
-        "Hasina"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -26288,6 +26272,127 @@
   ],
   "Science": [
     {
+      "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
+      "link": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T16:30:02-05:00",
+      "score": 17,
+      "summary": "Producing fuels and chemicals with renewable electricity could help reduce our dependence on fossil fuels. One way to do this is through electrolysis, a process that uses electricity to drive chemical reactions.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Researchers to the rescue: 3 ways to help kids manage big feelings and avoid holiday meltdowns",
+      "link": "https://phys.org/news/2026-12-ways-kids-big-holiday-meltdowns.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T16:20:05-05:00",
+      "score": 8,
+      "summary": "The holiday season is filled with excitement and anticipation, but for many families, it also comes with tears, tantrums and emotional meltdowns. Changes in routine, later bedtimes, busy family gatherings and high expectations around gifts and holiday activities can all add up...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 8.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Protein-driven heat response in plants could bolster crop production",
+      "link": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T16:20:03-05:00",
+      "score": 10,
+      "summary": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condensation with the he...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "SpaceX Starship Flight 16 live updates: LIFTOFF! SpaceX launches Starship Flight 1, catches 1st stage booster",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZi1reVBMaUVMYmx1VmhlU2l0cjdTMWZlSVlkUHprbE1jMXpwbHlKWkpieS1yN0JxbmlZdXhzd05zYjluaHI2REtVMk80cXVSYnVrb2UtLVEwbTl1WWpobFNZak9XdVNsM1I1Nm9LMnIyWEpKWm52WXltUUszUFdha1JkX2JkMjFEMHhpa0hKSXJYbWZQODVqelI2NTE4Y1h1MFB0em5PYXo5dXk0VUsyZjR2TUN2RjY5RlRJeVBVM253UVJO?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-21T21:19:53+00:00",
+      "score": 15,
+      "summary": "SpaceX Starship Flight 16 live updates: LIFTOFF! SpaceX launches Starship Flight 1, catches 1st stage booster SpaceLive updates: SpaceX shoots for double catch in unprecedented Starship test flight CNNSpaceX launches 16th Starship, aiming for first 'tower-catch' of entire vehi...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Starship",
+        "Flight",
+        "LIFTOFF",
+        "SpaceX"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Google News"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
       "link": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
       "source": "Phys.org",
@@ -32325,125 +32430,6 @@
         "Phys.org"
       ],
       "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
-      "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T19:40:06-05:00",
-      "score": 10,
-      "summary": "In December 2026, astronomers claimed the detection of three exomoons\u2014moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Some Twitch chats resemble Joyce's streams of consciousness",
-      "link": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T19:40:04-05:00",
-      "score": 12,
-      "summary": "Conversations in some live-stream chats exhibit a hidden statistical order similar to patterns previously observed in literary works employing the stream-of-consciousness technique. Polish theoretical physicists made this surprising discovery using multifractal analysis. The r...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Twitch",
-        "Joyces"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "FDA approves first blood test to detect over 50 cancers\u2014but caveats about its effectiveness remain",
-      "link": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T19:20:03-05:00",
-      "score": 15,
-      "summary": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear\u2014as is the case for the Galleri test, by the biotech company GRAIL\u2014it might seem like society has a holy grail of modern medicine at its fing...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Conversational AI tool makes it easier to learn what proteins do",
-      "link": "https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T19:20:01-05:00",
-      "score": 14,
-      "summary": "A team led by engineers at the University of California San Diego has developed an artificial intelligence tool that can predict and explain what proteins do in everyday language, as well as suggest biological roles that may not have been previously documented.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ],
@@ -39203,6 +39189,87 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Alan Tudyk, \u2018Yellowjackets\u2019 Star Sarah Desjardins Wrap On Horror Thriller \u2018Taste\u2019",
+      "link": "https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/",
+      "source": "Deadline",
+      "timestamp": "2026-12-21T21:30:00+00:00",
+      "score": 12,
+      "summary": "EXCLUSIVE: Alan Tudyk (Andor), Sarah Desjardins (Yellowjackets) and Aidan Alexander (Monster) have wrapped production on Taste, a new horror thriller from Three Legends Entertainment. Written by Dave Cohen (No One Lives) and directed by Dan Allen (Bambi: The Reckoning), Taste ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Tudyk",
+        "Yellowjackets",
+        "Star",
+        "Sarah",
+        "Desjardins",
+        "Wrap",
+        "Horror",
+        "Thriller",
+        "Taste"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Elon Musk Is Hiding Engagement Numbers on X and \u201cYou Really Won\u2019t Like\u201d What He\u2019s Doing Next",
+      "link": "https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/",
+      "source": "THR",
+      "timestamp": "2026-12-21T21:19:42+00:00",
+      "score": 12,
+      "summary": "The platform's owner says post quality \"is all that should matter,\" but critics see less transparency.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Musk",
+        "Hiding",
+        "Engagement",
+        "Numbers",
+        "You",
+        "Really",
+        "Wont",
+        "Like",
+        "What",
+        "Hes",
+        "Doing",
+        "Next"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Tom Holland Bashes \u2018Spider-Man: Brand New Day\u2019 Test Screenings for Making the Movie \u2018Horrendous\u2019",
       "link": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
@@ -47317,88 +47384,6 @@
       ],
       "trend_accel": "+83%",
       "heat_level": "CRITICAL"
-    },
-    {
-      "title": "\u2018Dune 3\u2019 China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled \u2013 Update",
-      "link": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
-      "source": "Deadline",
-      "timestamp": "2026-12-19T16:09:00+00:00",
-      "score": 15,
-      "summary": "UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic\u2019s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press activities on Monday and Tuesday. This comes in the wake of China\u2019s film authoriti...",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "China",
-        "Controversy",
-        "Denis",
-        "Villeneuve",
-        "Longer",
-        "Traveling",
-        "Beijing",
-        "Premiere",
-        "Press",
-        "Are",
-        "Canceled",
-        "Update"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Sandra Bullock Rules: \u2018While You Were Sleeping\u2019 Is A Christmas Movie",
-      "link": "https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/",
-      "source": "Deadline",
-      "timestamp": "2026-12-19T15:59:28+00:00",
-      "score": 12,
-      "summary": "Ghosts of Die Hard debates past? The \u201cis it a Christmas movie or is it not\u201d debate has engulfed While You Were Sleeping, the 1995 PG-rated rom-com starring Sandra Bullock and Bill Pullman. In case you need a refresher: Directed Jon Turteltaub\u2019s While You Were Sleeping starred ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bullock",
-        "Rules",
-        "While",
-        "You",
-        "Were",
-        "Sleeping",
-        "Christmas",
-        "Movie"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -51692,6 +51677,103 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 2.1 - 12 km ESE of Whittier, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmslk",
+      "source": "USGS",
+      "timestamp": "2026-12-21T21:30:52.807000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 21:28:34 UTC2026-12-21 21:28:34 UTC at epicenterLocation60.741\u00b0N 148.472\u00b0WDepth11.70 km (7.27 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ESE",
+        "Whittier",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+58%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.7 - 40 km NE of Chase, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmqnl",
+      "source": "USGS",
+      "timestamp": "2026-12-21T21:27:41.797000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 21:26:20 UTC2026-12-21 21:26:20 UTC at epicenterLocation62.681\u00b0N 149.485\u00b0WDepth19.00 km (11.81 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Chase",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+58%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.8 - 4 km S of P\u0101hala, Hawaii",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087737",
+      "source": "USGS",
+      "timestamp": "2026-12-21T21:23:44.310000+00:00",
+      "score": 17,
+      "summary": "Time2026-12-21 21:20:09 UTC2026-12-21 21:20:09 UTC at epicenterLocation19.164\u00b0N 155.479\u00b0WDepth31.68 km (19.69 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Phala",
+        "Hawaii"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.7 - 92 km NW of Yakutat, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmczm",
@@ -58148,102 +58230,6 @@
         "USGS"
       ],
       "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.9 - 4 km NNW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481286",
-      "source": "USGS",
-      "timestamp": "2026-12-20T19:13:14.491000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 19:11:40 UTC2026-12-20 19:11:40 UTC at epicenterLocation38.809\u00b0N 122.773\u00b0WDepth1.41 km (0.88 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.5 - 40 km WNW of Ninilchik, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdlzkw",
-      "source": "USGS",
-      "timestamp": "2026-12-20T19:10:33.117000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 19:07:19 UTC2026-12-20 19:07:19 UTC at epicenterLocation60.229\u00b0N 152.298\u00b0WDepth97.90 km (60.83 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WNW",
-        "Ninilchik",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.0 - 14 km N of Delta, B.C., MX",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592816",
-      "source": "USGS",
-      "timestamp": "2026-12-20T18:52:33.042000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 18:49:00 UTC2026-12-20 18:49:00 UTC at epicenterLocation32.479\u00b0N 115.204\u00b0WDepth12.24 km (7.61 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Delta"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
       "heat_level": "LOW"
     }
   ]
