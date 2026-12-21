@@ -12780,7 +12780,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.7,
+      "trend_score": 8.6,
       "source_count": 11,
       "sources_reporting": [
         "Guardian",
@@ -13078,6 +13078,37 @@
     }
   ],
   "World": [
+    {
+      "title": "Man admits to killing woman who disappeared 24 years ago",
+      "link": "https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-21T02:17:45+00:00",
+      "score": 13,
+      "summary": "John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Bio-Security"
+      ],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
       "link": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
@@ -19518,29 +19549,24 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Romania blames Russia for Black Sea drone strikes on ships",
-      "link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-19T18:51:13+00:00",
-      "score": 12,
-      "summary": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
-      "country": "Russia",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "title": "Indian shares may rise early; analysts expect further consolidation",
+      "link": "https://www.livemint.com/market/stock-market-news/indian-shares-may-rise-early-analysts-expect-further-consolidation-11797819974998.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-21T07:58:07+05:30",
+      "score": 10,
+      "summary": "The GIFT Nifty futures traded at 25,809 points at 7:51 a.m. IST, indicating a positive start for the benchmark Nifty 50, which closed at 25,428.55 on Friday.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Military",
-        "Geopolitics"
-      ],
-      "entities": [
-        "Russia",
-        "Black",
-        "Sea"
-      ],
+      "topic_tags": [],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -19548,15 +19574,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "ABC Australia"
+        "Livemint"
       ],
-      "trend_accel": "+54%",
+      "trend_accel": "+44%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
       "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
@@ -26165,23 +26189,33 @@
       ],
       "trend_accel": "+53%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-17T23:38:20+00:00",
-      "score": 14,
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
-      "country": "Japan",
-      "region": "East Asia",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
+      "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
+      "link": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html",
+      "source": "NYT",
+      "timestamp": "2026-12-21T02:17:28+00:00",
+      "score": 12,
+      "summary": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the \u201cfather of heart failure\u201d for his work that revolutionized cardiovascular care.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "BOJ"
+        "Jay",
+        "Cohn",
+        "Inventor",
+        "Only",
+        "RaceSpecific",
+        "Drug",
+        "Approved",
+        "Has",
+        "Died"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -26190,15 +26224,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "CNBC"
+        "NYT"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "US braces for storm that could bring Christmas travel disruption",
       "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
@@ -32290,40 +32322,6 @@
         "Phys.org"
       ],
       "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel",
-      "link": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T10:20:04-05:00",
-      "score": 15,
-      "summary": "Archaeologists have uncovered two rare, approximately 1,000-year-old ceramic \"magic bowls\" in Ramla, marking the first discovery of their kind in a scientific archaeological excavation in Israel. Dating to the Abbasid period (eighth through 10th centuries CE), the bowls featur...",
-      "country": "Israel",
-      "region": "Middle East",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Ramla",
-        "Israel"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
       "heat_level": "LOW"
     }
   ],
@@ -42947,7 +42945,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.7,
+      "trend_score": 10.6,
       "source_count": 15,
       "sources_reporting": [
         "BBC",
