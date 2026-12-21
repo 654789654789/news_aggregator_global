@@ -1,6 +1,77 @@
 {
   "Politics": [
     {
+      "title": "Frankie Valli, legendary Four Seasons frontman, dies at 92",
+      "link": "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
+      "source": "The Hill",
+      "timestamp": "2026-12-21T18:56:20+00:00",
+      "score": 15,
+      "summary": "\"There will never be another Frankie Valli,\" the singer's family wrote.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Valli",
+        "Four",
+        "Seasons"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 9.1,
+      "source_count": 13,
+      "sources_reporting": [
+        "BBC",
+        "Guardian",
+        "NHK",
+        "PBS",
+        "The Hill"
+      ],
+      "trend_accel": "+75%",
+      "heat_level": "CRITICAL"
+    },
+    {
+      "title": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
+      "link": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+      "source": "PBS",
+      "timestamp": "2026-12-21T13:52:42-05:00",
+      "score": 12,
+      "summary": "Eisenkot plans to discuss the Gaza peace plan with Trump and aims to restore bipartisan U.S. support for Israel. He also emphasized the importance of dismantling Hamas.",
+      "country": "Israel",
+      "region": "Middle East",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "Gaza",
+        "Trump"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "PBS"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Trump admin proposes paying some married parents to stay home",
       "link": "https://thehill.com/homenews/administration/6295253-vance-push-stay-at-home-pay/",
       "source": "The Hill",
@@ -20,8 +91,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 11,
       "sources_reporting": [
         "AP",
@@ -1280,8 +1351,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "AP",
@@ -2995,14 +3066,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 9.1,
+      "source_count": 11,
       "sources_reporting": [
-        "PBS"
+        "AP",
+        "NHK",
+        "PBS",
+        "Reuters",
+        "The Hill"
       ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
+      "trend_accel": "+76%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "T.N. will not allow Karnataka to build dam at Mekedatu: Agriculture Minister",
@@ -6507,29 +6582,24 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Thomas Isaac criticises Keralam Higher Education Secretary over remarks on CET",
-      "link": "https://www.thehindu.com/news/national/kerala/thomas-isaac-criticises-keralam-higher-education-secretary-over-remarks-on-cet/article71838236.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-20T22:19:03+05:30",
-      "score": 12,
-      "summary": "Former Keralam Finance Minister demands that B. Ashok withdraw his remarks against College of Engineering Thiruvananthapuram or that Higher Education Minister Roji M. John take steps to remove him from the post",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "Verge",
+      "timestamp": "2026-12-21T14:00:00-05:00",
+      "score": 14,
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking it...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Isaac",
-        "Keralam",
-        "Higher",
-        "Education",
-        "Secretary",
-        "CET"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -6537,46 +6607,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 3,
       "sources_reporting": [
-        "The Hindu"
+        "Verge"
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
     },
-    {
-      "title": "West Bengal total electors stand at 6.85 crore in draft voter list",
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-20T22:08:23+05:30",
-      "score": 15,
-      "summary": "The figure is about 4 lakh higher than 6.81 crore \u2014 the total electorate in the State after the special intensive revision ahead of the Assembly election in April",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bengal"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -13048,24 +13085,24 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "source": "Verge",
-      "timestamp": "2026-12-15T13:12:17-05:00",
-      "score": 15,
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, s...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Families fear 'blanket' visitor visa refusals keeping them apart",
+      "link": "https://www.abc.net.au/news/2026-12-22/visitor-visas-refused-to-family-members-in-iran/107507564",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-21T18:54:03+00:00",
+      "score": 10,
+      "summary": "Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Lyria"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -13075,13 +13112,75 @@
       "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "Verge"
+        "ABC Australia"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "The hidden business of collecting and selling your personal data",
+      "link": "https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-21T18:51:02+00:00",
+      "score": 10,
+      "summary": "From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "The tiny part of Russia becoming a rising military threat for Europe",
+      "link": "https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-21T18:49:50+00:00",
+      "score": 12,
+      "summary": "A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.",
+      "country": "Russia",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military",
+        "Geopolitics"
+      ],
+      "entities": [
+        "Russia",
+        "Europe"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "ABC Australia"
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "The cowboys and girls taking on the Southern Hemisphere's largest rodeo",
       "link": "https://www.abc.net.au/news/2026-12-22/mount-isa-rodeo-dreams-qld-cowboys-bull-riders-belt-buckle/107510450",
@@ -14042,7 +14141,7 @@
       "language": "en",
       "breaking": true,
       "trending": true,
-      "trend_score": 10.5,
+      "trend_score": 10.4,
       "source_count": 13,
       "sources_reporting": [
         "ABC Australia",
@@ -19529,120 +19628,69 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Eisenkot Vows No \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
-      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-      "source": "NYT",
-      "timestamp": "2026-12-20T13:17:00+00:00",
+      "title": "Wall Street higher as investors eye AI, inflation risks",
+      "link": "https://www.livemint.com/market/wall-street-higher-as-investors-eye-ai-inflation-risks-11797879079746.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-22T00:21:19+05:30",
       "score": 14,
-      "summary": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Vows",
-        "Surrender",
-        "Israeli",
-        "Protests",
-        "Turn",
-        "Violent",
-        "Again"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 15,
-      "sources_reporting": [
-        "AP",
-        "BBC",
-        "BBC",
-        "Google News",
-        "NYT",
-        "Reuters"
-      ],
-      "trend_accel": "+81%",
-      "heat_level": "CRITICAL"
-    },
-    {
-      "title": "Asia Cup: IND U19 women follow seniors' stand, refuse trophy from PAK's Mohsin Naqvi",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/india-u19-women-follow-senior-teams-stand-refuse-trophy-from-mohsin-naqvi-after-asia-cup-victory/articleshow/136896781.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-20T18:41:21+05:30",
-      "score": 15,
-      "summary": "India completed a successful title defence with a 65-run victory over Sri Lanka at the ICC Academy Cricket Ground 2.",
+      "summary": "GLOBAL-MARKETS/ (WRAPUP 6):GLOBAL MARKETS-Wall Street higher as investors eye AI, inflation risks",
       "country": "India",
       "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Cup",
-        "IND",
-        "PAKs",
-        "Mohsin",
-        "Naqvi"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Times of India"
-      ],
-      "trend_accel": "+42%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Two killed in vehicle explosion near Iran's Tehran; probe on",
-      "link": "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-20T18:36:50+05:30",
-      "score": 12,
-      "summary": "Tasnim, a semi-official news agency, citing informed sources, said \u2060the incident had a security dimension and described the deaths \u200cas an assassination. It said the manager was a senior expert at the unnamed company",
-      "country": "Iran",
-      "region": "Middle East",
       "source_type": "Newspaper",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Irans",
-        "Tehran"
+        "Street"
       ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": true,
+      "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 2,
       "sources_reporting": [
-        "The Hindu"
+        "Livemint"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
+    {
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-21T18:50:52+00:00",
+      "score": 10,
+      "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
@@ -20719,7 +20767,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.5,
+      "trend_score": 9.4,
       "source_count": 14,
       "sources_reporting": [
         "BBC",
@@ -26274,28 +26322,24 @@
       ],
       "trend_accel": "+61%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-18T15:38:17+00:00",
-      "score": 17,
-      "summary": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings Yahoo FinanceSee more headlines & perspectives on Google News",
+      "title": "Air pollution linked to faster biological aging in women",
+      "link": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T14:00:09-05:00",
+      "score": 12,
+      "summary": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men. One possible explanation is that women experience greater exposure to air pollution, both outdoors and while cooking indoors, according to a study by Sw...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Dow",
-        "Nasdaq",
-        "Micron",
-        "Yahoo",
-        "Finance"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -26303,25 +26347,25 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "Google News"
+        "Phys.org"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+50%",
       "heat_level": "LOW"
     },
     {
-      "title": "Family offices butt heads as they try to boost headcount",
-      "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-18T15:38:13+00:00",
-      "score": 10,
-      "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "title": "Horseshoe crab with both male and female traits carried eggs and embryos in various stages of development",
+      "link": "https://phys.org/news/2026-12-horseshoe-crab-male-female-traits.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T14:00:04-05:00",
+      "score": 12,
+      "summary": "American horseshoe crabs normally have either male or female traits, with differences most notably in their claspers but also in the external genital openings, called gonopores. Female horseshoe crabs also usually have shells scratched up by males clinging to them with their c...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [],
@@ -26334,13 +26378,43 @@
       "trend_score": 0.0,
       "source_count": 5,
       "sources_reporting": [
-        "CNBC"
+        "Phys.org"
       ],
-      "trend_accel": "+60%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
+    {
+      "title": "Light offers a new way to control how semiconductors deform",
+      "link": "https://phys.org/news/2026-12-semiconductors-deform.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T13:50:01-05:00",
+      "score": 10,
+      "summary": "The strength of a solid is usually determined by its composition and internal structure. Once the material has been made, changing its strength on demand is difficult. However, scientists have long known that light can change the hardness of some semiconductors. Researchers at...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 6.9,
+      "source_count": 16,
+      "sources_reporting": [
+        "AP",
+        "Bloomberg",
+        "Guardian",
+        "Phys.org"
+      ],
+      "trend_accel": "+61%",
+      "heat_level": "HOT"
+    },
     {
       "title": "One AI dreams up next-generation quantum materials, while another screens them",
       "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
@@ -26421,8 +26495,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 6.9,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 16,
       "sources_reporting": [
         "BBC",
@@ -32417,93 +32491,6 @@
         "Phys.org"
       ],
       "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Supply chain cybersecurity and data risk at highest level in last three years",
-      "link": "https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T16:40:08-05:00",
-      "score": 12,
-      "summary": "The results of the Lehigh Business Supply Chain Risk Management Index for the first quarter of 2027 show cybersecurity and data risk reaching the highest reading of any supply chain risk category in the past three years.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "A blueprint for efficient organic glow-in-the-dark materials",
-      "link": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T16:40:06-05:00",
-      "score": 10,
-      "summary": "In emergency situations, glow-in-the-dark signs might just save your life, illuminating safe escape routes. These, currently, are usually made with inorganic glow-in-the-dark paints containing rare earth elements, often mined and extracted at high expense and with significant ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Social spiders defy expectations by mutating half as fast as their solitary cousins",
-      "link": "https://phys.org/news/2026-12-social-spiders-defy-mutating-fast.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T16:30:01-05:00",
-      "score": 10,
-      "summary": "When a spider species takes up social life, its genome puts on the brakes. An international team led by researchers at Aarhus University has measured how often new mutations arise in seven species of Stegodyphus spiders\u2014three social and four solitary close relatives\u2014and found ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+48%",
       "heat_level": "LOW"
     }
   ],
@@ -39263,6 +39250,125 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "\u2018Dungeon Crawler Carl\u2019 Movie in the Works From Taika Waititi, Universal to Join Peacock Series",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/",
+      "source": "THR",
+      "timestamp": "2026-12-21T19:00:54+00:00",
+      "score": 14,
+      "summary": "The studio is developing a feature in tandem with the television project from Seth MacFarlane that adapts Matt Dinniman's books.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Crawler",
+        "Carl",
+        "Movie",
+        "Works",
+        "Taika",
+        "Waititi",
+        "Universal",
+        "Join",
+        "Peacock",
+        "Series"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
+      "link": "https://www.hollywoodreporter.com/business/business-news/skydance-reorganizes-legal-department-ai-adoption-agenda-1236781442/",
+      "source": "THR",
+      "timestamp": "2026-12-21T19:00:00+00:00",
+      "score": 14,
+      "summary": "The reshuffle brings together Paramount and Warner Bros. Discovery executives, with new positions overseeing AI transformation and utilization of the technology across the production pipeline.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Reorganizes",
+        "Legal",
+        "Department",
+        "Puts",
+        "Adoption",
+        "Agenda"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "\u2018Titanique\u2019: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera",
+      "link": "https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/",
+      "source": "Deadline",
+      "timestamp": "2026-12-21T18:52:40+00:00",
+      "score": 14,
+      "summary": "Universal Pictures Content Group, Bleecker Street\u2019s Crosswalk and LD Entertainment have respectively acquired the majority of international and North American rights to the upcoming live capture of the Tony-nominated stage musical Titanique. Produced by World of Wonder and Eva...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Universal",
+        "Bleecker",
+        "Street",
+        "Entertainment",
+        "Acquire",
+        "Screen",
+        "Rights",
+        "Celine",
+        "DionSoundtracked",
+        "Musical",
+        "Starring",
+        "Melissa",
+        "Barrera"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Robert Pattinson\u2019s \u2018Primetime\u2019 Gets HBO Max Streaming Release Date",
       "link": "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830/",
@@ -47342,122 +47448,6 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Skydance Sets \u2018Halo\u2019 Feature & \u2018Warcraft\u2019 Series In Deal With XBox; Kilter Films To Produce TV Show",
-      "link": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-film-1237254839/",
-      "source": "Deadline",
-      "timestamp": "2026-12-19T01:55:08+00:00",
-      "score": 14,
-      "summary": "Skydance and XBox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films\u2019 Jonathan Nolan, Lisa Joy and Athena Wickham. Halo, previously turned into a TV series by Showtime/Paramount+, w...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Sets",
-        "Halo",
-        "Feature",
-        "Warcraft",
-        "Series",
-        "Deal",
-        "XBox",
-        "Kilter",
-        "Films",
-        "Produce",
-        "Show"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Skydance Expands Partnership With Xbox to Develop \u2018Halo\u2019 Movie and \u2018Warcraft\u2019 TV Show",
-      "link": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
-      "source": "Variety",
-      "timestamp": "2026-12-19T01:51:27+00:00",
-      "score": 12,
-      "summary": "Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter \u201cHalo\u201d and a TV series based on the sprawling fantasy game franchise \u201cWarcraft,\u201d the studio revealed late Friday. The \u201cWarcraft\u201d series will pull from the real-time...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Expands",
-        "Partnership",
-        "Xbox",
-        "Develop",
-        "Halo",
-        "Movie",
-        "Warcraft",
-        "Show"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, and Hartford",
-      "link": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
-      "source": "Rolling Stone",
-      "timestamp": "2026-12-19T01:51:04+00:00",
-      "score": 12,
-      "summary": "The April and May performances were nixed from the Dinner Party tour",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Horan",
-        "Cancels",
-        "Shows",
-        "Denver",
-        "Houston",
-        "Phoenix",
-        "Hartford"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Rolling Stone"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -51680,48 +51670,104 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "CrisisWatch": [
     {
-      "title": "36 Gifts for Girlfriends Who Have Excellent Taste (Obviously)",
-      "link": "https://www.gq.com/story/gifts-for-girlfriends",
-      "source": "GQ",
-      "timestamp": "2026-12-14T18:54:12+00:00",
+      "title": "M 4.3 - 48 km NNW of La Peca, Peru",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pb",
+      "source": "USGS",
+      "timestamp": "2026-12-21T18:59:33.040000+00:00",
       "score": 15,
-      "summary": "She's already made one great choice. Don't make her question it.",
-      "country": "US",
+      "summary": "Time2026-12-21 18:13:29 UTC2026-12-21 18:13:29 UTC at epicenterLocation5.193\u00b0S 78.565\u00b0WDepth10.00 km (6.21 mi)",
+      "country": "Peru",
       "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Bio-Security"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Gifts",
-        "Girlfriends",
-        "Who",
-        "Have",
-        "Excellent",
-        "Taste",
-        "Obviously"
+        "NNW",
+        "Peca",
+        "Peru"
       ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
       "language": "en",
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "GQ"
+        "USGS"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
-    }
-  ],
-  "CrisisWatch": [
+    },
+    {
+      "title": "M 0.7 - 8 km NW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481656",
+      "source": "USGS",
+      "timestamp": "2026-12-21T18:54:17.609000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 18:52:40 UTC2026-12-21 18:52:40 UTC at epicenterLocation38.832\u00b0N 122.814\u00b0WDepth1.86 km (1.16 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.2 - 10 km N of Cambria, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481636",
+      "source": "USGS",
+      "timestamp": "2026-12-21T18:47:27.248000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 18:26:22 UTC2026-12-21 18:26:22 UTC at epicenterLocation35.655\u00b0N 121.066\u00b0WDepth7.00 km (4.35 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Cambria"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 0.9 - 1 km NNW of The Geysers, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481651",
@@ -58165,106 +58211,6 @@
         "USGS"
       ],
       "trend_accel": "+60%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.4 - 7 km WNW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481176",
-      "source": "USGS",
-      "timestamp": "2026-12-20T15:35:34.906000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 15:33:57 UTC2026-12-20 15:33:57 UTC at epicenterLocation38.808\u00b0N 122.821\u00b0WDepth2.44 km (1.52 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WNW",
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 67 km ESE of Denali National Park, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdeprd",
-      "source": "USGS",
-      "timestamp": "2026-12-20T15:29:43.005000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 15:26:11 UTC2026-12-20 15:26:11 UTC at epicenterLocation63.281\u00b0N 150.511\u00b0WDepth131.70 km (81.83 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "ESE",
-        "Denali",
-        "National",
-        "Park",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 52 km SSW of Cantwell, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdeord",
-      "source": "USGS",
-      "timestamp": "2026-12-20T15:26:30.293000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 15:25:01 UTC2026-12-20 15:25:01 UTC at epicenterLocation62.936\u00b0N 149.232\u00b0WDepth65.20 km (40.51 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSW",
-        "Cantwell",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+55%",
       "heat_level": "LOW"
     }
   ]
