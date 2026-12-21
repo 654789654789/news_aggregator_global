@@ -6599,6 +6599,40 @@
   ],
   "Tech": [
     {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars",
+      "timestamp": "2026-12-21T22:11:56+00:00",
+      "score": 12,
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Google",
+        "Bing",
+        "Just",
+        "Links"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Ars"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises \u2014then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch",
@@ -13063,26 +13097,27 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "source": "Verge",
-      "timestamp": "2026-12-15T16:09:49-05:00",
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+      "source": "FT",
+      "timestamp": "2026-12-21T22:02:24+00:00",
       "score": 14,
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according ...",
+      "summary": "Bipartisan support for legislation is a rebuke to the Trump administration\u2019s handling of the Nvidia scandal",
       "country": "US",
       "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "source_type": "Newspaper",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
+      "topic_tags": [
+        "Geopolitics"
+      ],
       "entities": [
-        "New",
-        "York",
-        "Times",
-        "Google"
+        "China"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13091,15 +13126,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "Verge"
+        "FT"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Tata Sons, legal experts split over Chandra\u2019s directorship",
       "link": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms",
@@ -14655,14 +14688,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 11.5,
+      "source_count": 18,
       "sources_reporting": [
-        "BBC"
+        "ABC Australia",
+        "AP",
+        "BBC",
+        "FT",
+        "PBS",
+        "Reuters"
       ],
-      "trend_accel": "+61%",
-      "heat_level": "LOW"
+      "trend_accel": "+90%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
@@ -14847,8 +14885,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 11.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 11,
       "sources_reporting": [
         "ABC Australia",
@@ -15045,8 +15083,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": true,
-      "trending": true,
-      "trend_score": 10.4,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 13,
       "sources_reporting": [
         "ABC Australia",
@@ -15851,14 +15889,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 11.4,
+      "source_count": 13,
       "sources_reporting": [
-        "BBC"
+        "ABC Australia",
+        "BBC",
+        "FT",
+        "Guardian",
+        "PBS",
+        "Reuters"
       ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
+      "trend_accel": "+85%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
@@ -19545,25 +19588,29 @@
       ],
       "trend_accel": "+79%",
       "heat_level": "CRITICAL"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-      "link": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-      "source": "France24",
-      "timestamp": "2026-12-20T17:53:47+00:00",
-      "score": 12,
-      "summary": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-21T22:07:00+00:00",
+      "score": 14,
+      "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Financial Publication",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [
-        "Military"
+        "Geopolitics"
       ],
       "entities": [
-        "Sudan"
+        "What",
+        "Nvidia",
+        "USChina"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19572,15 +19619,45 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 3,
       "sources_reporting": [
-        "France24"
+        "MarketWatch"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+55%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
+    {
+      "title": "US House approves chips export-control legislation, sends to Trump",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-21T22:06:19+00:00",
+      "score": 12,
+      "summary": "US House approves chips export-control legislation, sends to Trump ReutersCongress Passes New Export Restrictions on A.I. Chips The New York TimesHouse sends China chip sales crackdown to Trump's desk AxiosHouse passes AI export control bills, sending them to Trump amid Nvidia...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "House",
+        "Trump"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Google News"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
       "link": "https://www.livemint.com/market/anthropic-sinks-as-investors-sell-nasdaq-100-inclusion-rally-11797890203246.html",
@@ -19739,17 +19816,18 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.8,
-      "source_count": 15,
+      "trend_score": 10.8,
+      "source_count": 16,
       "sources_reporting": [
         "AP",
         "BBC",
         "CNBC",
+        "Google News",
         "Guardian",
         "Reuters"
       ],
-      "trend_accel": "+70%",
-      "heat_level": "SURGING"
+      "trend_accel": "+80%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
@@ -26207,80 +26285,43 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
-      "link": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-18T18:07:50+00:00",
-      "score": 14,
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Friday",
-        "Fortinet",
-        "Carnival",
-        "Darden",
-        "Restaurants",
-        "Nike",
-        "Micron"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-18T17:59:27+00:00",
-      "score": 12,
-      "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-      "country": "Indonesia",
-      "region": "Southeast Asia",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Megaspeed",
-        "Indonesia",
-        "Lutnick",
-        "Senate"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
+    {
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-21T22:13:31+00:00",
+      "score": 12,
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Starship"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 6.8,
+      "source_count": 14,
+      "sources_reporting": [
+        "BBC",
+        "Bloomberg",
+        "NHK",
+        "Reuters"
+      ],
+      "trend_accel": "+63%",
+      "heat_level": "HOT"
+    },
     {
       "title": "Chicken limb cells sort themselves into cartilage and soft tissue",
       "link": "https://phys.org/news/2026-12-chicken-limb-cells-cartilage-soft.html",
@@ -26718,8 +26759,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 6.7,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 14,
       "sources_reporting": [
         "AP",
@@ -32414,35 +32455,6 @@
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "GLP\u20111 drugs are forcing retailers to overhaul return policies for clothes",
-      "link": "https://phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T22:40:01-05:00",
-      "score": 15,
-      "summary": "Easy return policies have always been one of the biggest draws for online shopping. Not sure what's right? Just order that sweater in two or three sizes and send back the ones that don't fit.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -34248,7 +34260,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.0,
+      "trend_score": 7.9,
       "source_count": 18,
       "sources_reporting": [
         "ESPN",
@@ -34257,7 +34269,7 @@
         "PBS",
         "Reuters"
       ],
-      "trend_accel": "+69%",
+      "trend_accel": "+68%",
       "heat_level": "SURGING"
     },
     {
@@ -39201,6 +39213,166 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "SAG Actor Awards Predictions 2027: \u2018The Odyssey\u2019 and \u2018Widow\u2019s Bay\u2019 Lead Early Projections as Pen\u00e9lope Cruz Competes Against Herself",
+      "link": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
+      "source": "Variety",
+      "timestamp": "2026-12-21T22:05:00+00:00",
+      "score": 17,
+      "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. T...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Actor",
+        "Awards",
+        "Predictions",
+        "Odyssey",
+        "Widows",
+        "Bay",
+        "Lead",
+        "Early",
+        "Projections",
+        "Penlope",
+        "Cruz",
+        "Competes",
+        "Against",
+        "Herself"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Variety"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Niall Horan Cancels 5 Shows for Upcoming 2027 Tour",
+      "link": "https://www.eonline.com/news/1438996/niall-horan-cancels-dinner-party-tour-shows-2027-new-orleans-houston?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-21T22:03:00+00:00",
+      "score": 15,
+      "summary": "Niall Horan is making his dinner party a bit more intimate. The One Direction alum recently canceled five shows for his upcoming Dinner Party: Live on Tour concert series, impacting cities...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Horan",
+        "Cancels",
+        "Shows",
+        "Upcoming",
+        "Tour"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Jacob Elordi Debuts Mullet Hair Transformation at Kendall Jenner Date",
+      "link": "https://www.eonline.com/news/1438995/jacob-elordi-debuts-mullet-hair-micro-bangs-during-kendall-jenner-date?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-21T22:01:54+00:00",
+      "score": 14,
+      "summary": "Jacob Elordi took his signature hairstyle to new heights. The Wuthering Heights alum debuted his latest twist on the mullet, adding one more hair transformation to his year of fashion-forward...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Elordi",
+        "Debuts",
+        "Mullet",
+        "Hair",
+        "Transformation",
+        "Kendall",
+        "Jenner",
+        "Date"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Switchboard Magazine Acquires Oscar-Shortlisted \u2018Water Cooler,\u2019 Emma V.F.\u2019s Chilling Examination Of ICE Agents AT NYC Courthouse",
+      "link": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
+      "source": "Deadline",
+      "timestamp": "2026-12-21T22:01:46+00:00",
+      "score": 12,
+      "summary": "EXCLUSIVE: Switchboard magazine has acquired online rights to Water Cooler, the Oscar-contending documentary that offers a startling view of masked ICE agents executing arrests at a New York City courthouse. Emma V.F. directed the short film that last week made the Oscar-short...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Magazine",
+        "Acquires",
+        "OscarShortlisted",
+        "Water",
+        "Cooler",
+        "Emma",
+        "VFs",
+        "Chilling",
+        "Examination",
+        "ICE",
+        "Agents",
+        "NYC",
+        "Courthouse"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Daniel Radcliffe Shuts Down Harry Potter Return in \u2018Cursed Child\u2019: \u201cI Don\u2019t Want to Be Harry Again\u201d",
       "link": "https://www.hollywoodreporter.com/lifestyle/arts/daniel-radcliffe-return-harry-potter-cursed-child-1236781650/",
@@ -47229,176 +47401,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why \u2018Movies Are Like Sex\u2019",
-      "link": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
-      "source": "Variety",
-      "timestamp": "2026-12-19T17:00:00+00:00",
-      "score": 12,
-      "summary": "Not many people can understand the whirlwind success that 27-year-old \u201cObsession\u201d filmmaker Curry Barker is experiencing right now. But Chris Rock does \u2014 he was around the same age when he shot to stardom on \u201cSaturday Night Live\u201d in the early 1990s. \u201cHoly cow, you look so youn...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Barker",
-        "Chris",
-        "Rock",
-        "What",
-        "Comedy",
-        "Horror",
-        "Have",
-        "Common",
-        "Why",
-        "Movies",
-        "Are",
-        "Like",
-        "Sex"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content",
-      "link": "https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/",
-      "source": "THR",
-      "timestamp": "2026-12-19T16:51:22+00:00",
-      "score": 12,
-      "summary": "After a decade-plus building a r\u00e9sum\u00e9 with shows like 'Dancing With the Stars,' a producer reckons with the new norm for gigs. The work is now at fashion houses, athletic brands and even Wall Street firms.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Used",
-        "Work",
-        "Reality",
-        "Sets",
-        "Now",
-        "Jobs",
-        "Are",
-        "All",
-        "Branded",
-        "Content"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Joe Westmoreland Has Died. His Novel Has Been Called the Gay \u2018On the Road.\u2019",
-      "link": "https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html",
-      "source": "NYT",
-      "timestamp": "2026-12-19T16:50:46+00:00",
-      "score": 12,
-      "summary": "\u201cTramps Like Us,\u201d his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Westmoreland",
-        "Has",
-        "Died",
-        "His",
-        "Novel",
-        "Been",
-        "Called",
-        "Gay",
-        "Road"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Box Office: \u2018Avengers: Doomsday\u2019 Breaks Opening Day Record with $180 Million on Friday, Unseating \u2018Spider-Man: Brand New Day\u2019",
-      "link": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
-      "source": "Variety",
-      "timestamp": "2026-12-19T16:39:13+00:00",
-      "score": 15,
-      "summary": "The Avengers have assembled once again, and the result was a record-breaking opening day. Marvel and Disney\u2019s long-awaited blockbuster took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that \u201cS...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Office",
-        "Avengers",
-        "Doomsday",
-        "Breaks",
-        "Opening",
-        "Day",
-        "Record",
-        "Million",
-        "Friday",
-        "Unseating",
-        "SpiderMan",
-        "Brand",
-        "New"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 12,
-      "sources_reporting": [
-        "AP",
-        "BBC",
-        "Deadline",
-        "Reuters",
-        "THR",
-        "Variety"
-      ],
-      "trend_accel": "+81%",
-      "heat_level": "CRITICAL"
     }
   ],
   "Lifestyle": [
@@ -51727,6 +51729,70 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 2.0 - 22 km ESE of Ninilchik, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfocpo",
+      "source": "USGS",
+      "timestamp": "2026-12-21T22:11:38.319000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 22:10:22 UTC2026-12-21 22:10:22 UTC at epicenterLocation59.974\u00b0N 151.304\u00b0WDepth14.70 km (9.13 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ESE",
+        "Ninilchik",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 0.5 - 12 km NW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481731",
+      "source": "USGS",
+      "timestamp": "2026-12-21T22:02:52.934000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 22:01:15 UTC2026-12-21 22:01:15 UTC at epicenterLocation38.849\u00b0N 122.853\u00b0WDepth12.80 km (7.95 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 0.8 - 8 km NW of The Geysers, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481726",
@@ -58217,73 +58283,6 @@
         "GDACS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Green forest fire notification in Central African Republic, Sudan",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034658",
-      "source": "GDACS",
-      "timestamp": "2026-12-20T20:21:03+00:00",
-      "score": 12,
-      "summary": "On 12/12/2026, a forest fire started in Central African Republic, Sudan, until 19/12/2026.",
-      "country": "EU",
-      "region": "Europe",
-      "source_type": "International Monitoring",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Central",
-        "African",
-        "Republic",
-        "Sudan"
-      ],
-      "severity_score": 4,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "GDACS"
-      ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.7 - 82 km NNW of Karluk, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdofud",
-      "source": "USGS",
-      "timestamp": "2026-12-20T20:15:25.043000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 20:14:38 UTC2026-12-20 20:14:38 UTC at epicenterLocation58.189\u00b0N 155.208\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNW",
-        "Karluk",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
