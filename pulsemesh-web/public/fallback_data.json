@@ -1,6 +1,41 @@
 {
   "Politics": [
     {
+      "title": "Congress Passes New Export Restrictions on A.I. Chips",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "source": "NYT",
+      "timestamp": "2026-12-21T21:37:09+00:00",
+      "score": 12,
+      "summary": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China\u2019s ability to access advanced chips.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Passes",
+        "New",
+        "Export",
+        "Restrictions",
+        "Chips"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Slotkin accuses Trump of sidestepping congressional oversight on $6 billion arms sale to Israel",
       "link": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales/",
       "source": "The Hill",
@@ -6549,24 +6584,85 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Cochin Carnival celebrations kick off",
-      "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-21T01:05:37+05:30",
-      "score": 12,
-      "summary": "Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "Verge",
+      "timestamp": "2026-12-21T16:42:20-05:00",
+      "score": 15,
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Carnival"
+        "HDMI",
+        "AMD"
       ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Verge"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-21T21:41:00+00:00",
+      "score": 12,
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "TechCrunch"
+      ],
+      "trend_accel": "+50%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-21T21:35:40+00:00",
+      "score": 12,
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -6576,13 +6672,11 @@
       "trend_score": 0.0,
       "source_count": 2,
       "sources_reporting": [
-        "The Hindu"
+        "TechCrunch"
       ],
-      "trend_accel": "+45%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
       "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
@@ -6613,6 +6707,41 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
+    },
+    {
+      "title": "Avengers: Doomsday doesn't deserve the hate\u2014it's also not really a great movie",
+      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars",
+      "timestamp": "2026-12-21T21:31:05+00:00",
+      "score": 12,
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Doomsday"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 8.4,
+      "source_count": 10,
+      "sources_reporting": [
+        "Ars",
+        "NHK",
+        "PBS",
+        "Reuters",
+        "TechCrunch"
+      ],
+      "trend_accel": "+67%",
+      "heat_level": "SURGING"
     },
     {
       "title": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
@@ -8149,14 +8278,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 7.6,
+      "source_count": 16,
       "sources_reporting": [
+        "Ars",
+        "BBC",
+        "PBS",
+        "Reuters",
         "TechCrunch"
       ],
-      "trend_accel": "+44%",
-      "heat_level": "LOW"
+      "trend_accel": "+63%",
+      "heat_level": "HOT"
     },
     {
       "title": "The best gadgets to make traveling easier this holiday season",
@@ -10011,8 +10144,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 7.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 14,
       "sources_reporting": [
         "AP",
@@ -10727,8 +10860,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 7.2,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 13,
       "sources_reporting": [
         "AP",
@@ -12938,31 +13071,25 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti\u2019s Killing",
-      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-      "source": "Wired",
-      "timestamp": "2026-12-15T20:01:22+00:00",
-      "score": 12,
-      "summary": "The Hennepin County Attorney\u2019s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
+      "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+      "link": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-22T03:06:41+05:30",
+      "score": 14,
+      "summary": "SpaceX scrapped Sunday\u2019s (December 20, 2026) launch attempt when fuel started leaking from ground equipment",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Patrol",
-        "Agent",
-        "Charged",
-        "Murder",
-        "Alex",
-        "Prettis",
-        "Killing"
+        "Starship"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -12973,22 +13100,22 @@
       "trend_score": 0.0,
       "source_count": 5,
       "sources_reporting": [
-        "Wired"
+        "The Hindu"
       ],
-      "trend_accel": "+45%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
     },
     {
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-15T19:48:51+00:00",
+      "title": "Greenland's government prepared for US to capture its prime minister",
+      "link": "https://www.abc.net.au/news/2026-12-22/greenland-prepared-for-us-to-capture-its-prime-minister/107526626",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-21T21:34:34+00:00",
       "score": 12,
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done.",
+      "summary": "Greenland's prime minister says he feared the US would capture him this year in a way similar way it did Venezuelan leader Nicol\u00e1s Maduro.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
@@ -13000,80 +13127,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 2,
       "sources_reporting": [
-        "TechCrunch"
+        "ABC Australia"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Google unveils Lyria 4 the 'Nano Banana' of music \u2014 and it's available for enterprise use",
-      "link": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
-      "source": "VentureBeat",
-      "timestamp": "2026-12-15T19:40:52+00:00",
-      "score": 17,
-      "summary": "Ever wanted your business to have its own corporate jingle? Here's one I just cooked up in less than 10 minutes for this website/my employer VentureBeat, using Lyria 4, the new music generation and editing AI model launched today by Google DeepMind.Read more",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Lyria",
-        "Nano",
-        "Banana"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "VentureBeat"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "source": "Verge",
-      "timestamp": "2026-12-15T14:33:05-05:00",
-      "score": 15,
-      "summary": "Own a PlayStation 5 but somehow don\u2019t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram \u2014 small as it may be \u2014 is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version [\u2026]",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Theft",
-        "Auto"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Verge"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    }
-  ],
-  "World": [
     {
       "title": "Security Council picks top official Catherine Pollard as interim UN chief",
       "link": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
@@ -19498,67 +19558,26 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "U.K. Court Suspends Wife\u2019s Power of Attorney Over British Explorer Ranulph Fiennes",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
-      "source": "NYT",
-      "timestamp": "2026-12-20T17:24:19+00:00",
+      "title": "US Congress passes export control legislation in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-21T21:43:20+00:00",
       "score": 12,
-      "summary": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson\u2019s, had accused his wife of concealing his whereabouts.",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Court",
-        "Suspends",
-        "Wifes",
-        "Power",
-        "Attorney",
-        "Over",
-        "British",
-        "Explorer",
-        "Ranulph",
-        "Fiennes"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-20T17:12:28+00:00",
-      "score": 12,
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "country": "UK",
-      "region": "Europe",
       "source_type": "Broadcaster",
       "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Lady",
-        "Melania",
-        "Trump",
-        "Republicans",
-        "Epstein"
+        "Congress",
+        "Nvidia"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19567,15 +19586,49 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 4,
       "sources_reporting": [
         "BBC"
       ],
-      "trend_accel": "+55%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-21T21:37:21+00:00",
+      "score": 14,
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Trump",
+        "Nvidia"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 8.8,
+      "source_count": 15,
+      "sources_reporting": [
+        "AP",
+        "BBC",
+        "CNBC",
+        "Guardian",
+        "Reuters"
+      ],
+      "trend_accel": "+70%",
+      "heat_level": "SURGING"
+    },
     {
       "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
       "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
@@ -22820,8 +22873,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.8,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 13,
       "sources_reporting": [
         "BBC",
@@ -26205,19 +26258,52 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Here\u2019s the setup for tech stocks to rally through the end of the year",
-      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "timestamp": "2026-12-18T17:44:00+00:00",
+      "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
+      "link": "https://phys.org/news/2026-12-sea-mediterranean-hunter-sourced-food.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T16:40:09-05:00",
       "score": 12,
-      "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "summary": "Research led by the University of Alicante (UA) has shown how the Mediterranean's last hunter-gatherers adapted their hunting strategies as sea levels rose at El Collado, in Oliva, in the province of Valencia. The study analyzed more than 14,700 animal remains from the Mesolit...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Financial Publication",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Mediterraneans"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Phys.org"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "5 science\u2011backed ways for parents to use positive psychology to help raise happy, resilient kids",
+      "link": "https://phys.org/news/2026-12-sciencebacked-ways-parents-positive-psychology.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T16:40:07-05:00",
+      "score": 15,
+      "summary": "For many parents, the top goal is to see their child happy.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [],
@@ -26228,33 +26314,28 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 4,
       "sources_reporting": [
-        "MarketWatch"
+        "Phys.org"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
     },
     {
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-18T17:37:18+00:00",
-      "score": 12,
-      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "title": "The early universe may have created its own time machines, according to a new theoretical model",
+      "link": "https://phys.org/news/2026-12-early-universe-machines-theoretical.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-21T16:40:04-05:00",
+      "score": 10,
+      "summary": "Time travel is a staple of science fiction, and while it may seem an impossibility, that hasn't stopped theoretical physicists from investigating the conditions under which it might be possible. And one of those physicists is Jaime Mendoza Hern\u00e1ndez of the University of Guadal...",
       "country": "US",
       "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Trump",
-        "Lake",
-        "Ontario",
-        "America"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -26264,13 +26345,11 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "CNBC"
+        "Phys.org"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
       "link": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
@@ -32339,93 +32418,6 @@
       "trending": false,
       "trend_score": 0.0,
       "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
-      "link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T21:20:04-05:00",
-      "score": 12,
-      "summary": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in near-Earth asteroid (NEA) orbit determination. By combining artificial intelligence (AI) with traditional c...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world",
-      "link": "https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T21:00:02-05:00",
-      "score": 12,
-      "summary": "On the west coast of the Australian island of Tasmania, the King River carries the legacy of a copper boom that began in the 1890s. For more than a century, the Mount Lyell mine discharged millions of tons of toxic tailings into the river system. Acid drainage still seeps into...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Cruelty toward wild animals exposes power struggles and political motives",
-      "link": "https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-17T20:00:04-05:00",
-      "score": 10,
-      "summary": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina\u2014along with the disruption of a bear-poaching ring in the state\u2014are the latest in a long line of incidents demonstrating the expansive nature of violence against pre...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
       "sources_reporting": [
         "Phys.org"
       ],
@@ -47481,7 +47473,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.2,
+      "trend_score": 9.1,
       "source_count": 12,
       "sources_reporting": [
         "GQ",
@@ -47490,7 +47482,7 @@
         "PBS",
         "Vogue"
       ],
-      "trend_accel": "+79%",
+      "trend_accel": "+78%",
       "heat_level": "CRITICAL"
     },
     {
@@ -51677,6 +51669,102 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 0.7 - 86 km W of Salamatof, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnfjk",
+      "source": "USGS",
+      "timestamp": "2026-12-21T21:44:05.281000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 21:43:27 UTC2026-12-21 21:43:27 UTC at epicenterLocation60.591\u00b0N 152.905\u00b0WDepth9.90 km (6.15 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Salamatof",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+59%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 0.3 - 10 km WNW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481716",
+      "source": "USGS",
+      "timestamp": "2026-12-21T21:43:17.612000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 21:41:40 UTC2026-12-21 21:41:40 UTC at epicenterLocation38.823\u00b0N 122.853\u00b0WDepth2.22 km (1.38 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+61%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.5 - 47 km W of Salamatof, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfndwy",
+      "source": "USGS",
+      "timestamp": "2026-12-21T21:42:53.134000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-21 21:41:42 UTC2026-12-21 21:41:42 UTC at epicenterLocation60.699\u00b0N 152.169\u00b0WDepth90.80 km (56.42 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Salamatof",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.1 - 12 km ESE of Whittier, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmslk",
@@ -58134,102 +58222,6 @@
         "USGS"
       ],
       "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Man Utd hit rock bottom after defeat at Arsenal",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0dmeVdrcGZmc0hKQko2bW54Rl9velhUcnE0Q2JqNFFVbnMtUTdqaG9mOXhVR01TbkpIREhSY0pDUmpyRF9nTGhSSE5tR3NOUi1Ha1NjVU1pNkl3ems4Y2lvMGo2VHN1LTF5eWc3bWxXaEgwX21kcXlFNFd6dHQ4S2lDcF9DMjlKNzF4OVM2MWc0Nm5HOXM0RDRaNk12X0wwVGJjVTdsV05hbjlWV0dCQVJuQms2eFJPVTNiOU9kUFRKS25z?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-20T19:42:20+00:00",
-      "score": 12,
-      "summary": "Man Utd hit rock bottom after defeat at Arsenal Reuters",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Utd",
-        "Arsenal"
-      ],
-      "severity_score": 5,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.8 - 46 km N of Petersville, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdmyng",
-      "source": "USGS",
-      "timestamp": "2026-12-20T19:37:52.400000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 19:36:15 UTC2026-12-20 19:36:15 UTC at epicenterLocation62.915\u00b0N 150.863\u00b0WDepth104.10 km (64.68 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Petersville",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.8 - 31 km S of Perryville, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdmtsv",
-      "source": "USGS",
-      "timestamp": "2026-12-20T19:32:28.145000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-20 19:30:50 UTC2026-12-20 19:30:50 UTC at epicenterLocation55.632\u00b0N 159.218\u00b0WDepth87.10 km (54.12 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Perryville",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ]
