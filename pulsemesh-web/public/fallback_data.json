@@ -2238,7 +2238,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.8,
+      "trend_score": 10.7,
       "source_count": 14,
       "sources_reporting": [
         "AP",
@@ -2248,7 +2248,7 @@
         "PBS",
         "Reuters"
       ],
-      "trend_accel": "+79%",
+      "trend_accel": "+78%",
       "heat_level": "CRITICAL"
     },
     {
@@ -13212,6 +13212,108 @@
   ],
   "World": [
     {
+      "title": "Trump is caught between China and Congress on chip control bill",
+      "link": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+      "source": "CBC News",
+      "timestamp": "2026-12-22T18:12:40-05:00",
+      "score": 12,
+      "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law \u2014 or he could face another bipartisan rebuke in Congress if he doesn't.",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "China",
+        "Congress"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "CBC News"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Government rebuts Pak\u2019s claim of Indian involvement in Balochistan attack",
+      "link": "https://timesofindia.indiatimes.com/india/government-rebuts-paks-claim-of-indian-involvement-in-balochistan-attack/articleshow/136965420.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-23T04:37:04+05:30",
+      "score": 14,
+      "summary": "Strategic intelligence signal ingested from Times of India.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Paks",
+        "Indian",
+        "Balochistan"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "First Ukrainian-made missile used to strike Russian target",
+      "link": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-22T23:06:54+00:00",
+      "score": 14,
+      "summary": "It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military",
+        "Geopolitics"
+      ],
+      "entities": [
+        "Ukrainianmade",
+        "Russian"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
       "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
       "source": "FT",
@@ -19680,22 +19782,26 @@
       ],
       "trend_accel": "+88%",
       "heat_level": "CRITICAL"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "timestamp": "2026-12-21T17:32:06+00:00",
-      "score": 13,
-      "summary": "The Sudanese \u2060Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-      "country": "Qatar",
-      "region": "Middle East",
-      "source_type": "Newswire",
+      "title": "Jim Cramer identifies 5 stock market \u2018no-fly zones\u2019 for investors to avoid",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-22T23:12:44+00:00",
+      "score": 17,
+      "summary": "CNBC\u2019s Jim Cramer identified five stock market \u201cno-fly zones\u201d: athleisure, gambling, discount retailers, data center builders and packaged food.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Cramer"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -19705,58 +19811,28 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "Al Jazeera"
+        "CNBC"
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
     },
     {
-      "title": "Our critics reveal their favourite movies from 2026",
-      "link": "https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-21T17:30:00+00:00",
-      "score": 13,
-      "summary": "From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.",
-      "country": "Australia",
-      "region": "Oceania",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "ABC Australia"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018We are prepared\u2019: Chirag Paswan says LJP ready to contest all 403 seats in UP",
-      "link": "https://timesofindia.indiatimes.com/india/we-are-prepared-chirag-paswan-says-ljp-ready-to-contest-all-403-seats-in-up/articleshow/136928728.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-21T22:34:15+05:30",
-      "score": 15,
-      "summary": "Chirag Paswan said his party would contest all 403 Uttar Pradesh seats if alliance talks failed. He also said the party would identify 200 candidates by year-end for elections in three states. These contests include Uttar Pradesh, Punjab, and Manipur, while seat-sharing detail...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 7,
+      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-22T23:02:00+00:00",
+      "score": 12,
+      "summary": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute AP NewsTrump leaves open whether he\u2019ll sign AI chip export control bill CNBCTrump leaves world guessing on chip crackdown spurred by Nvidia Politico\u2018Unnecessary and Unwise\u2019: China,...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Chirag",
-        "Paswan",
-        "LJP"
+        "Union",
+        "Netherlands"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19765,15 +19841,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "Times of India"
+        "Google News"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+46%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
       "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
@@ -26341,75 +26415,6 @@
         "Livemint"
       ],
       "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption",
-      "link": "https://www.livemint.com/market/no-1-stock-market-in-2026-gets-surprise-lift-from-euro-adoption-11797834489245.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-21T11:58:08+05:30",
-      "score": 17,
-      "summary": "Bulgaria\u2019s first year as a member of the eurozone is ending with a surprise that few, if any, saw coming: the country\u2019s stock index is the world\u2019s best performer in 2026.",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Stock",
-        "Market",
-        "Gets",
-        "Surprise",
-        "Lift",
-        "Euro",
-        "Adoption"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Adani Enterprises bond: Earn fixed return of 8.80% annually; check interest income on  \u20b91 lakh, 2 lakh investments",
-      "link": "https://www.livemint.com/market/stock-market-news/adani-enterprises-bond-earn-fixed-return-of-8-80-annually-check-interest-income-on-rs-1-lakh-2-lakh-investments-11797833471200.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-21T11:55:57+05:30",
-      "score": 15,
-      "summary": "Adani Enterprises bond issue details: Adani Enterprises bond has an interest rate of 8.80% and carries a \u2018AA\u2019 credit rating. Adani Enterprises bond interest is payable quarterly.&nbsp;",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Enterprises",
-        "Earn"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+44%",
       "heat_level": "LOW"
     }
   ],
@@ -47048,6 +47053,40 @@
   ],
   "Lifestyle": [
     {
+      "title": "The 50 Best New Hotels Opening in 2027",
+      "link": "https://www.vogue.com/article/most-anticipated-hotel-openings-2027",
+      "source": "Vogue",
+      "timestamp": "2026-12-22T23:10:58+00:00",
+      "score": 15,
+      "summary": "Whether you\u2019re dreaming of a grand European summer or a far-flung wilderness escape, here, find Vogue\u2019s roundup of the buzziest new hotel openings of 2027\u2014and all the travel inspiration you need for the year ahead.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Lifestyle",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Best",
+        "New",
+        "Hotels",
+        "Opening"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Vogue"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "21 Best Dress Shoes Brands in 2027, According to GQ Editors",
       "link": "https://www.gq.com/story/best-dress-shoes-brands",
       "source": "GQ",
@@ -51036,6 +51075,39 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.7 - 23 km N of Port Alsworth, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhlylx",
+      "source": "USGS",
+      "timestamp": "2026-12-22T23:09:12.715000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-22 23:07:59 UTC2026-12-22 23:07:59 UTC at epicenterLocation60.410\u00b0N 154.310\u00b0WDepth5.00 km (3.11 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Port",
+        "Alsworth",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.3 - 48 km NNW of Valdez, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhkwsz",
@@ -57571,38 +57643,6 @@
         "USGS"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.8 - 6 km SW of P\u0101hala, Hawaii",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087592",
-      "source": "USGS",
-      "timestamp": "2026-12-21T18:18:57.420000+00:00",
-      "score": 17,
-      "summary": "Time2026-12-21 18:15:28 UTC2026-12-21 18:15:28 UTC at epicenterLocation19.159\u00b0N 155.519\u00b0WDepth32.01 km (19.89 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Phala",
-        "Hawaii"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+61%",
       "heat_level": "LOW"
     }
   ]
