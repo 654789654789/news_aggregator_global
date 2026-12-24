@@ -17845,7 +17845,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.5,
+      "trend_score": 11.4,
       "source_count": 23,
       "sources_reporting": [
         "ABC Australia",
@@ -50642,6 +50642,38 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 1.8 - 76 km W of Karluk, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjrqbg",
+      "source": "USGS",
+      "timestamp": "2026-12-24T03:55:26.370000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 03:54:19 UTC2026-12-24 03:54:19 UTC at epicenterLocation57.641\u00b0N 155.727\u00b0WDepth5.00 km (3.11 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Karluk",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 2.4 - 63 km ESE of Pedro Bay, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjrdyh",
       "source": "USGS",
@@ -57206,38 +57238,6 @@
         "ReliefWeb"
       ],
       "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 8 km SW of Muir Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482591",
-      "source": "USGS",
-      "timestamp": "2026-12-23T03:26:47.415000+00:00",
-      "score": 15,
-      "summary": "DYFI? - ITime2026-12-23 03:16:57 UTC2026-12-23 03:16:57 UTC at epicenterLocation37.801\u00b0N 122.636\u00b0WDepth3.71 km (2.31 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Muir",
-        "Beach"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+61%",
       "heat_level": "LOW"
     }
   ]
