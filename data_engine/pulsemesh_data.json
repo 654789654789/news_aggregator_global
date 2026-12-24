@@ -1,6 +1,35 @@
 {
   "Politics": [
     {
+      "title": "\u00a350k reward offered in hunt for ex-minister's stolen medals",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-24T06:08:43+00:00",
+      "score": 13,
+      "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "BBC"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautioned",
       "link": "https://www.thehindu.com/news/national/kerala/sabarimala-food-safety-checks-stepped-up-pilgrims-with-heart-ailments-cautioned/article71851675.ece",
       "source": "The Hindu",
@@ -6616,24 +6645,33 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "ED conducted raids at premises of CM Mann's father-in-law: AAP",
-      "link": "https://www.thehindu.com/news/national/punjab/ed-conducted-raids-at-premises-of-cm-manns-father-in-law-aap/article71848195.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-23T13:50:01+05:30",
+      "title": "Sam Altman Says OpenAI Slowed AI Development for Safety, Calls for Federal Oversight",
+      "link": "https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199",
+      "source": "Gadgets 360",
+      "timestamp": "2026-12-24T11:40:13+05:30",
       "score": 14,
-      "summary": "\"All tactics have been tried: forging an alliance, conducting ED raids against leaders, but they have failed to find a way to counter Bhagwant Mann. When they found nothing, they have now turned to harassing his family,\" said AAP leader Anurag Dhanda",
+      "summary": "OpenAI CEO Sam Altman has called for the establishment of a new federal agency in the US to regulate the development of advanced AI systems. In a post on social media, the executive said AI models have already surpassed human intelligence in some important areas. Per Altman, t...",
       "country": "India",
       "region": "South Asia",
-      "source_type": "Newspaper",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Manns",
-        "AAP"
+        "Altman",
+        "Says",
+        "OpenAI",
+        "Slowed",
+        "Development",
+        "Safety",
+        "Calls",
+        "Federal",
+        "Oversight"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -6642,15 +6680,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 2,
       "sources_reporting": [
-        "The Hindu"
+        "Gadgets 360"
       ],
-      "trend_accel": "+47%",
+      "trend_accel": "+48%",
       "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -13159,25 +13195,60 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Google is limiting Search results for users who aren\u2019t signed in",
-      "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "source": "Verge",
-      "timestamp": "2026-12-17T06:26:21-05:00",
-      "score": 12,
-      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view ...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
+      "title": "U.S., China agree to extend their trade truce for 6 months until July",
+      "link": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+      "source": "The Hindu",
+      "timestamp": "2026-12-24T11:36:52+05:30",
+      "score": 15,
+      "summary": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Newspaper",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [
-        "Bio-Security"
+        "Geopolitics"
       ],
       "entities": [
-        "Search"
+        "China",
+        "July"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hindu"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Shoppers flock for seafood, last-minute presents on Christmas Eve",
+      "link": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-24T06:03:18+00:00",
+      "score": 12,
+      "summary": "Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Christmas",
+        "Eve"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -13188,13 +13259,11 @@
       "trend_score": 0.0,
       "source_count": 3,
       "sources_reporting": [
-        "Verge"
+        "ABC Australia"
       ],
-      "trend_accel": "+50%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Power shifts: A look back at the elections of 2026",
       "link": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
@@ -19690,24 +19759,25 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "title": "Foodbank welcomes Christmas vouchers to help families",
+      "link": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "timestamp": "2026-12-23T01:08:35+00:00",
-      "score": 14,
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "country": "US",
-      "region": "Americas",
+      "timestamp": "2026-12-24T06:13:23+00:00",
+      "score": 12,
+      "summary": "North Tyneside families can apply for \u00a350 vouchers to help with the cost of food over Christmas.",
+      "country": "UK",
+      "region": "Europe",
       "source_type": "Broadcaster",
       "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "White",
-        "House"
+        "Christmas"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -19720,24 +19790,26 @@
       "sources_reporting": [
         "BBC"
       ],
-      "trend_accel": "+56%",
+      "trend_accel": "+53%",
       "heat_level": "LOW"
     },
     {
-      "title": "Weather hampers search for plane that disappeared from flight tracker",
-      "link": "https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-23T00:41:02+00:00",
-      "score": 10,
-      "summary": "Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.",
-      "country": "Australia",
-      "region": "Oceania",
+      "title": "Charity food market helps families at Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-24T06:10:51+00:00",
+      "score": 14,
+      "summary": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
+      "country": "UK",
+      "region": "Europe",
       "source_type": "Broadcaster",
       "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Christmas"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -19745,15 +19817,78 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 4,
+      "source_count": 3,
       "sources_reporting": [
-        "ABC Australia"
+        "BBC"
       ],
-      "trend_accel": "+48%",
+      "trend_accel": "+49%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
+    {
+      "title": "Shares of GMDC rally over 10% on the news that GNFC signs MoU with it to explore coal-to-chemicals value chain",
+      "link": "https://www.livemint.com/market/stock-market-news/shares-of-gmdc-rally-over-10-on-the-news-that-gnfc-signs-mou-with-it-to-explore-coal-to-chemicals-value-chain-11798091038908.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-24T11:40:22+05:30",
+      "score": 17,
+      "summary": "GMDC reported Q2 FY27 revenue of \u20b9902.97 crore and profit before tax of \u20b9234.60 crore, with growth driven mainly by higher lignite prices.&nbsp;",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "GMDC",
+        "GNFC",
+        "MoU"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Livemint"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "source": "CNBC",
+      "timestamp": "2026-12-24T06:07:43+00:00",
+      "score": 14,
+      "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "country": "UK",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Rosebank",
+        "Britain"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "CNBC"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Community spirit helps people in need at Christmas",
       "link": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o?at_medium=RSS&at_campaign=rss",
@@ -26291,132 +26426,6 @@
         "Livemint"
       ],
       "trend_accel": "+48%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Sebi eases disclosure rules for foreign investors to attract flows",
-      "link": "https://www.livemint.com/market/sebi-board-fpi-disclosure-mii-governance-sme-ipo-aif-norms-11797856103506.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-22T18:11:59+05:30",
-      "score": 10,
-      "summary": "Sebi dropped the Additional Disclosure Framework, saying the rules may be discouraging overseas funds from investing in India. Under the ADF, FPIs holding over 50% of their Indian equity assets in a single corporate group or over \u20b950,000 cr in Indian equities must disclose all...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "Livemint"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-      "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
-      "source": "NYT",
-      "timestamp": "2026-12-22T12:36:42+00:00",
-      "score": 17,
-      "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Falling",
-        "Wages",
-        "MegaIPOs",
-        "Charts",
-        "That",
-        "Explain"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Investors are bullish on artificial-intelligence returns \u2014 even as 73% think spending peaks in two years",
-      "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "timestamp": "2026-12-22T12:10:00+00:00",
-      "score": 13,
-      "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Financial Publication",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "MarketWatch"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-22T11:56:42+00:00",
-      "score": 14,
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Roblox",
-        "CEO"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "BBC"
-      ],
-      "trend_accel": "+52%",
       "heat_level": "LOW"
     }
   ],
@@ -40333,7 +40342,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.2,
+      "trend_score": 11.1,
       "source_count": 20,
       "sources_reporting": [
         "Deadline",
@@ -40345,7 +40354,7 @@
         "THR",
         "Variety"
       ],
-      "trend_accel": "+84%",
+      "trend_accel": "+83%",
       "heat_level": "CRITICAL"
     },
     {
@@ -47456,7 +47465,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.5,
+      "trend_score": 8.4,
       "source_count": 17,
       "sources_reporting": [
         "GQ",
@@ -50619,6 +50628,104 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.6 - 10 km WNW of Pinnacles, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483326",
+      "source": "USGS",
+      "timestamp": "2026-12-24T06:13:04.448000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 06:11:29 UTC2026-12-24 06:11:29 UTC at epicenterLocation36.579\u00b0N 121.238\u00b0WDepth2.92 km (1.81 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Pinnacles"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+54%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.0 - 3 km ENE of San Ramon, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483321",
+      "source": "USGS",
+      "timestamp": "2026-12-24T06:09:04.617000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 06:07:24 UTC2026-12-24 06:07:24 UTC at epicenterLocation37.794\u00b0N 121.949\u00b0WDepth7.53 km (4.68 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "San",
+        "Ramon"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.0 - 2 km WNW of Anderson Springs, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483316",
+      "source": "USGS",
+      "timestamp": "2026-12-24T06:05:59.753000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 06:04:21 UTC2026-12-24 06:04:21 UTC at epicenterLocation38.778\u00b0N 122.713\u00b0WDepth1.62 km (1.01 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Anderson",
+        "Springs"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.7 - 65 km NW of Skwentna, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjvipg",
@@ -57099,105 +57206,6 @@
         "USGS"
       ],
       "trend_accel": "+55%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.7 - 29 km SSE of Denali National Park, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhyvtu",
-      "source": "USGS",
-      "timestamp": "2026-12-23T05:35:12.948000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-23 05:31:30 UTC2026-12-23 05:31:30 UTC at epicenterLocation63.291\u00b0N 151.525\u00b0WDepth11.80 km (7.33 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSE",
-        "Denali",
-        "National",
-        "Park",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.3 - 22 km SW of New Idria, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482676",
-      "source": "USGS",
-      "timestamp": "2026-12-23T05:29:55.997000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-23 05:28:21 UTC2026-12-23 05:28:21 UTC at epicenterLocation36.295\u00b0N 120.870\u00b0WDepth6.23 km (3.87 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "New",
-        "Idria"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.6 - 2 km SE of Bella Vista, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482671",
-      "source": "USGS",
-      "timestamp": "2026-12-23T05:23:50.611000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-23 05:22:15 UTC2026-12-23 05:22:15 UTC at epicenterLocation40.632\u00b0N 122.216\u00b0WDepth17.18 km (10.68 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Bella",
-        "Vista"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+57%",
       "heat_level": "LOW"
     }
   ]
