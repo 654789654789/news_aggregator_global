@@ -1,6 +1,43 @@
 {
   "Politics": [
     {
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "link": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "source": "PBS",
+      "timestamp": "2026-12-24T14:51:30-05:00",
+      "score": 12,
+      "summary": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "China"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": true,
+      "trend_score": 8.5,
+      "source_count": 10,
+      "sources_reporting": [
+        "BBC",
+        "Bloomberg",
+        "Guardian",
+        "PBS",
+        "The Hill"
+      ],
+      "trend_accel": "+69%",
+      "heat_level": "SURGING"
+    },
+    {
       "title": "Pentagon names director of its new Office of Religious Affairs",
       "link": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/",
       "source": "The Hill",
@@ -409,14 +446,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 8.4,
+      "source_count": 10,
       "sources_reporting": [
+        "AP",
+        "Guardian",
+        "NPR",
+        "PBS",
         "The Hill"
       ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
+      "trend_accel": "+73%",
+      "heat_level": "SURGING"
     },
     {
       "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
@@ -5371,8 +5412,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.3,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 14,
       "sources_reporting": [
         "AP",
@@ -5910,8 +5951,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.1,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "NHK",
@@ -6585,42 +6626,6 @@
         "BBC"
       ],
       "trend_accel": "+47%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
-      "link": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
-      "source": "The Hill",
-      "timestamp": "2026-12-23T19:56:05+00:00",
-      "score": 14,
-      "summary": "Iranian drones that targeted U.S. forces stationed in the Middle East reportedly contained diverted Nvidia AI chips, according to a new report. The New York Times, citing officials who were not authorized to publicly discuss sensitive technology, reported that U.S. officers an...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
-      "entities": [
-        "Middle",
-        "East",
-        "Nvidia",
-        "Report"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "The Hill"
-      ],
-      "trend_accel": "+51%",
       "heat_level": "LOW"
     }
   ],
@@ -12364,26 +12369,28 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-17T19:55:41+00:00",
+      "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+      "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+      "source": "France24",
+      "timestamp": "2026-12-24T19:54:09+00:00",
       "score": 14,
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain ...",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [
         "Geopolitics"
       ],
       "entities": [
-        "GPUs",
-        "China"
+        "Russia",
+        "Christmas"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -12392,47 +12399,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 2,
       "sources_reporting": [
-        "TechCrunch"
+        "France24"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
     },
-    {
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "source": "Ars",
-      "timestamp": "2026-12-17T19:51:27+00:00",
-      "score": 17,
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Micron",
-        "Americanmade"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Ars"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
-    }
-  ],
-  "World": [
     {
       "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
@@ -18931,27 +18904,30 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
-      "link": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
-      "source": "ABC Australia",
-      "timestamp": "2026-12-23T14:09:49+00:00",
-      "score": 17,
-      "summary": "Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.",
-      "country": "Ukraine",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "title": "Oil Steadies With Little Sign of Harm to Hormuz Flows",
+      "link": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-25T01:28:45+05:30",
+      "score": 12,
+      "summary": "Oil wavered, with Iran\u2019s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Military",
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Ukraine",
-        "Christmas"
+        "Steadies",
+        "Little",
+        "Sign",
+        "Harm",
+        "Hormuz",
+        "Flows"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -18960,16 +18936,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 9,
+      "source_count": 3,
       "sources_reporting": [
-        "ABC Australia",
-        "BBC"
+        "Livemint"
       ],
-      "trend_accel": "+62%",
-      "heat_level": "HOT"
-    }
-  ],
-  "Business": [
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
       "link": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
@@ -25578,37 +25551,6 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-22T21:37:36+00:00",
-      "score": 15,
-      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Energy"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "BBC"
-      ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
     }
   ],
   "Science": [
@@ -30077,7 +30019,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 9.9,
+      "trend_score": 9.8,
       "source_count": 19,
       "sources_reporting": [
         "BBC",
@@ -38118,6 +38060,45 @@
   ],
   "Entertainment": [
     {
+      "title": "Amanda Bynes Shows Off Natural Brows During Bleached Hair Makeover",
+      "link": "https://www.eonline.com/news/1439077/amanda-bynes-shows-off-natural-brows-at-home-bleach-hair-makeover?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-24T19:56:43+00:00",
+      "score": 14,
+      "summary": "What a girl wants? To do her hair at home, according to Amanda Bynes. The Nickelodeon alum\u2014who recently rocked half-and-half hairstyle, pairing platinum blonde tresses with jet-black locks...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Bynes",
+        "Shows",
+        "Off",
+        "Natural",
+        "Brows",
+        "During",
+        "Bleached",
+        "Hair",
+        "Makeover"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "From Pearl Jam to Phish, Nugs\u2019 $100 Holiday Deal Gets You Unlimited Access to Stream Live Shows Online",
       "link": "https://www.rollingstone.com/music/music-news/nugs-subscription-deal-offer-dec-2026-live-concert-streaming-1235683430/",
       "source": "Rolling Stone",
@@ -46055,42 +46036,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "William Kennedy, Novelist Best Known for \u2018Ironweed,\u2019 Dies at 98",
-      "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
-      "source": "NYT",
-      "timestamp": "2026-12-22T23:27:14+00:00",
-      "score": 15,
-      "summary": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation\u2019s literary map.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Kennedy",
-        "Novelist",
-        "Best",
-        "Known",
-        "Ironweed",
-        "Dies"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -49891,47 +49836,42 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "CrisisWatch": [
     {
-      "title": "30 Best Beanies for Men 2026: Keep the Chill at Bay This Season",
-      "link": "https://www.gq.com/story/best-beanies-for-men",
-      "source": "GQ",
-      "timestamp": "2026-12-17T19:53:17+00:00",
+      "title": "M 0.8 - 5 km SSW of Palomar Observatory, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379919",
+      "source": "USGS",
+      "timestamp": "2026-12-24T20:00:41.182000+00:00",
       "score": 15,
-      "summary": "30 standout knit caps to keep the chill at bay this season.",
+      "summary": "Time2026-12-24 19:57:16 UTC2026-12-24 19:57:16 UTC at epicenterLocation33.317\u00b0N 116.894\u00b0WDepth16.83 km (10.46 mi)",
       "country": "US",
       "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Best",
-        "Beanies",
-        "Men",
-        "Keep",
-        "Chill",
-        "Bay",
-        "This",
-        "Season"
+        "SSW",
+        "Palomar",
+        "Observatory"
       ],
-      "severity_score": 0,
+      "severity_score": 3,
       "alert_level": "low",
-      "mode": "normal",
+      "mode": "strategic",
       "language": "en",
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
       "source_count": 5,
       "sources_reporting": [
-        "GQ"
+        "USGS"
       ],
-      "trend_accel": "+44%",
+      "trend_accel": "+55%",
       "heat_level": "LOW"
-    }
-  ],
-  "CrisisWatch": [
+    },
     {
       "title": "M 1.5 - 85 km SE of Pope-Vannoy Landing, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkxfkn",
@@ -56466,37 +56406,6 @@
         "USGS"
       ],
       "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Green forest fire notification in Togo",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034660",
-      "source": "GDACS",
-      "timestamp": "2026-12-23T20:13:26+00:00",
-      "score": 12,
-      "summary": "On 11/12/2026, a forest fire started in Togo, until 19/12/2026.",
-      "country": "EU",
-      "region": "Europe",
-      "source_type": "International Monitoring",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Togo"
-      ],
-      "severity_score": 4,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "GDACS"
-      ],
-      "trend_accel": "+56%",
       "heat_level": "LOW"
     }
   ]
