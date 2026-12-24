@@ -1,6 +1,39 @@
 {
   "Politics": [
     {
+      "title": "Pentagon names director of its new Office of Religious Affairs",
+      "link": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/",
+      "source": "The Hill",
+      "timestamp": "2026-12-24T19:33:30+00:00",
+      "score": 14,
+      "summary": "Defense Secretary Pete Hegseth on Thursday named the first head of its Office of Religious Affairs (ORA), a new military department announced in late September. Ryan Higgins, a senior advisor to Hegseth, will now oversee the U.S. military\u2019s \u201cfaith, spiritual resiliency, and in...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Office",
+        "Religious",
+        "Affairs"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+46%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Silent killer: On the Odisha asphyxiation deaths",
       "link": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
       "source": "The Hindu",
@@ -1988,14 +2021,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 8.4,
+      "source_count": 14,
       "sources_reporting": [
+        "NHK",
+        "NPR",
+        "NYT",
+        "Reuters",
         "The Hill"
       ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
+      "trend_accel": "+70%",
+      "heat_level": "SURGING"
     },
     {
       "title": "Karnataka sets up India\u2019s first Directorate of Consumer Affairs",
@@ -5334,14 +5371,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 8.3,
+      "source_count": 14,
       "sources_reporting": [
-        "NYT"
+        "AP",
+        "Bloomberg",
+        "NHK",
+        "NYT",
+        "The Hill"
       ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
+      "trend_accel": "+72%",
+      "heat_level": "SURGING"
     },
     {
       "title": "Balaji Telefilms firing: Accused Tushar attacks police van driver, injured in encounter",
@@ -5567,8 +5608,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.1,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 16,
       "sources_reporting": [
         "Guardian",
@@ -5869,8 +5910,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
+      "trending": true,
+      "trend_score": 8.1,
       "source_count": 15,
       "sources_reporting": [
         "NHK",
@@ -5879,8 +5920,8 @@
         "PBS",
         "The Hill"
       ],
-      "trend_accel": "+76%",
-      "heat_level": "CRITICAL"
+      "trend_accel": "+71%",
+      "heat_level": "SURGING"
     },
     {
       "title": "Bullying drove these families to homeschooling. Leaving public school came at a cost",
@@ -6366,8 +6407,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.1,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 13,
       "sources_reporting": [
         "Bloomberg",
@@ -6581,42 +6622,6 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "link": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-      "source": "PBS",
-      "timestamp": "2026-12-23T14:46:43-05:00",
-      "score": 12,
-      "summary": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the plan, which was announced Friday.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Trump",
-        "Somali"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": true,
-      "trend_score": 8.7,
-      "source_count": 11,
-      "sources_reporting": [
-        "AP",
-        "NPR",
-        "NYT",
-        "PBS",
-        "Reuters"
-      ],
-      "trend_accel": "+71%",
-      "heat_level": "SURGING"
     }
   ],
   "Tech": [
@@ -8419,7 +8424,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.7,
+      "trend_score": 8.6,
       "source_count": 16,
       "sources_reporting": [
         "Guardian",
@@ -12425,34 +12430,29 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone\u2019s Fault But His Own",
-      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-      "source": "Wired",
-      "timestamp": "2026-12-17T19:36:49+00:00",
+      "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-24T19:36:17+00:00",
       "score": 12,
-      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration\u2014but senators weren't buying it.",
+      "summary": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say Reuters",
       "country": "US",
       "region": "Americas",
-      "source_type": "Tech Publication",
+      "source_type": "Aggregator",
       "trust_score": 8,
-      "source_bias": "Low",
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [
-        "Lutnick",
-        "Tells",
-        "Senators",
-        "Nvidia",
-        "Scandal",
-        "Everyones",
-        "Fault",
-        "But",
-        "His",
-        "Own"
+        "White",
+        "House",
+        "Khanna",
+        "Medicare",
+        "All"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -12461,15 +12461,46 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 3,
       "sources_reporting": [
-        "Wired"
+        "Google News"
       ],
-      "trend_accel": "+43%",
+      "trend_accel": "+52%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Trump to sign China AI chip crackdown bill despite retaliation threat",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-24T19:32:33+00:00",
+      "score": 14,
+      "summary": "Trump to sign China AI chip crackdown bill despite retaliation threat Reuters",
+      "country": "China",
+      "region": "East Asia",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Geopolitics"
+      ],
+      "entities": [
+        "China"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "Google News"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Lebanon on the brink: On the protests by Hezbollah",
       "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
@@ -18936,31 +18967,26 @@
       ],
       "trend_accel": "+62%",
       "heat_level": "HOT"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-      "source": "NYT",
-      "timestamp": "2026-12-23T14:09:37+00:00",
-      "score": 14,
-      "summary": "News media reports have renewed concern about the health of Mr. Lai, 79, a Chinese-born British national, who is serving a two-decade sentence under the city\u2019s national security law.",
-      "country": "UK",
-      "region": "Europe",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "link": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-25T01:11:29+05:30",
+      "score": 12,
+      "summary": "GLOBAL-MARKETS:Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "country": "India",
+      "region": "South Asia",
       "source_type": "Newspaper",
-      "trust_score": 9,
+      "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Calls",
-        "Release",
-        "Jimmy",
-        "Lai",
-        "Hong",
-        "Kong",
-        "ProDemocracy",
-        "Media",
-        "Tycoon"
+        "Street",
+        "Trump"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -18969,29 +18995,27 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 2,
       "sources_reporting": [
-        "NYT"
+        "Livemint"
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
     },
     {
-      "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
-      "link": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
-      "source": "PBS",
-      "timestamp": "2026-12-23T09:00:15-05:00",
-      "score": 14,
-      "summary": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "title": "Arabica coffee closes down after setting eight-week high",
+      "link": "https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html",
+      "source": "Livemint",
+      "timestamp": "2026-12-25T01:10:25+05:30",
+      "score": 10,
+      "summary": "GLOBAL-SOFTS/ (UPDATE 2):SOFTS-Arabica coffee closes down after setting eight-week high",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
+      "topic_tags": [],
       "entities": [],
       "severity_score": 0,
       "alert_level": "low",
@@ -19000,17 +19024,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 23,
+      "source_count": 4,
       "sources_reporting": [
-        "CBC News",
-        "NPR",
-        "PBS"
+        "Livemint"
       ],
-      "trend_accel": "+84%",
-      "heat_level": "CRITICAL"
-    }
-  ],
-  "Business": [
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Delta plane goes off runway at MSP amid snowy conditions - 5 EYEWITNESS NEWS",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm5JTXpvcERkT1pVbXJDRXZ6NHRidEZjY3gyNWMyc3lhMzFNRE5KczMzLXoyS21YQjgzYmtaUzVjWW1TbVFmcngtdno1UHM0T0VBWDJBZUs3NzVnWDhCOUZKNFlLZk9qWjhVSUlYOG82TGttbnk2anR5NkJPQjJ1SEtieUdoTE5tTVVnUDJ4NnptUzdaZkVWSg?oc=5",
@@ -25588,72 +25608,6 @@
         "BBC"
       ],
       "trend_accel": "+45%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
-      "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-      "source": "CNBC",
-      "timestamp": "2026-12-22T21:21:56+00:00",
-      "score": 13,
-      "summary": "The Nasdaq Composite fell on Tuesday and snapped a four-day winning streak as investors moved out of chip stocks amid concerns over export restrictions.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Broadcaster",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "CNBC"
-      ],
-      "trend_accel": "+59%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "source": "NYT",
-      "timestamp": "2026-12-22T21:03:08+00:00",
-      "score": 12,
-      "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Export",
-        "Bills",
-        "Could",
-        "Reorder",
-        "Trade",
-        "Risk",
-        "Retaliation"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+46%",
       "heat_level": "LOW"
     }
   ],
@@ -38164,6 +38118,50 @@
   ],
   "Entertainment": [
     {
+      "title": "From Pearl Jam to Phish, Nugs\u2019 $100 Holiday Deal Gets You Unlimited Access to Stream Live Shows Online",
+      "link": "https://www.rollingstone.com/music/music-news/nugs-subscription-deal-offer-dec-2026-live-concert-streaming-1235683430/",
+      "source": "Rolling Stone",
+      "timestamp": "2026-12-24T19:40:57+00:00",
+      "score": 17,
+      "summary": "The holiday promo gets you $50 off an annual plan to the livestreaming and on-demand concert audio site",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Pearl",
+        "Jam",
+        "Phish",
+        "Nugs",
+        "Holiday",
+        "Deal",
+        "Gets",
+        "You",
+        "Unlimited",
+        "Access",
+        "Stream",
+        "Live",
+        "Shows",
+        "Online"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Rolling Stone"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
       "link": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
       "source": "Variety",
@@ -46093,45 +46091,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Prime Video\u2019s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions",
-      "link": "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/",
-      "source": "THR",
-      "timestamp": "2026-12-22T23:25:28+00:00",
-      "score": 14,
-      "summary": "Save big on monthly and yearly subscriptions to Starz, CNN All Access, Fox Nation, MGM+, AMC+ and more.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Videos",
-        "Digital",
-        "Deals",
-        "Week",
-        "Drops",
-        "Prices",
-        "Dozens",
-        "Streaming",
-        "Subscriptions"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+46%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -49973,6 +49932,103 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 1.5 - 85 km SE of Pope-Vannoy Landing, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkxfkn",
+      "source": "USGS",
+      "timestamp": "2026-12-24T19:42:52.461000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 19:41:36 UTC2026-12-24 19:41:36 UTC at epicenterLocation58.931\u00b0N 153.623\u00b0WDepth15.10 km (9.38 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "PopeVannoy",
+        "Landing",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.3 - 11 km ENE of Ridgecrest, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379903",
+      "source": "USGS",
+      "timestamp": "2026-12-24T19:42:04.658000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 19:38:36 UTC2026-12-24 19:38:36 UTC at epicenterLocation35.644\u00b0N 117.561\u00b0WDepth8.33 km (5.18 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "ENE",
+        "Ridgecrest"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.1 - 3 km SW of Anderson Springs, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483651",
+      "source": "USGS",
+      "timestamp": "2026-12-24T19:40:35.380000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-24 19:38:58 UTC2026-12-24 19:38:58 UTC at epicenterLocation38.758\u00b0N 122.716\u00b0WDepth1.60 km (0.99 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Anderson",
+        "Springs"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+58%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 2.7 - 113 km ENE of Ouzinkie, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkwmot",
@@ -56439,103 +56495,6 @@
       "source_count": 3,
       "sources_reporting": [
         "GDACS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 16 km WNW of Nikiski, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjbtsc",
-      "source": "USGS",
-      "timestamp": "2026-12-23T20:03:32.617000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-23 20:00:31 UTC2026-12-23 20:00:31 UTC at epicenterLocation60.744\u00b0N 151.576\u00b0WDepth76.90 km (47.78 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WNW",
-        "Nikiski",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.4 - 3 km NNE of San Ramon, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483081",
-      "source": "USGS",
-      "timestamp": "2026-12-23T19:57:13.394000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-23 19:55:38 UTC2026-12-23 19:55:38 UTC at epicenterLocation37.804\u00b0N 121.964\u00b0WDepth6.58 km (4.09 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "NNE",
-        "San",
-        "Ramon"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+59%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.9 - 8 km NW of The Geysers, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483076",
-      "source": "USGS",
-      "timestamp": "2026-12-23T19:55:08.406000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-23 19:53:33 UTC2026-12-23 19:53:33 UTC at epicenterLocation38.831\u00b0N 122.818\u00b0WDepth1.82 km (1.13 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Geysers"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
       ],
       "trend_accel": "+56%",
       "heat_level": "LOW"
