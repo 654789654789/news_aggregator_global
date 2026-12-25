@@ -1,6 +1,39 @@
 {
   "Politics": [
     {
+      "title": "Cuba\u2019s UN ambassador casts doubt on US military operation as Pentagon weighs options",
+      "link": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
+      "source": "The Hill",
+      "timestamp": "2026-12-25T23:20:35+00:00",
+      "score": 12,
+      "summary": "Cuba\u2019s ambassador to the United Nations Ernesto Sober\u00f3n Guzman on Friday warned the U.S. against a potential invasion of the island, pushing for diplomatic negotiations between the two countries instead. \u201cYou know how a military operation starts, but you don\u2019t know how a milit...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Pentagon"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "The Hill"
+      ],
+      "trend_accel": "+45%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
       "link": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
       "source": "PBS",
@@ -6522,43 +6555,42 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are \u2018calm\u2019",
-      "link": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
-      "source": "The Hill",
-      "timestamp": "2026-12-24T16:22:59+00:00",
-      "score": 12,
-      "summary": "Ukrainian President Volodymyr Zelensky said Thursday that Russia has violated the 48-hour Christmas ceasefire but noted that the situation has been \u201ccalm\u201d in most of the frontline communities. \u201cAs of now, no Russian missile strikes, use of aerial bombs, or massive drone attack...",
-      "country": "Ukraine",
-      "region": "Europe",
-      "source_type": "Newspaper",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-25T23:25:29+00:00",
+      "score": 17,
+      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Tech Publication",
       "trust_score": 8,
-      "source_bias": "Moderate",
+      "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Russia",
-        "Christmas"
-      ],
+      "topic_tags": [],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 8.3,
+      "source_count": 16,
       "sources_reporting": [
-        "The Hill"
+        "BBC",
+        "Bloomberg",
+        "NPR",
+        "TechCrunch",
+        "Wired"
       ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+69%",
+      "heat_level": "SURGING"
+    },
     {
       "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
       "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
@@ -7259,8 +7291,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 8.0,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 16,
       "sources_reporting": [
         "Bloomberg",
@@ -11101,38 +11133,44 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "source": "Ars",
-      "timestamp": "2026-12-18T23:23:02+00:00",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-25T23:21:36+00:00",
       "score": 12,
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "country": "Ukraine",
+      "region": "Europe",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [],
+      "topic_tags": [
+        "Military",
+        "Geopolitics"
+      ],
+      "entities": [
+        "Kyiv",
+        "Christmas"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
       "language": "en",
-      "breaking": false,
+      "breaking": true,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 5,
       "sources_reporting": [
-        "Ars"
+        "BBC"
       ],
-      "trend_accel": "+49%",
+      "trend_accel": "+45%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Sheikh Hasina set to return on Dec 28, Bangladesh on high alert",
       "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050817.cms",
@@ -17720,38 +17758,6 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-      "link": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-24T11:56:11+05:30",
-      "score": 15,
-      "summary": "Authorities have declared a \u201cstate of emergency\u201d in the San Gaban district because of the danger posed by ongoing heavy rains",
-      "country": "Peru",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Peru",
-        "Nino"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
     }
   ],
   "Business": [
@@ -21618,7 +21624,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.4,
+      "trend_score": 10.3,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -21629,7 +21635,7 @@
         "NHK",
         "NYT"
       ],
-      "trend_accel": "+78%",
+      "trend_accel": "+77%",
       "heat_level": "CRITICAL"
     },
     {
@@ -36537,25 +36543,33 @@
       ],
       "trend_accel": "+51%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Entertainment": [
     {
-      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-      "link": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-      "source": "Sky Sports",
-      "timestamp": "2026-12-18T23:18:00+00:00",
+      "title": "J.K. Rowling Responds To Comments About HBO\u2019s Harry Potter Series Cast",
+      "link": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/",
+      "source": "Deadline",
+      "timestamp": "2026-12-25T23:22:31+00:00",
       "score": 12,
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Sports Publication",
+      "summary": "Critics have weighed in on HBO\u2019s new Harry Potter series, and now so has Potter author J.K. Rowling. Rowling said her family just watched the series for the first time. How did they rate it? \u201cI got 4 10/10 and one 12/10,\u201d she wrote on X. The author also replied to fans\u2019 commen...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
       "trust_score": 8,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Man",
-        "Utd",
-        "Gabriel"
+        "Rowling",
+        "Responds",
+        "Comments",
+        "About",
+        "HBOs",
+        "Harry",
+        "Potter",
+        "Series",
+        "Cast"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -36564,15 +36578,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 2,
       "sources_reporting": [
-        "Sky Sports"
+        "Deadline"
       ],
-      "trend_accel": "+52%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "Entertainment": [
+    },
     {
       "title": "Robert Downey Jr. Shares Doctor Doom\u2019s Christmas List, Which May Hint At Superheroes Set To Join \u2018Secret Wars\u2019",
       "link": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
@@ -44523,43 +44535,6 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Curry Barker\u2019s \u2018Anything But Ghosts\u2019 Drops Spooky Trailer",
-      "link": "https://deadline.com/2026/12/anything-but-ghosts-trailer-curry-barker-obsession-1237257287/",
-      "source": "Deadline",
-      "timestamp": "2026-12-23T14:47:27+00:00",
-      "score": 14,
-      "summary": "Ahead of its May 7 launch in theaters, trailer has dropped for Anything But Ghosts, the next movie from Curry Barker. After spawning a huge box office hit in Obsession, Barker has now turned his attention to a Ghostbusters-style horror movie in which he stars alongside David H...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Barkers",
-        "Anything",
-        "But",
-        "Ghosts",
-        "Drops",
-        "Spooky",
-        "Trailer"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -47280,47 +47255,72 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "CrisisWatch": [
     {
-      "title": "10 Best Powder Foundations for a Smoothing, Blurred Finish on Mature Skin",
-      "link": "https://www.vogue.com/article/powder-foundation-for-mature-skin",
-      "source": "Vogue",
-      "timestamp": "2026-12-18T23:17:19+00:00",
+      "title": "M 2.3 - 45 km E of Yakutat, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znajqi",
+      "source": "USGS",
+      "timestamp": "2026-12-25T23:19:22.851000+00:00",
       "score": 15,
-      "summary": "Experts say the best powder foundations for mature skin are creamy, finely milled, and hydrating, with a balm-like texture that won\u2019t settle into fine lines.",
+      "summary": "Time2026-12-25 23:15:44 UTC2026-12-25 23:15:44 UTC at epicenterLocation59.534\u00b0N 138.929\u00b0WDepth12.80 km (7.95 mi)",
       "country": "US",
       "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Best",
-        "Powder",
-        "Foundations",
-        "Smoothing",
-        "Blurred",
-        "Finish",
-        "Mature",
-        "Skin"
+        "Yakutat",
+        "Alaska"
       ],
-      "severity_score": 0,
+      "severity_score": 3,
       "alert_level": "low",
-      "mode": "normal",
+      "mode": "strategic",
       "language": "en",
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 5,
+      "source_count": 2,
       "sources_reporting": [
-        "Vogue"
+        "USGS"
       ],
-      "trend_accel": "+51%",
+      "trend_accel": "+60%",
       "heat_level": "LOW"
-    }
-  ],
-  "CrisisWatch": [
+    },
+    {
+      "title": "M 0.8 - 7 km NW of The Geysers, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484166",
+      "source": "USGS",
+      "timestamp": "2026-12-25T23:17:20.215000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-25 23:15:41 UTC2026-12-25 23:15:41 UTC at epicenterLocation38.817\u00b0N 122.821\u00b0WDepth2.57 km (1.60 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Geysers"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 4.4 - 280 km ESE of Attu Station, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5",
@@ -53773,70 +53773,6 @@
         "USGS"
       ],
       "trend_accel": "+60%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.1 - 3 km WSW of Anderson Springs, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483661",
-      "source": "USGS",
-      "timestamp": "2026-12-24T20:28:58.850000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-24 20:19:28 UTC2026-12-24 20:19:28 UTC at epicenterLocation38.758\u00b0N 122.725\u00b0WDepth2.72 km (1.69 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WSW",
-        "Anderson",
-        "Springs"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Green forest fire notification in Nigeria",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034744",
-      "source": "GDACS",
-      "timestamp": "2026-12-24T20:07:22+00:00",
-      "score": 12,
-      "summary": "On 14/12/2026, a forest fire started in Nigeria, until 24/12/2026.",
-      "country": "Nigeria",
-      "region": "Africa",
-      "source_type": "International Monitoring",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Nigeria"
-      ],
-      "severity_score": 4,
-      "alert_level": "elevated",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "GDACS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
