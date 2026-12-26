@@ -11134,22 +11134,27 @@
       ],
       "trend_accel": "+44%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-19T20:43:28+00:00",
-      "score": 14,
-      "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
+      "title": "Defending line honours champ leads Sydney to Hobart fleet",
+      "link": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-26T20:34:58+00:00",
+      "score": 12,
+      "summary": "Defending line honours champion Tribeca Loyal is leading the Sydney to Hobart fleet as the yachts make their way along the New South Wales south coast.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
       "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [],
+      "entities": [
+        "Sydney",
+        "Hobart"
+      ],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -11157,15 +11162,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 5,
       "sources_reporting": [
-        "TechCrunch"
+        "ABC Australia"
       ],
-      "trend_accel": "+43%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
     {
       "title": "Thousands Heed Netanyahu\u2019s Call for New Antigovernment Rally in Israel",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
@@ -17815,40 +17818,6 @@
         "Times of India"
       ],
       "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-25T02:17:43+00:00",
-      "score": 14,
-      "summary": "Taiwan condemns China maritime drills, urges ships to disregard orders Reuters",
-      "country": "China",
-      "region": "East Asia",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military",
-        "Geopolitics"
-      ],
-      "entities": [
-        "China"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -30616,6 +30585,71 @@
   ],
   "Sports": [
     {
+      "title": "Seahawks play Grinch, troll Rams multiple times after Christmas win",
+      "link": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
+      "source": "ESPN",
+      "timestamp": "2026-12-26T15:38:22-05:00",
+      "score": 12,
+      "summary": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Grinch",
+        "Rams",
+        "Christmas"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "From golf carts to dinosaur bones: Why holiday gift exchanges are a marquee event in NFL",
+      "link": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+      "source": "ESPN",
+      "timestamp": "2026-12-26T15:38:09-05:00",
+      "score": 12,
+      "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Sports Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Why",
+        "NFL"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "ESPN"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Liverpool latest: Carra slams law that aided Hull equaliser",
       "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "source": "Sky Sports",
@@ -36094,6 +36128,44 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "Doja Cat Surprise Releases \u2018Girljunk Mixtape,\u2019 Collection of 20 Unreleased Songs",
+      "link": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+      "source": "Rolling Stone",
+      "timestamp": "2026-12-26T20:40:26+00:00",
+      "score": 15,
+      "summary": "\"Enjoy my mixtape or don\u2019t but i hope you do,\" singer wrote Saturday",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Cat",
+        "Surprise",
+        "Releases",
+        "Girljunk",
+        "Mixtape",
+        "Collection",
+        "Unreleased",
+        "Songs"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "Rolling Stone"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Doja Cat Drops Surprise \u2018Girljunk Mixtape\u2019 Featuring Leaks and Unreleased Tracks",
       "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
@@ -44033,51 +44105,6 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "No One Loved Clint Eastwood Like France: Thierry Fremaux, Claude Lelouch and More Hail a \u2018Man of His Time\u2019",
-      "link": "https://variety.com/2026/film/global/france-clint-eastwood-thierry-fremaux-claude-lelouch-cannes-1236983755/",
-      "source": "Variety",
-      "timestamp": "2026-12-23T17:33:57+00:00",
-      "score": 14,
-      "summary": "It took Clint Eastwood to knock France\u2019s presidential race off the news cycle. The country has been mourning the Hollywood legend, who died Tuesday at 96, as if it had lost one of its own. Revered as a true icon in France, Eastwood was championed by local critics as an auteur ...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "One",
-        "Loved",
-        "Clint",
-        "Eastwood",
-        "Like",
-        "France",
-        "Thierry",
-        "Fremaux",
-        "Claude",
-        "Lelouch",
-        "More",
-        "Hail",
-        "Man",
-        "His",
-        "Time"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Variety"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -46877,6 +46904,39 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 0.9 - 52 km WNW of Beluga, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoridt",
+      "source": "USGS",
+      "timestamp": "2026-12-26T20:44:11.676000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-26 20:43:29 UTC2026-12-26 20:43:29 UTC at epicenterLocation61.379\u00b0N 151.922\u00b0WDepth11.40 km (7.08 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WNW",
+        "Beluga",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+53%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 1.7 - 37 km ENE of Chase, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoqiia",
@@ -53363,38 +53423,6 @@
         "USGS"
       ],
       "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.1 - 8 km SW of Pinon Hills, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380215",
-      "source": "USGS",
-      "timestamp": "2026-12-25T16:10:52.097000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-25 16:07:30 UTC2026-12-25 16:07:30 UTC at epicenterLocation34.390\u00b0N 117.718\u00b0WDepth7.15 km (4.44 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Pinon",
-        "Hills"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+61%",
       "heat_level": "LOW"
     }
   ]
