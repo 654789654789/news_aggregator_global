@@ -14514,7 +14514,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 11.3,
+      "trend_score": 11.2,
       "source_count": 19,
       "sources_reporting": [
         "AP",
@@ -46782,6 +46782,38 @@
   ],
   "CrisisWatch": [
     {
+      "title": "M 1.8 - 77 km SE of Cordova, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpbvjl",
+      "source": "USGS",
+      "timestamp": "2026-12-27T02:00:14.584000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-27 01:58:31 UTC2026-12-27 01:58:31 UTC at epicenterLocation59.994\u00b0N 144.910\u00b0WDepth28.80 km (17.90 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Cordova",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+57%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "M 1.8 - 60 km N of Karluk, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpbfav",
       "source": "USGS",
@@ -53263,39 +53295,6 @@
         "USGS"
       ],
       "trend_accel": "+56%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.2 - 1 km E of Jobos, Puerto Rico",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542228",
-      "source": "USGS",
-      "timestamp": "2026-12-25T20:18:08.180000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-25 20:04:23 UTC2026-12-25 20:04:23 UTC at epicenterLocation17.956\u00b0N 66.155\u00b0WDepth14.84 km (9.22 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Jobos",
-        "Puerto",
-        "Rico"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
