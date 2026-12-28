@@ -1,6 +1,39 @@
 {
   "Politics": [
     {
+      "title": "Trump made his case for Cuba strikes in press conference",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+      "source": "NPR",
+      "timestamp": "2026-12-28T17:23:02-05:00",
+      "score": 12,
+      "summary": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "Cuba"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "NPR"
+      ],
+      "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
       "link": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
       "source": "PBS",
@@ -1871,14 +1904,19 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
+      "trending": true,
+      "trend_score": 10.3,
+      "source_count": 13,
       "sources_reporting": [
+        "BBC",
+        "Google News",
+        "Guardian",
+        "NPR",
+        "Reuters",
         "The Hill"
       ],
-      "trend_accel": "+51%",
-      "heat_level": "LOW"
+      "trend_accel": "+81%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Trump refuses to say where Cuban drones came from",
@@ -4747,8 +4785,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.6,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 11,
       "sources_reporting": [
         "AP",
@@ -6416,7 +6454,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 10.3,
+      "trend_score": 10.2,
       "source_count": 17,
       "sources_reporting": [
         "Google News",
@@ -6713,29 +6751,24 @@
       ],
       "trend_accel": "+79%",
       "heat_level": "CRITICAL"
-    },
+    }
+  ],
+  "Tech": [
     {
-      "title": "Trump Says He Will Not Sign A.I. Chip Bills",
-      "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-      "source": "NYT",
-      "timestamp": "2026-12-27T22:23:59+00:00",
-      "score": 12,
-      "summary": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president\u2019s signature.",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "timestamp": "2026-12-28T22:30:28+00:00",
+      "score": 15,
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
+      "source_type": "Tech Publication",
+      "trust_score": 8,
+      "source_bias": "Low",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Says",
-        "Will",
-        "Not",
-        "Sign",
-        "Chip",
-        "Bills"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -6743,19 +6776,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 14,
+      "source_count": 3,
       "sources_reporting": [
-        "AP",
-        "NPR",
-        "NYT",
-        "PBS",
-        "The Hill"
+        "TechCrunch"
       ],
-      "trend_accel": "+78%",
-      "heat_level": "CRITICAL"
-    }
-  ],
-  "Tech": [
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Megaspeed now faces criminal charges in Singapore",
       "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -10475,6 +10502,78 @@
     }
   ],
   "World": [
+    {
+      "title": "Regulator to Tata Trusts: Settle disputes by Jan 15",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/regulator-to-tata-trusts-settle-disputes-by-january-15/articleshow/137123905.cms",
+      "source": "Times of India",
+      "timestamp": "2026-12-29T03:53:08+05:30",
+      "score": 15,
+      "summary": "Strategic intelligence signal ingested from Times of India.",
+      "country": "India",
+      "region": "South Asia",
+      "source_type": "Newspaper",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Tata",
+        "Trusts",
+        "Settle",
+        "Jan"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Times of India"
+      ],
+      "trend_accel": "+43%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Hours After U.S. Attacks Havana, Trump Warns: \u2018We\u2019re Not Finished\u2019",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+      "source": "NYT",
+      "timestamp": "2026-12-28T22:17:34+00:00",
+      "score": 12,
+      "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana\u2019s weapons.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "After",
+        "Attacks",
+        "Havana",
+        "Trump",
+        "Warns",
+        "Were",
+        "Not",
+        "Finished"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "A day in Havana: The daily struggle to get by",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by",
@@ -17116,75 +17215,6 @@
       ],
       "trend_accel": "+80%",
       "heat_level": "CRITICAL"
-    },
-    {
-      "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-      "link": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
-      "source": "The Hindu",
-      "timestamp": "2026-12-28T03:20:57+05:30",
-      "score": 15,
-      "summary": "\u2060Saudi-led coalition fighting the \u200cIran-aligned Houthis in Yemen has previously said it takes all necessary measures \u200cto avoid civilian \u200bcasualties",
-      "country": "Saudi Arabia",
-      "region": "Middle East",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military"
-      ],
-      "entities": [
-        "Saudi",
-        "Yemen",
-        "Houthirun"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "The Hindu"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "\u2018Not necessary\u2019: Trump refuses to sign bill tightening US chip exports to China",
-      "link": "https://timesofindia.indiatimes.com/world/us/not-necessary-trump-refuses-to-sign-bill-tightening-us-chip-exports-to-china/articleshow/137091530.cms",
-      "source": "Times of India",
-      "timestamp": "2026-12-28T03:18:51+05:30",
-      "score": 12,
-      "summary": "Strategic intelligence signal ingested from Times of India.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 7,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Geopolitics"
-      ],
-      "entities": [
-        "Trump",
-        "China"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Times of India"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
     }
   ],
   "Business": [
@@ -18361,7 +18391,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.3,
+      "trend_score": 8.2,
       "source_count": 17,
       "sources_reporting": [
         "BBC",
@@ -35729,6 +35759,45 @@
   ],
   "Entertainment": [
     {
+      "title": "Inside Kate Hudson's Aspen Family Vacation With Mom Goldie Hawn & More",
+      "link": "https://www.eonline.com/news/1439140/kate-hudson-mom-goldie-hawn-dakota-johnson-vacation-in-aspen-for-holiday?cmpid=rss-syndicate-genericrss-us-top_stories",
+      "source": "E! News",
+      "timestamp": "2026-12-28T22:24:59+00:00",
+      "score": 12,
+      "summary": "Kate Hudson is chronicling her family's Christmas in Aspen. The How to Lose a Guy in 10 Days star invited fans inside her winter wonderland with mom Goldie Hawn and their star-studded family and...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 7,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Kate",
+        "Hudsons",
+        "Aspen",
+        "Family",
+        "Vacation",
+        "Mom",
+        "Goldie",
+        "Hawn",
+        "More"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "E! News"
+      ],
+      "trend_accel": "+44%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "\u2018The Wire\u2019 Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: \u2018The Irony Isn\u2019t Lost On Us\u2019",
       "link": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/",
       "source": "Variety",
@@ -43754,45 +43823,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "6 New Movies Our Critics Are Talking About This Week",
-      "link": "https://www.nytimes.com/2026/12/25/movies/6-new-movies-our-critics-are-talking-about-this-week.html",
-      "source": "NYT",
-      "timestamp": "2026-12-25T10:01:16+00:00",
-      "score": 15,
-      "summary": "Whether you\u2019re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "New",
-        "Movies",
-        "Our",
-        "Critics",
-        "Are",
-        "Talking",
-        "About",
-        "This",
-        "Week"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "NYT"
-      ],
-      "trend_accel": "+48%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -46005,44 +46035,6 @@
         "Vogue"
       ],
       "trend_accel": "+50%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "12 Best Winter Boots for Men 2027: Tested and Reviewed by Style Editors",
-      "link": "https://www.gq.com/story/the-best-winter-boots",
-      "source": "GQ",
-      "timestamp": "2026-12-21T22:23:19+00:00",
-      "score": 15,
-      "summary": "Brutal weather conditions call for footwear that can do more than simply skate by.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Best",
-        "Winter",
-        "Boots",
-        "Men",
-        "Tested",
-        "Reviewed",
-        "Style",
-        "Editors"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "GQ"
-      ],
-      "trend_accel": "+47%",
       "heat_level": "LOW"
     }
   ],
