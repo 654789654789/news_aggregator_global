@@ -10653,26 +10653,34 @@
       ],
       "trend_accel": "+65%",
       "heat_level": "SURGING"
-    },
+    }
+  ],
+  "World": [
     {
-      "title": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
-      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "source": "Verge",
-      "timestamp": "2026-12-21T15:50:41-05:00",
-      "score": 12,
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black and white images show landmarks like ...",
+      "title": "Live Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Cuba\u2019s Leaders",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "source": "NYT",
+      "timestamp": "2026-12-28T20:59:35+00:00",
+      "score": 14,
+      "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump\u2019s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
       "country": "US",
       "region": "Americas",
-      "source_type": "Tech Publication",
-      "trust_score": 8,
-      "source_bias": "Low",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "NASAs",
-        "Mars",
-        "Odyssey",
-        "Curiosity"
+        "Updates",
+        "Trump",
+        "Claims",
+        "Faced",
+        "Direct",
+        "Threat",
+        "While",
+        "Warning",
+        "Cubas",
+        "Leaders"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -10683,13 +10691,73 @@
       "trend_score": 0.0,
       "source_count": 4,
       "sources_reporting": [
-        "Verge"
+        "NYT"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+47%",
       "heat_level": "LOW"
-    }
-  ],
-  "World": [
+    },
+    {
+      "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+      "source": "NYT",
+      "timestamp": "2026-12-28T20:58:36+00:00",
+      "score": 14,
+      "summary": "Strategic intelligence signal ingested from NYT.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Newspaper",
+      "trust_score": 9,
+      "source_bias": "Moderate",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Cuba"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": true,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "NYT"
+      ],
+      "trend_accel": "+52%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Heatwave warning for Queensland as more rain on way for far north",
+      "link": "https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550",
+      "source": "ABC Australia",
+      "timestamp": "2026-12-28T20:52:04+00:00",
+      "score": 14,
+      "summary": "More rain is on the way for Far North Queensland as a tropical low tracks inland, while the bureau issues a severe heatwave poses a potential health risk for the rest of the state.",
+      "country": "Australia",
+      "region": "Oceania",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Queensland"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "ABC Australia"
+      ],
+      "trend_accel": "+49%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Heat beat Strikers in last-ball BBL thriller at Gabba",
       "link": "https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122",
@@ -12414,14 +12482,20 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
+      "trending": true,
+      "trend_score": 10.9,
+      "source_count": 12,
       "sources_reporting": [
-        "FT"
+        "Al Jazeera",
+        "Bloomberg",
+        "FT",
+        "France24",
+        "Guardian",
+        "NYT",
+        "PBS"
       ],
-      "trend_accel": "+55%",
-      "heat_level": "LOW"
+      "trend_accel": "+85%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "U.S. strikes Cuba LIVE updates: All diplomatic relations with U.S. severed, says Cuban Foreign Minister",
@@ -17286,110 +17360,25 @@
       ],
       "trend_accel": "+45%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-      "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-      "source": "France24",
-      "timestamp": "2026-12-27T21:11:34+00:00",
-      "score": 17,
-      "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has s...",
-      "country": "Ukraine",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [
-        "Military",
-        "Geopolitics"
-      ],
-      "entities": [
-        "Ukraine"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "France24"
-      ],
-      "trend_accel": "+54%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "At Least 21 Killed in Crush Before French Rapper\u2019s Concert in Cameroon",
-      "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-      "source": "NYT",
-      "timestamp": "2026-12-27T21:06:46+00:00",
-      "score": 15,
-      "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaound\u00e9, when chaos broke out.",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Newspaper",
-      "trust_score": 9,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Least",
-        "Killed",
-        "Crush",
-        "Before",
-        "French",
-        "Rappers",
-        "Concert",
-        "Cameroon"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": true,
-      "trend_score": 11.0,
-      "source_count": 19,
-      "sources_reporting": [
-        "AP",
-        "Google News",
-        "Guardian",
-        "NYT",
-        "Reuters",
-        "The Hindu"
-      ],
-      "trend_accel": "+87%",
-      "heat_level": "CRITICAL"
-    },
-    {
-      "title": "At Least 21 Killed in Crush Before French Rapper\u2019s Concert in Cameroon - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGtzZ0lIY3lYLVBmVzJkVFJ4bzh2a1BZMU1oQ005YXh0NVU5azNpV1RXYUJyek8wei1LTlVXMG0zc2U1WnVYUVI1bjJ2cjBudkZzckFwajBGS3ZOU0d2VTAyTmVWbjZ6dkdfb2NBMU1oeFE1aHJzbEZKdTNjb2ZyOGZvYW4xU3JjRUt4QnhHQ0ZIajg?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-27T21:06:46+00:00",
-      "score": 15,
-      "summary": "At Least 21 Killed in Crush Before French Rapper\u2019s Concert in Cameroon The New York TimesAt least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper CNNAt least 21 dead in stampede ahead of French rapper's concert, authorities say CBS NewsMore than...",
-      "country": "France",
-      "region": "Europe",
-      "source_type": "Aggregator",
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "timestamp": "2026-12-28T20:55:00+00:00",
+      "score": 14,
+      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets \u2014 any disruption could cause a supply glut",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Financial Publication",
       "trust_score": 8,
       "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Least",
-        "Killed",
-        "Crush",
-        "Before",
-        "French",
-        "Rappers",
-        "Concert",
-        "Cameroon",
-        "New",
-        "York",
-        "Times"
+        "Cuba"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -17398,17 +17387,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 24,
+      "source_count": 4,
       "sources_reporting": [
-        "France24",
-        "Google News",
-        "NYT"
+        "MarketWatch"
       ],
-      "trend_accel": "+81%",
-      "heat_level": "CRITICAL"
-    }
-  ],
-  "Business": [
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
       "link": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
@@ -24013,26 +23998,24 @@
       ],
       "trend_accel": "+49%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Science": [
     {
-      "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
-      "link": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
-      "source": "Livemint",
-      "timestamp": "2026-12-24T16:28:08+05:30",
-      "score": 17,
-      "summary": "Shukra Medtech bonus issue, dividend: The board Shukra Medtech has announced a bonus issue in the ratio of 1:1. The record date for bonus is yet to be announced. Additionally, Shukra Medtech has also declared an interim dividend of Re 0.50 per share and set January 11 as the r...",
-      "country": "India",
-      "region": "South Asia",
-      "source_type": "Newspaper",
-      "trust_score": 8,
-      "source_bias": "Moderate",
+      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+      "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "source": "Phys.org",
+      "timestamp": "2026-12-28T16:00:01-05:00",
+      "score": 10,
+      "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be ...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Science Publication",
+      "trust_score": 9,
+      "source_bias": "None",
       "headline_quality": 10.0,
       "topic_tags": [],
-      "entities": [
-        "Dhamaka",
-        "Shukra",
-        "Medtech"
-      ],
+      "entities": [],
       "severity_score": 0,
       "alert_level": "low",
       "mode": "normal",
@@ -24040,15 +24023,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 2,
+      "source_count": 5,
       "sources_reporting": [
-        "Livemint"
+        "Phys.org"
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    }
-  ],
-  "Science": [
+    },
     {
       "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
       "link": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
@@ -30085,37 +30066,6 @@
       ],
       "trend_accel": "+52%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "New report warns against defining Jewish identity through the fight against antisemitism",
-      "link": "https://phys.org/news/2026-12-jewish-identity-antisemitism.html",
-      "source": "Phys.org",
-      "timestamp": "2026-12-22T17:00:04-05:00",
-      "score": 14,
-      "summary": "The sixth \"For a Righteous Cause\" report by the Center for the Study of Contemporary European Jewry at Tel Aviv University draws on a journey through dozens of small Jewish communities around the world: \"There is a real danger that the fight against antisemitism will become th...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Science Publication",
-      "trust_score": 9,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Jewish"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Phys.org"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
     }
   ],
   "Sports": [
@@ -35941,6 +35891,80 @@
     }
   ],
   "Entertainment": [
+    {
+      "title": "BondIt Media Capital Closes $50 Million Credit Facility With East West Bank",
+      "link": "https://deadline.com/2026/12/bondit-media-capital-credit-facility-east-west-bank-1237259232/",
+      "source": "Deadline",
+      "timestamp": "2026-12-28T21:00:00+00:00",
+      "score": 15,
+      "summary": "EXCLUSIVE: Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank, expanding the firm\u2019s capacity to finance film, television, music and digital media and positioning it to compete for larger, more complex transactions....",
+      "country": "Israel",
+      "region": "Middle East",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Media",
+        "Capital",
+        "Closes",
+        "Million",
+        "Credit",
+        "Facility",
+        "East",
+        "West",
+        "Bank"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "Everything We Know About \u2018Bridgerton\u2019 Season 5 So Far",
+      "link": "https://deadline.com/feature/bridgerton-season-5-news-updates-everything-we-know-1236867592/",
+      "source": "Deadline",
+      "timestamp": "2026-12-28T20:55:29+00:00",
+      "score": 15,
+      "summary": "As viewers retire the Cinderella slippers \u2014 or the white glove and Sophie\u2019s amethyst necklace \u2014 they can look forward to Season 5 of Bridgerton following Francesca (Hannah Dodd) and Michaela\u2019s (Masali Baduza) love story. It looks as though Season 6 will then follow Eloise\u2019s lo...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Know",
+        "About",
+        "Bridgerton",
+        "Season",
+        "Far"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "Deadline"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
     {
       "title": "Netflix Oscar Hopeful \u2018La Bola Negra\u2019 Will Join Criterion Collection (Exclusive)",
       "link": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-criterion-collection-1236781032/",
@@ -43920,80 +43944,6 @@
       ],
       "trend_accel": "+46%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
-      "link": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
-      "source": "Deadline",
-      "timestamp": "2026-12-24T23:27:05+00:00",
-      "score": 12,
-      "summary": "Christmas isn\u2019t just for giving anymore, it\u2019s also for streaming. And while there will be HBO\u2019s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the Yule Log. The Original The original, of course, is the WPIX Y...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "TVThemed",
-        "Yule",
-        "Logs",
-        "Where",
-        "Watch",
-        "How",
-        "Stream",
-        "Them"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+52%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
-      "link": "https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803/",
-      "source": "THR",
-      "timestamp": "2026-12-24T23:11:32+00:00",
-      "score": 15,
-      "summary": "He worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Brow",
-        "Longtime",
-        "Hollywood",
-        "Writer",
-        "Columnist",
-        "Dies"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "THR"
-      ],
-      "trend_accel": "+49%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -46280,39 +46230,6 @@
       ],
       "trend_accel": "+48%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "2026 Felt Inappropriate\u2014But I Loved It",
-      "link": "https://www.vogue.com/article/2026-felt-inappropriate-but-i-loved-it",
-      "source": "Vogue",
-      "timestamp": "2026-12-21T20:59:27+00:00",
-      "score": 15,
-      "summary": "After a year in which machines became increasingly adept at impersonating people, I\u2019ve developed a renewed affection for the things that make us catastrophically human: vanity, eccentricity, wild misjudgments of social etiquette.",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Lifestyle",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Felt",
-        "InappropriateBut",
-        "Loved"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Vogue"
-      ],
-      "trend_accel": "+50%",
-      "heat_level": "LOW"
     }
   ],
   "CrisisWatch": [
@@ -46349,6 +46266,105 @@
         "NHC"
       ],
       "trend_accel": "+47%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 2.2 - 7 km WSW of Volcano, Hawaii",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75090867",
+      "source": "USGS",
+      "timestamp": "2026-12-28T20:57:14.980000+00:00",
+      "score": 17,
+      "summary": "Time2026-12-28 20:53:38 UTC2026-12-28 20:53:38 UTC at epicenterLocation19.409\u00b0N 155.299\u00b0WDepth-0.43 km (-0.27 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "WSW",
+        "Volcano",
+        "Hawaii"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.6 - 18 km S of Denali Park, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zsjoct",
+      "source": "USGS",
+      "timestamp": "2026-12-28T20:50:33.641000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-28 20:48:59 UTC2026-12-28 20:48:59 UTC at epicenterLocation63.568\u00b0N 148.982\u00b0WDepth4.10 km (2.55 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Denali",
+        "Park",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+55%",
+      "heat_level": "LOW"
+    },
+    {
+      "title": "M 1.3 - 60 km W of Anchor Point, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zsjlno",
+      "source": "USGS",
+      "timestamp": "2026-12-28T20:47:12.521000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-28 20:46:00 UTC2026-12-28 20:46:00 UTC at epicenterLocation59.833\u00b0N 152.906\u00b0WDepth98.10 km (60.96 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Anchor",
+        "Point",
+        "Alaska"
+      ],
+      "severity_score": 3,
+      "alert_level": "low",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 2,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+56%",
       "heat_level": "LOW"
     },
     {
@@ -52779,106 +52795,6 @@
         "USGS"
       ],
       "trend_accel": "+49%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 0.3 - 76 km NW of Ninilchik, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqopvr",
-      "source": "USGS",
-      "timestamp": "2026-12-27T21:24:43.480000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-27 21:21:57 UTC2026-12-27 21:21:57 UTC at epicenterLocation60.481\u00b0N 152.738\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Ninilchik",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+61%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.7 - 53 km SSE of Denali National Park, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqocde",
-      "source": "USGS",
-      "timestamp": "2026-12-27T21:07:03.080000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-27 21:05:48 UTC2026-12-27 21:05:48 UTC at epicenterLocation63.073\u00b0N 151.456\u00b0WDepth5.00 km (3.11 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSE",
-        "Denali",
-        "National",
-        "Park",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 1.6 - 46 km WNW of Aleneva, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqobku",
-      "source": "USGS",
-      "timestamp": "2026-12-27T21:06:07.153000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-27 21:04:59 UTC2026-12-27 21:04:59 UTC at epicenterLocation58.258\u00b0N 153.598\u00b0WDepth60.40 km (37.53 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "WNW",
-        "Aleneva",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 5,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+52%",
       "heat_level": "LOW"
     }
   ]
