@@ -6887,7 +6887,7 @@
       "language": "en",
       "breaking": false,
       "trending": true,
-      "trend_score": 8.3,
+      "trend_score": 8.2,
       "source_count": 18,
       "sources_reporting": [
         "AP",
@@ -9616,6 +9616,40 @@
     }
   ],
   "World": [
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "timestamp": "2026-12-31T21:12:28+00:00",
+      "score": 12,
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Broadcaster",
+      "trust_score": 9,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [
+        "Military"
+      ],
+      "entities": [
+        "BBC",
+        "Havana"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 4,
+      "sources_reporting": [
+        "BBC"
+      ],
+      "trend_accel": "+51%",
+      "heat_level": "LOW"
+    },
     {
       "title": "'I'd be repulsed': Trump denies receiving graphic war videos to spur Iran strikes",
       "link": "https://timesofindia.indiatimes.com/world/us/id-be-repulsed-trump-denies-receiving-graphic-war-videos-to-spur-iran-strikes/articleshow/137210271.cms",
@@ -16134,24 +16168,25 @@
       ],
       "trend_accel": "+47%",
       "heat_level": "LOW"
-    },
+    }
+  ],
+  "Business": [
     {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "timestamp": "2026-12-30T15:01:36+00:00",
-      "score": 15,
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "country": "UK",
-      "region": "Europe",
-      "source_type": "Broadcaster",
-      "trust_score": 9,
-      "source_bias": "Low",
+      "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+      "source": "Google News",
+      "timestamp": "2026-12-31T21:03:00+00:00",
+      "score": 17,
+      "summary": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates CNBCUS stocks post slim gains in worst year since 2022 Financial TimesMarkets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 AP NewsStock Mark...",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Aggregator",
+      "trust_score": 8,
+      "source_bias": "Moderate",
       "headline_quality": 10.0,
       "topic_tags": [],
       "entities": [
-        "Christians",
-        "Mozambique"
+        "Live"
       ],
       "severity_score": 0,
       "alert_level": "low",
@@ -16160,15 +16195,13 @@
       "breaking": false,
       "trending": false,
       "trend_score": 0.0,
-      "source_count": 3,
+      "source_count": 4,
       "sources_reporting": [
-        "BBC"
+        "Google News"
       ],
-      "trend_accel": "+46%",
+      "trend_accel": "+51%",
       "heat_level": "LOW"
-    }
-  ],
-  "Business": [
+    },
     {
       "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
       "link": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
@@ -16791,14 +16824,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 2,
+      "trending": true,
+      "trend_score": 9.7,
+      "source_count": 10,
       "sources_reporting": [
-        "CNBC"
+        "CNBC",
+        "Google News",
+        "NHK",
+        "PBS",
+        "Reuters"
       ],
-      "trend_accel": "+57%",
-      "heat_level": "LOW"
+      "trend_accel": "+75%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -16853,14 +16890,18 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
+      "trending": true,
+      "trend_score": 9.7,
+      "source_count": 17,
       "sources_reporting": [
-        "CNBC"
+        "BBC",
+        "CNBC",
+        "Google News",
+        "NHK",
+        "Reuters"
       ],
-      "trend_accel": "+45%",
-      "heat_level": "LOW"
+      "trend_accel": "+74%",
+      "heat_level": "CRITICAL"
     },
     {
       "title": "Three big things that will shape the U.S. economy in 2027",
@@ -16983,8 +17024,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.3,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 15,
       "sources_reporting": [
         "Google News",
@@ -18191,8 +18232,8 @@
       "mode": "normal",
       "language": "en",
       "breaking": false,
-      "trending": true,
-      "trend_score": 9.5,
+      "trending": false,
+      "trend_score": 0.0,
       "source_count": 14,
       "sources_reporting": [
         "Bloomberg",
@@ -22710,37 +22751,6 @@
         "MarketWatch"
       ],
       "trend_accel": "+51%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-      "source": "Google News",
-      "timestamp": "2026-12-29T21:01:39+00:00",
-      "score": 17,
-      "summary": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution ReutersS&P 500 books back-to-back losses as long-dated Treasury yields climb: Live updates CNBCStock Market Today: Treasury Yields Rise, Stocks Slip WSJStock Market Today: Dow, S&P 500 and Nasdaq fall as yield...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Aggregator",
-      "trust_score": 8,
-      "source_bias": "Moderate",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "Nasdaq"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 4,
-      "sources_reporting": [
-        "Google News"
-      ],
-      "trend_accel": "+49%",
       "heat_level": "LOW"
     }
   ],
@@ -33587,6 +33597,44 @@
   ],
   "Entertainment": [
     {
+      "title": "Stuart Pollok, Producer on \u2018One of the Hollywood Ten\u2019 and \u2018A Quiet Passion,\u2019 Dies at 63",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026/",
+      "source": "THR",
+      "timestamp": "2026-12-31T21:10:32+00:00",
+      "score": 15,
+      "summary": "A native of Scotland, he worked in film finance and production for more than 30 years.",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Entertainment",
+      "trust_score": 8,
+      "source_bias": "Low",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Pollok",
+        "Producer",
+        "One",
+        "Hollywood",
+        "Ten",
+        "Quiet",
+        "Passion",
+        "Dies"
+      ],
+      "severity_score": 0,
+      "alert_level": "low",
+      "mode": "normal",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 5,
+      "sources_reporting": [
+        "THR"
+      ],
+      "trend_accel": "+48%",
+      "heat_level": "LOW"
+    },
+    {
       "title": "Anderson Cooper and Andy Cohen\u2019s New Year\u2019s Eve Special: How to Watch the CNN Countdown Live Online",
       "link": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/",
       "source": "Variety",
@@ -41537,46 +41585,6 @@
       ],
       "trend_accel": "+50%",
       "heat_level": "LOW"
-    },
-    {
-      "title": "In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math",
-      "link": "https://deadline.com/2026/12/streaming-mergers-plans-1237252679/",
-      "source": "Deadline",
-      "timestamp": "2026-12-29T21:45:00+00:00",
-      "score": 12,
-      "summary": "The urge to merge, which is particularly active live in the entertainment business heading into 2027, brings the promise of streamlining the friction-filled and fragmented landscape of streaming. Even when they share the same owner, however, turning two streamers into one is t...",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Entertainment",
-      "trust_score": 8,
-      "source_bias": "Low",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "HyperCompetitive",
-        "World",
-        "Streaming",
-        "Merging",
-        "Two",
-        "Services",
-        "Into",
-        "One",
-        "Higher",
-        "Math"
-      ],
-      "severity_score": 0,
-      "alert_level": "low",
-      "mode": "normal",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "Deadline"
-      ],
-      "trend_accel": "+47%",
-      "heat_level": "LOW"
     }
   ],
   "Lifestyle": [
@@ -43210,6 +43218,38 @@
     }
   ],
   "CrisisWatch": [
+    {
+      "title": "M 3.3 - 78 km SE of Perryville, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxxxvf",
+      "source": "USGS",
+      "timestamp": "2026-12-31T21:04:34.642000+00:00",
+      "score": 15,
+      "summary": "Time2026-12-31 20:58:10 UTC2026-12-31 20:58:10 UTC at epicenterLocation55.374\u00b0N 158.331\u00b0WDepth11.00 km (6.84 mi)",
+      "country": "US",
+      "region": "Americas",
+      "source_type": "Government Agency",
+      "trust_score": 10,
+      "source_bias": "None",
+      "headline_quality": 10.0,
+      "topic_tags": [],
+      "entities": [
+        "Perryville",
+        "Alaska"
+      ],
+      "severity_score": 5,
+      "alert_level": "elevated",
+      "mode": "strategic",
+      "language": "en",
+      "breaking": false,
+      "trending": false,
+      "trend_score": 0.0,
+      "source_count": 3,
+      "sources_reporting": [
+        "USGS"
+      ],
+      "trend_accel": "+58%",
+      "heat_level": "LOW"
+    },
     {
       "title": "M 3.3 - 77 km SE of Perryville, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxxxvf",
@@ -49754,39 +49794,6 @@
         "USGS"
       ],
       "trend_accel": "+58%",
-      "heat_level": "LOW"
-    },
-    {
-      "title": "M 2.7 - 23 km SSW of Egegik, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvqqyr",
-      "source": "USGS",
-      "timestamp": "2026-12-30T15:22:50.508000+00:00",
-      "score": 15,
-      "summary": "Time2026-12-30 15:21:06 UTC2026-12-30 15:21:06 UTC at epicenterLocation58.028\u00b0N 157.567\u00b0WDepth0.40 km (0.25 mi)",
-      "country": "US",
-      "region": "Americas",
-      "source_type": "Government Agency",
-      "trust_score": 10,
-      "source_bias": "None",
-      "headline_quality": 10.0,
-      "topic_tags": [],
-      "entities": [
-        "SSW",
-        "Egegik",
-        "Alaska"
-      ],
-      "severity_score": 3,
-      "alert_level": "low",
-      "mode": "strategic",
-      "language": "en",
-      "breaking": false,
-      "trending": false,
-      "trend_score": 0.0,
-      "source_count": 3,
-      "sources_reporting": [
-        "USGS"
-      ],
-      "trend_accel": "+53%",
       "heat_level": "LOW"
     }
   ]
